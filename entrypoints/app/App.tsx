@@ -1,4 +1,4 @@
-import { type ReactNode, useEffect, useRef, useState } from 'react';
+import { lazy, type ReactNode, Suspense, useEffect, useRef, useState } from 'react';
 import { browser } from 'wxt/browser';
 import { sessionService, statsService } from '../../src/data/sessionService';
 import { isPwa } from '../../src/services/platform';
@@ -10,18 +10,20 @@ import { vi } from '../../src/ui/strings.vi';
 import { useMascot } from '../../src/ui/useMascot';
 import { BackupBanner } from './BackupBanner';
 import { ChunkDetail } from './pages/ChunkDetail';
-import { DraftReview } from './pages/DraftReview';
-import { LabData } from './pages/LabData';
-import { LabScheduler } from './pages/LabScheduler';
-import { LabShadow } from './pages/LabShadow';
-import { LabTuning } from './pages/LabTuning';
-import { LabVoice } from './pages/LabVoice';
 import { Library } from './pages/Library';
 import { Notebook, NotebookAdd } from './pages/Notebook';
 import { Review } from './pages/Review';
 import { SettingsData } from './pages/SettingsData';
-import { SettingsVoice } from './pages/SettingsVoice';
 import { GoalRing, Stats } from './pages/Stats';
+
+// Trang ít mở (lab, công cụ duyệt, giọng đọc) tách thành file riêng: app mở nhanh hơn, nhất là trên điện thoại
+const DraftReview = lazy(() => import('./pages/DraftReview').then((m) => ({ default: m.DraftReview })));
+const LabData = lazy(() => import('./pages/LabData').then((m) => ({ default: m.LabData })));
+const LabScheduler = lazy(() => import('./pages/LabScheduler').then((m) => ({ default: m.LabScheduler })));
+const LabShadow = lazy(() => import('./pages/LabShadow').then((m) => ({ default: m.LabShadow })));
+const LabTuning = lazy(() => import('./pages/LabTuning').then((m) => ({ default: m.LabTuning })));
+const LabVoice = lazy(() => import('./pages/LabVoice').then((m) => ({ default: m.LabVoice })));
+const SettingsVoice = lazy(() => import('./pages/SettingsVoice').then((m) => ({ default: m.SettingsVoice })));
 
 // Trang app đầy đủ (mở trong tab). GĐ 1: trang chào + xem trước 17 cụm mẫu.
 // GĐ 2 trở đi: dữ liệu thật từ IndexedDB, router (Hôm nay · Thư viện · Sổ tay · Ôn tập · Thống kê · Cài đặt · Lab).
@@ -62,7 +64,7 @@ export function App() {
   // key = route: mỗi lần đổi trang, khối bọc được tạo mới nên hiệu ứng trồi lên chạy lại
   return (
     <div key={route} className="page-enter">
-      {pageFor(route)}
+      <Suspense fallback={<p className="p-8 text-center text-muted">…</p>}>{pageFor(route)}</Suspense>
     </div>
   );
 }

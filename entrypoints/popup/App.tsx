@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { browser } from 'wxt/browser';
+import { sessionService } from '../../src/data/sessionService';
 import { Owl } from '../../src/ui/components/Owl';
 import { vi } from '../../src/ui/strings.vi';
 
@@ -8,6 +9,15 @@ type BgStatus = { state: 'checking' } | { state: 'ok'; version: string } | { sta
 // Popup khi bấm icon extension: xem nhanh + mở app / side panel.
 export function App() {
   const [bg, setBg] = useState<BgStatus>({ state: 'checking' });
+  const [due, setDue] = useState<number | null>(null);
+
+  useEffect(() => {
+    // Trang extension đọc thẳng IndexedDB (cùng origin với background) — không cần nhắn tin
+    sessionService.today(new Date()).then(
+      (s) => setDue(s.due),
+      () => setDue(null),
+    );
+  }, []);
 
   useEffect(() => {
     // Tự kiểm tra: PING tới background, nhận PONG → popup và nền "nói chuyện" được với nhau
@@ -44,7 +54,9 @@ export function App() {
 
       <div className="card flex items-center justify-between !p-4">
         <span className="text-sm text-muted">⏰ {vi.dueToday}</span>
-        <span className="text-2xl font-bold text-sun">0</span>
+        <span className="text-2xl font-bold text-sun" data-testid="popup-due">
+          {due ?? '–'}
+        </span>
       </div>
 
       <div className="flex flex-col gap-2">
