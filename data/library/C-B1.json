@@ -1,0 +1,2387 @@
+[
+ {
+  "id": "send-an-email",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "email",
+  "pos": "noun",
+  "ipa": "/ˈiːmeɪl/",
+  "meaning_vi": "thư điện tử",
+  "chunk": "send an email (to someone)",
+  "pattern": "send + (sb) + an email / send an email to + người",
+  "meaning_vi_chunk": "gửi email",
+  "examples": [
+   {
+    "en": "I'll send you an email with the details.",
+    "vi": "Tôi sẽ gửi bạn email kèm chi tiết.",
+    "chunked": "I'll send you | an email | with the details."
+   },
+   {
+    "en": "She sent an email to all the staff.",
+    "vi": "Cô ấy gửi email cho toàn bộ nhân viên.",
+    "chunked": "She sent an email | to all the staff."
+   },
+   {
+    "en": "Please send me the file by email. You can send an email any time.",
+    "vi": "Hãy gửi file cho tôi qua email. Bạn gửi email lúc nào cũng được.",
+    "chunked": "Please | send me | the file | by email. | You can send an email | any time."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "He sent three emails before nine.",
+    "vi": "Trước chín giờ anh ấy đã gửi ba email."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Did you send the email to the client?",
+    "vi": "Bạn đã gửi email cho khách chưa?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I sent to him an email.",
+    "right": "I sent him an email. / I sent an email to him.",
+    "note_vi": "Không đặt 'to' trước người khi người đứng ngay sau 'send'."
+   }
+  ],
+  "match": [
+   "send [0-2] email",
+   "send [0-2] emails"
+  ],
+  "level": "A2",
+  "topics": [
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 1169
+ },
+ {
+  "id": "reply-to",
+  "type": "phrasal",
+  "pack": "C",
+  "headword": "reply",
+  "pos": "verb",
+  "ipa": "/rɪˈplaɪ/",
+  "meaning_vi": "trả lời",
+  "chunk": "reply to an email/someone",
+  "pattern": "reply to + N",
+  "meaning_vi_chunk": "trả lời (thư, tin nhắn)",
+  "examples": [
+   {
+    "en": "Please reply to this email by Friday.",
+    "vi": "Vui lòng trả lời email này trước thứ Sáu.",
+    "chunked": "Please | reply to | this email | by Friday."
+   },
+   {
+    "en": "She never replies to my messages.",
+    "vi": "Cô ấy chẳng bao giờ trả lời tin nhắn của tôi.",
+    "chunked": "She never | replies to | my messages."
+   },
+   {
+    "en": "I'm sorry I didn't reply to you sooner.",
+    "vi": "Xin lỗi tôi đã không trả lời bạn sớm hơn.",
+    "chunked": "I'm sorry | I didn't reply to | you sooner."
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "I will reply to the customer this afternoon.",
+    "vi": "Chiều nay tôi sẽ trả lời khách."
+   },
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "Has he replied to your offer yet?",
+    "vi": "Anh ấy đã trả lời đề nghị của bạn chưa?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Please reply my email.",
+    "right": "Please reply to my email.",
+    "note_vi": "Trả lời cái gì: reply TO (còn 'answer' thì không cần 'to')."
+   }
+  ],
+  "match": [
+   "reply to [1-3]"
+  ],
+  "level": "B1",
+  "topics": [
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 1108
+ },
+ {
+  "id": "attend-a-meeting",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "attend",
+  "pos": "verb",
+  "ipa": "/əˈtend/",
+  "meaning_vi": "tham dự",
+  "chunk": "attend a meeting",
+  "pattern": "attend + a meeting / a class / a conference",
+  "meaning_vi_chunk": "tham dự (cuộc họp, lớp học)",
+  "examples": [
+   {
+    "en": "All managers must attend the meeting.",
+    "vi": "Mọi quản lý phải dự cuộc họp.",
+    "chunked": "All managers | must attend | the meeting."
+   },
+   {
+    "en": "I attended a conference in Singapore.",
+    "vi": "Tôi dự một hội nghị ở Singapore.",
+    "chunked": "I attended a conference | in Singapore."
+   },
+   {
+    "en": "She couldn't attend the class because she was sick.",
+    "vi": "Cô ấy không dự lớp được vì ốm.",
+    "chunked": "She couldn't attend | the class | because she was sick."
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "Will you attend the meeting tomorrow?",
+    "vi": "Mai bạn có dự họp không?"
+   },
+   {
+    "label": "phủ định",
+    "en": "He didn't attend the training session.",
+    "vi": "Anh ấy không dự buổi đào tạo."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I attended to the meeting.",
+    "right": "I attended the meeting.",
+    "note_vi": "'attend' đi thẳng với tân ngữ, không 'to'."
+   }
+  ],
+  "match": [
+   "attend [0-2] meeting",
+   "attend [0-2] class",
+   "attend [0-2] conference"
+  ],
+  "level": "B1",
+  "topics": [
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 820
+ },
+ {
+  "id": "give-a-presentation",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "presentation",
+  "pos": "noun",
+  "ipa": "/ˌprezənˈteɪʃən/",
+  "meaning_vi": "bài thuyết trình",
+  "chunk": "give a presentation (on something)",
+  "pattern": "give/make + a presentation (on/about + N)",
+  "meaning_vi_chunk": "thuyết trình",
+  "examples": [
+   {
+    "en": "I have to give a presentation on Monday.",
+    "vi": "Thứ Hai tôi phải thuyết trình.",
+    "chunked": "I have to | give a presentation | on Monday."
+   },
+   {
+    "en": "She gave a great presentation about the new product.",
+    "vi": "Cô ấy thuyết trình rất hay về sản phẩm mới.",
+    "chunked": "She gave a great presentation | about the new product."
+   },
+   {
+    "en": "Each group will give a short presentation.",
+    "vi": "Mỗi nhóm sẽ thuyết trình ngắn.",
+    "chunked": "Each group | will give a short presentation."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "He gave his first presentation in English.",
+    "vi": "Anh ấy thuyết trình lần đầu bằng tiếng Anh."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Are you nervous about giving the presentation?",
+    "vi": "Bạn có hồi hộp khi thuyết trình không?"
+   }
+  ],
+  "match": [
+   "give [0-2] presentation",
+   "make [0-2] presentation"
+  ],
+  "level": "B1",
+  "topics": [
+   "office",
+   "academic"
+  ],
+  "reviewed": true,
+  "freq_rank": 1681
+ },
+ {
+  "id": "make-an-appointment",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "appointment",
+  "pos": "noun",
+  "ipa": "/əˈpɔɪntmənt/",
+  "meaning_vi": "cuộc hẹn",
+  "chunk": "make an appointment (with someone)",
+  "pattern": "make/book + an appointment (with + người)",
+  "meaning_vi_chunk": "đặt lịch hẹn",
+  "examples": [
+   {
+    "en": "I need to make an appointment with the dentist.",
+    "vi": "Tôi cần đặt lịch với nha sĩ.",
+    "chunked": "I need | to make an appointment | with the dentist."
+   },
+   {
+    "en": "You can book an appointment online.",
+    "vi": "Bạn có thể đặt lịch hẹn trên mạng.",
+    "chunked": "You can | book an appointment | online."
+   },
+   {
+    "en": "I have an appointment at three o'clock.",
+    "vi": "Tôi có hẹn lúc ba giờ.",
+    "chunked": "I have an appointment | at three o'clock."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "She made an appointment for next Tuesday.",
+    "vi": "Cô ấy đặt lịch hẹn vào thứ Ba tới."
+   },
+   {
+    "label": "phủ định",
+    "en": "Don't come without making an appointment.",
+    "vi": "Đừng đến mà không đặt lịch trước."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I have a date with the doctor.",
+    "right": "I have an appointment with the doctor.",
+    "note_vi": "'date' là hẹn hò; công việc, khám bệnh dùng 'appointment'."
+   }
+  ],
+  "match": [
+   "make [0-2] appointment",
+   "book [0-2] appointment",
+   "have [0-2] appointment"
+  ],
+  "level": "B1",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 1839
+ },
+ {
+  "id": "work-overtime",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "overtime",
+  "pos": "adverb",
+  "ipa": "/ˈoʊvərˌtaɪm/",
+  "meaning_vi": "ngoài giờ",
+  "chunk": "work overtime",
+  "pattern": "work overtime / work late",
+  "meaning_vi_chunk": "làm thêm giờ",
+  "examples": [
+   {
+    "en": "We had to work overtime to finish the order.",
+    "vi": "Chúng tôi phải làm thêm giờ để xong đơn hàng.",
+    "chunked": "We had to | work overtime | to finish the order."
+   },
+   {
+    "en": "She often works late on Fridays.",
+    "vi": "Thứ Sáu cô ấy hay làm muộn.",
+    "chunked": "She often | works late | on Fridays."
+   },
+   {
+    "en": "Do you get paid for working overtime?",
+    "vi": "Làm thêm giờ bạn có được trả tiền không?",
+    "chunked": "Do you | get paid | for working overtime?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "I don't want to work overtime this week.",
+    "vi": "Tuần này tôi không muốn làm thêm giờ."
+   },
+   {
+    "label": "tương lai",
+    "en": "The team will work late tonight.",
+    "vi": "Tối nay cả nhóm sẽ làm muộn."
+   }
+  ],
+  "match": [
+   "work overtime",
+   "work late"
+  ],
+  "level": "B1",
+  "topics": [
+   "office"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "call-in-sick",
+  "type": "phrasal",
+  "pack": "C",
+  "headword": "sick",
+  "pos": "adjective",
+  "ipa": "/sɪk/",
+  "meaning_vi": "ốm",
+  "chunk": "call in sick",
+  "pattern": "call in sick",
+  "meaning_vi_chunk": "gọi báo nghỉ ốm",
+  "examples": [
+   {
+    "en": "He called in sick this morning.",
+    "vi": "Sáng nay anh ấy gọi báo nghỉ ốm.",
+    "chunked": "He called in sick | this morning."
+   },
+   {
+    "en": "If you have a fever, call in sick and stay home.",
+    "vi": "Nếu sốt thì báo nghỉ ốm và ở nhà.",
+    "chunked": "If you have a fever, | call in sick | and stay home."
+   },
+   {
+    "en": "Half the team called in sick on Monday.",
+    "vi": "Thứ Hai nửa nhóm báo ốm.",
+    "chunked": "Half the team | called in sick | on Monday."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "She called in sick twice last month.",
+    "vi": "Tháng trước cô ấy báo ốm hai lần."
+   },
+   {
+    "label": "phủ định",
+    "en": "I never call in sick unless I'm really ill.",
+    "vi": "Tôi chẳng bao giờ báo ốm trừ khi ốm thật."
+   }
+  ],
+  "match": [
+   "call in sick"
+  ],
+  "level": "B1",
+  "topics": [
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 1716
+ },
+ {
+  "id": "work-from-home",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "home",
+  "pos": "noun",
+  "ipa": "/hoʊm/",
+  "meaning_vi": "nhà",
+  "chunk": "work from home",
+  "pattern": "work from home / remotely",
+  "meaning_vi_chunk": "làm việc ở nhà",
+  "examples": [
+   {
+    "en": "I work from home on Wednesdays.",
+    "vi": "Thứ Tư tôi làm việc ở nhà.",
+    "chunked": "I work from home | on Wednesdays."
+   },
+   {
+    "en": "Many companies let staff work from home.",
+    "vi": "Nhiều công ty cho nhân viên làm ở nhà.",
+    "chunked": "Many companies | let staff | work from home."
+   },
+   {
+    "en": "She has been working remotely for two years.",
+    "vi": "Cô ấy làm việc từ xa được hai năm.",
+    "chunked": "She has been working remotely | for two years."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Can I work from home tomorrow?",
+    "vi": "Mai tôi làm ở nhà được không?"
+   },
+   {
+    "label": "phủ định",
+    "en": "He doesn't like working from home.",
+    "vi": "Anh ấy không thích làm việc ở nhà."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I work at home online from my house.",
+    "right": "I work from home.",
+    "note_vi": "Gọn và tự nhiên: work from home."
+   }
+  ],
+  "match": [
+   "work from home",
+   "work remotely"
+  ],
+  "level": "A2",
+  "topics": [
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 161
+ },
+ {
+  "id": "sign-a-contract",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "contract",
+  "pos": "noun",
+  "ipa": "/ˈkɑːnˌtrækt/",
+  "meaning_vi": "hợp đồng",
+  "chunk": "sign a contract",
+  "pattern": "sign + a contract / a form",
+  "meaning_vi_chunk": "ký hợp đồng",
+  "examples": [
+   {
+    "en": "Please read it carefully before you sign the contract.",
+    "vi": "Đọc kỹ trước khi ký hợp đồng nhé.",
+    "chunked": "Please | read it carefully | before you sign the contract."
+   },
+   {
+    "en": "We signed a two-year contract with them.",
+    "vi": "Chúng tôi ký hợp đồng hai năm với họ.",
+    "chunked": "We signed a two-year contract | with them."
+   },
+   {
+    "en": "You need to sign this form here.",
+    "vi": "Bạn cần ký vào mẫu này ở đây.",
+    "chunked": "You need | to sign this form | here."
+   }
+  ],
+  "variations": [
+   {
+    "label": "bị động",
+    "en": "The contract was signed yesterday.",
+    "vi": "Hợp đồng đã được ký hôm qua."
+   },
+   {
+    "label": "phủ định",
+    "en": "Don't sign anything you don't understand.",
+    "vi": "Đừng ký thứ gì bạn không hiểu."
+   }
+  ],
+  "match": [
+   "sign [0-2] contract",
+   "sign [0-2] form"
+  ],
+  "level": "B1",
+  "topics": [
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 714
+ },
+ {
+  "id": "get-promoted",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "promote",
+  "pos": "verb",
+  "ipa": "/prəˈmoʊt/",
+  "meaning_vi": "thăng chức",
+  "chunk": "get promoted",
+  "pattern": "get promoted (to + vị trí)",
+  "meaning_vi_chunk": "được thăng chức",
+  "examples": [
+   {
+    "en": "She got promoted to manager last year.",
+    "vi": "Năm ngoái cô ấy được thăng lên quản lý.",
+    "chunked": "She got promoted | to manager | last year."
+   },
+   {
+    "en": "If you work hard, you'll get promoted.",
+    "vi": "Chăm chỉ thì sẽ được thăng chức.",
+    "chunked": "If you work hard, | you'll get promoted."
+   },
+   {
+    "en": "He was promoted after only six months.",
+    "vi": "Anh ấy được thăng chức chỉ sau sáu tháng.",
+    "chunked": "He was promoted | after only six months."
+   }
+  ],
+  "variations": [
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "My brother has just got promoted.",
+    "vi": "Anh tôi vừa được thăng chức."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "When did you get promoted?",
+    "vi": "Bạn được thăng chức khi nào?"
+   }
+  ],
+  "match": [
+   "get promoted",
+   "be [0-1] promoted"
+  ],
+  "level": "B1",
+  "topics": [
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 1292
+ },
+ {
+  "id": "run-a-business",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "business",
+  "pos": "noun",
+  "ipa": "/ˈbɪznəs/",
+  "meaning_vi": "việc kinh doanh",
+  "chunk": "run a business",
+  "pattern": "run + a business / a shop / a company",
+  "meaning_vi_chunk": "điều hành (việc kinh doanh)",
+  "examples": [
+   {
+    "en": "My aunt runs a small business from home.",
+    "vi": "Dì tôi điều hành một cơ sở kinh doanh nhỏ tại nhà.",
+    "chunked": "My aunt | runs a small business | from home."
+   },
+   {
+    "en": "It's hard to run a restaurant. Running a business takes time.",
+    "vi": "Điều hành nhà hàng rất vất vả. Kinh doanh tốn nhiều thời gian.",
+    "chunked": "It's hard | to run a restaurant. | Running a business | takes time."
+   },
+   {
+    "en": "They have run the shop for twenty years.",
+    "vi": "Họ mở cửa hàng được hai mươi năm.",
+    "chunked": "They have run the shop | for twenty years."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "His father ran a printing company.",
+    "vi": "Bố anh ấy từng điều hành công ty in."
+   },
+   {
+    "label": "tương lai",
+    "en": "She will run the family business one day.",
+    "vi": "Một ngày cô ấy sẽ điều hành công việc của gia đình."
+   }
+  ],
+  "match": [
+   "run [0-2] business",
+   "run [0-2] shop",
+   "run [0-2] company"
+  ],
+  "level": "B1",
+  "topics": [
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 211
+ },
+ {
+  "id": "be-in-charge-of",
+  "type": "fixed",
+  "pack": "C",
+  "headword": "charge",
+  "pos": "noun",
+  "ipa": "/tʃɑːrdʒ/",
+  "meaning_vi": "phụ trách",
+  "chunk": "be in charge of something",
+  "pattern": "be in charge of + N / V-ing",
+  "meaning_vi_chunk": "phụ trách, chịu trách nhiệm",
+  "examples": [
+   {
+    "en": "Who is in charge of this project?",
+    "vi": "Ai phụ trách dự án này?",
+    "chunked": "Who is in charge of | this project?"
+   },
+   {
+    "en": "She is in charge of hiring new staff.",
+    "vi": "Cô ấy phụ trách tuyển nhân viên mới.",
+    "chunked": "She is in charge of | hiring | new staff."
+   },
+   {
+    "en": "I was in charge of the food at the party.",
+    "vi": "Tôi lo phần đồ ăn ở bữa tiệc.",
+    "chunked": "I was in charge of | the food | at the party."
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "You will be in charge of the team next month.",
+    "vi": "Tháng sau bạn sẽ phụ trách nhóm."
+   },
+   {
+    "label": "phủ định",
+    "en": "He isn't in charge of the budget.",
+    "vi": "Anh ấy không phụ trách ngân sách."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "She is in charge for marketing.",
+    "right": "She is in charge of marketing.",
+    "note_vi": "Phụ trách: in charge OF."
+   }
+  ],
+  "notes_vi": "Gần nghĩa: be responsible for.",
+  "match": [
+   "be [0-2] in charge of [1-3]"
+  ],
+  "level": "B1",
+  "topics": [
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 498
+ },
+ {
+  "id": "take-notes",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "note",
+  "pos": "noun",
+  "ipa": "/noʊt/",
+  "meaning_vi": "ghi chú",
+  "chunk": "take notes",
+  "pattern": "take/make + notes",
+  "meaning_vi_chunk": "ghi chép",
+  "examples": [
+   {
+    "en": "I always take notes during meetings.",
+    "vi": "Tôi luôn ghi chép trong các cuộc họp.",
+    "chunked": "I always | take notes | during meetings."
+   },
+   {
+    "en": "Did you take any notes in class?",
+    "vi": "Bạn có ghi chép gì trong lớp không?",
+    "chunked": "Did you | take any notes | in class?"
+   },
+   {
+    "en": "She made notes while reading the book.",
+    "vi": "Cô ấy ghi chú khi đọc sách.",
+    "chunked": "She made notes | while reading | the book."
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "I will take notes for you.",
+    "vi": "Tôi sẽ ghi chép giúp bạn."
+   },
+   {
+    "label": "phủ định",
+    "en": "He doesn't take notes, he records everything.",
+    "vi": "Anh ấy không ghi chép mà ghi âm hết."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I wrote notes in the lesson.",
+    "right": "I took notes in the lesson.",
+    "note_vi": "Ghi chép: TAKE notes."
+   }
+  ],
+  "match": [
+   "take [0-1] notes",
+   "make [0-1] notes"
+  ],
+  "level": "A2",
+  "topics": [
+   "academic",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 384
+ },
+ {
+  "id": "hand-in",
+  "type": "phrasal",
+  "pack": "C",
+  "headword": "hand",
+  "pos": "noun",
+  "ipa": "/hænd/",
+  "meaning_vi": "tay",
+  "chunk": "hand in something",
+  "pattern": "hand in + N / hand + N + in",
+  "meaning_vi_chunk": "nộp (bài, đơn)",
+  "examples": [
+   {
+    "en": "Please hand in your homework on Monday.",
+    "vi": "Vui lòng nộp bài tập vào thứ Hai.",
+    "chunked": "Please | hand in | your homework | on Monday."
+   },
+   {
+    "en": "She handed in her report a day early.",
+    "vi": "Cô ấy nộp báo cáo sớm một ngày.",
+    "chunked": "She handed in | her report | a day early."
+   },
+   {
+    "en": "Don't forget to hand it in.",
+    "vi": "Đừng quên nộp nó nhé.",
+    "chunked": "Don't forget | to hand it in."
+   }
+  ],
+  "variations": [
+   {
+    "label": "bị động",
+    "en": "All essays must be handed in by Friday.",
+    "vi": "Mọi bài luận phải được nộp trước thứ Sáu."
+   },
+   {
+    "label": "quá khứ",
+    "en": "He handed in his resignation last week.",
+    "vi": "Tuần trước anh ấy nộp đơn nghỉ việc."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Hand in it tomorrow.",
+    "right": "Hand it in tomorrow.",
+    "note_vi": "Đại từ đứng giữa: hand it in."
+   }
+  ],
+  "notes_vi": "Gần nghĩa: submit (trang trọng).",
+  "match": [
+   "hand in [1-3]",
+   "hand [1-3] in"
+  ],
+  "level": "B1",
+  "topics": [
+   "academic",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 198
+ },
+ {
+  "id": "carry-out",
+  "type": "phrasal",
+  "pack": "C",
+  "headword": "carry",
+  "pos": "verb",
+  "ipa": "/ˈkæri/",
+  "meaning_vi": "mang",
+  "chunk": "carry out (research/a plan)",
+  "pattern": "carry out + N / carry + N + out",
+  "meaning_vi_chunk": "thực hiện, tiến hành",
+  "examples": [
+   {
+    "en": "The team carried out a survey of 500 people.",
+    "vi": "Nhóm đã tiến hành khảo sát 500 người.",
+    "chunked": "The team | carried out | a survey | of 500 people."
+   },
+   {
+    "en": "We need to carry out more tests.",
+    "vi": "Chúng ta cần tiến hành thêm thử nghiệm.",
+    "chunked": "We need | to carry out | more tests."
+   },
+   {
+    "en": "The plan was carried out successfully.",
+    "vi": "Kế hoạch đã được thực hiện thành công.",
+    "chunked": "The plan | was carried out | successfully."
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "They will carry out repairs next week.",
+    "vi": "Tuần sau họ sẽ tiến hành sửa chữa."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Who carried out the study?",
+    "vi": "Ai đã thực hiện nghiên cứu?"
+   }
+  ],
+  "notes_vi": "Hay dùng: carry out research / a survey / an experiment / a plan.",
+  "match": [
+   "carry out [1-3]",
+   "carry [1-3] out"
+  ],
+  "level": "B1",
+  "topics": [
+   "academic",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 446
+ },
+ {
+  "id": "draw-a-conclusion",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "conclusion",
+  "pos": "noun",
+  "ipa": "/kənˈkluːʒən/",
+  "meaning_vi": "kết luận",
+  "chunk": "draw a conclusion (from something)",
+  "pattern": "draw/reach + a conclusion (from + N)",
+  "meaning_vi_chunk": "rút ra kết luận",
+  "examples": [
+   {
+    "en": "Don't draw conclusions too quickly.",
+    "vi": "Đừng vội kết luận.",
+    "chunked": "Don't | draw conclusions | too quickly."
+   },
+   {
+    "en": "What conclusion can we draw from these results? We can draw a clear conclusion.",
+    "vi": "Từ kết quả này ta rút ra kết luận gì? Ta có thể rút ra kết luận rõ ràng.",
+    "chunked": "What conclusion | can we draw | from these results? | We can draw a clear conclusion."
+   },
+   {
+    "en": "After a long talk, they reached a conclusion.",
+    "vi": "Sau cuộc nói chuyện dài, họ đi đến kết luận.",
+    "chunked": "After a long talk, | they reached a conclusion."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "The researchers drew a simple conclusion.",
+    "vi": "Các nhà nghiên cứu rút ra một kết luận đơn giản."
+   },
+   {
+    "label": "phủ định",
+    "en": "We can't draw a conclusion from one test.",
+    "vi": "Không thể kết luận chỉ từ một lần thử."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "We made a conclusion.",
+    "right": "We drew a conclusion.",
+    "note_vi": "Rút ra kết luận: DRAW / REACH a conclusion."
+   }
+  ],
+  "match": [
+   "draw [0-2] conclusion",
+   "reach [0-2] conclusion"
+  ],
+  "level": "B1",
+  "topics": [
+   "academic"
+  ],
+  "reviewed": true,
+  "freq_rank": 931
+ },
+ {
+  "id": "focus-on",
+  "type": "phrasal",
+  "pack": "C",
+  "headword": "focus",
+  "pos": "verb",
+  "ipa": "/ˈfoʊkəs/",
+  "meaning_vi": "tập trung",
+  "chunk": "focus on something",
+  "pattern": "focus on + N / V-ing",
+  "meaning_vi_chunk": "tập trung vào",
+  "examples": [
+   {
+    "en": "Let's focus on the main problem.",
+    "vi": "Mình tập trung vào vấn đề chính.",
+    "chunked": "Let's | focus on | the main problem."
+   },
+   {
+    "en": "I can't focus on my work with this noise.",
+    "vi": "Ồn thế này tôi không tập trung làm việc được.",
+    "chunked": "I can't | focus on | my work | with this noise."
+   },
+   {
+    "en": "This course focuses on speaking skills.",
+    "vi": "Khoá học tập trung vào kỹ năng nói.",
+    "chunked": "This course | focuses on | speaking skills."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "She focused on her studies last year.",
+    "vi": "Năm ngoái cô ấy tập trung vào việc học."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "What should we focus on first?",
+    "vi": "Chúng ta nên tập trung vào cái gì trước?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Focus in your work.",
+    "right": "Focus on your work.",
+    "note_vi": "Tập trung vào: focus ON."
+   }
+  ],
+  "match": [
+   "focus on [1-3]",
+   "concentrate on [1-3]"
+  ],
+  "level": "B1",
+  "topics": [
+   "academic",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 550
+ },
+ {
+  "id": "according-to",
+  "type": "fixed",
+  "pack": "C",
+  "headword": "accord",
+  "pos": "noun",
+  "ipa": "/əˈkɔːrd/",
+  "meaning_vi": "sự phù hợp",
+  "chunk": "according to someone/something",
+  "pattern": "according to + nguồn",
+  "meaning_vi_chunk": "theo (nguồn tin, ai đó)",
+  "examples": [
+   {
+    "en": "According to the weather forecast, it will rain.",
+    "vi": "Theo dự báo thời tiết, trời sẽ mưa.",
+    "chunked": "According to | the weather forecast, | it will rain."
+   },
+   {
+    "en": "According to my teacher, this word is very common.",
+    "vi": "Theo cô giáo tôi, từ này rất thông dụng.",
+    "chunked": "According to | my teacher, | this word | is very common."
+   },
+   {
+    "en": "Everything went according to plan.",
+    "vi": "Mọi thứ diễn ra đúng kế hoạch.",
+    "chunked": "Everything | went according to | plan."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "According to the report, sales fell by 5%.",
+    "vi": "Theo báo cáo, doanh số giảm 5%."
+   },
+   {
+    "label": "quá khứ",
+    "en": "According to her, the meeting was cancelled.",
+    "vi": "Theo cô ấy thì cuộc họp đã bị huỷ."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "According to me, it's a good idea.",
+    "right": "In my opinion, it's a good idea.",
+    "note_vi": "Không nói 'according to me'; dùng 'in my opinion'."
+   }
+  ],
+  "match": [
+   "according to [1-3]"
+  ],
+  "level": "B1",
+  "topics": [
+   "academic"
+  ],
+  "reviewed": true,
+  "freq_rank": 522
+ },
+ {
+  "id": "on-the-other-hand",
+  "type": "frame",
+  "pack": "C",
+  "headword": "hand",
+  "pos": "noun",
+  "ipa": "/hænd/",
+  "meaning_vi": "tay",
+  "chunk": "on the other hand",
+  "pattern": "On the one hand ..., on the other hand ...",
+  "meaning_vi_chunk": "mặt khác",
+  "examples": [
+   {
+    "en": "The city is exciting. On the other hand, it's very expensive.",
+    "vi": "Thành phố thì sôi động. Mặt khác, nó rất đắt đỏ.",
+    "chunked": "The city | is exciting. | On the other hand, | it's very expensive."
+   },
+   {
+    "en": "On the other hand, working from home can feel lonely.",
+    "vi": "Mặt khác, làm việc ở nhà có thể thấy cô đơn.",
+    "chunked": "On the other hand, | working from home | can feel lonely."
+   },
+   {
+    "en": "This phone is cheap. On the other hand, the battery is weak.",
+    "vi": "Điện thoại này rẻ. Mặt khác, pin yếu.",
+    "chunked": "This phone | is cheap. | On the other hand, | the battery is weak."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "On the other hand, students have more free time.",
+    "vi": "Mặt khác, sinh viên có nhiều thời gian rảnh hơn."
+   },
+   {
+    "label": "rút gọn",
+    "en": "On the other hand, maybe not.",
+    "vi": "Nhưng mặt khác, có lẽ không."
+   }
+  ],
+  "notes_vi": "Dùng để đưa ra ý trái ngược; khác 'in addition' (bổ sung).",
+  "match": [
+   "on the other hand"
+  ],
+  "level": "B1",
+  "topics": [
+   "academic"
+  ],
+  "reviewed": true,
+  "freq_rank": 198
+ },
+ {
+  "id": "as-a-result",
+  "type": "frame",
+  "pack": "C",
+  "headword": "result",
+  "pos": "noun",
+  "ipa": "/rɪˈzʌlt/",
+  "meaning_vi": "kết quả",
+  "chunk": "as a result (of something)",
+  "pattern": "As a result, + mệnh đề / as a result of + N",
+  "meaning_vi_chunk": "kết quả là, do đó",
+  "examples": [
+   {
+    "en": "It rained all week. As a result, the match was cancelled.",
+    "vi": "Mưa cả tuần. Kết quả là trận đấu bị huỷ.",
+    "chunked": "It rained all week. | As a result, | the match was cancelled."
+   },
+   {
+    "en": "He didn't study. As a result, he failed the test.",
+    "vi": "Anh ấy không học. Kết quả là trượt bài kiểm tra.",
+    "chunked": "He didn't study. | As a result, | he failed the test."
+   },
+   {
+    "en": "The road was closed as a result of the flood.",
+    "vi": "Con đường bị đóng do lũ.",
+    "chunked": "The road was closed | as a result of | the flood."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "Sales went up as a result of the new ads.",
+    "vi": "Doanh số tăng nhờ quảng cáo mới."
+   },
+   {
+    "label": "quá khứ",
+    "en": "As a result, we lost a lot of money.",
+    "vi": "Kết quả là chúng tôi mất nhiều tiền."
+   }
+  ],
+  "match": [
+   "as a result"
+  ],
+  "level": "B1",
+  "topics": [
+   "academic",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 233
+ },
+ {
+  "id": "in-addition",
+  "type": "frame",
+  "pack": "C",
+  "headword": "addition",
+  "pos": "noun",
+  "ipa": "/əˈdɪʃən/",
+  "meaning_vi": "sự thêm vào",
+  "chunk": "in addition (to something)",
+  "pattern": "In addition, + mệnh đề / in addition to + N",
+  "meaning_vi_chunk": "ngoài ra, thêm vào đó",
+  "examples": [
+   {
+    "en": "The hotel has a pool. In addition, breakfast is free.",
+    "vi": "Khách sạn có hồ bơi. Ngoài ra, bữa sáng miễn phí.",
+    "chunked": "The hotel | has a pool. | In addition, | breakfast is free."
+   },
+   {
+    "en": "In addition to English, she speaks Korean.",
+    "vi": "Ngoài tiếng Anh, cô ấy còn nói tiếng Hàn.",
+    "chunked": "In addition to | English, | she speaks Korean."
+   },
+   {
+    "en": "In addition, you will get a free gift.",
+    "vi": "Thêm vào đó, bạn sẽ nhận một món quà miễn phí.",
+    "chunked": "In addition, | you will get | a free gift."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "In addition to the salary, staff get a bonus.",
+    "vi": "Ngoài lương, nhân viên còn được thưởng."
+   },
+   {
+    "label": "rút gọn",
+    "en": "In addition, parking is free.",
+    "vi": "Ngoài ra, gửi xe miễn phí."
+   }
+  ],
+  "match": [
+   "in addition"
+  ],
+  "level": "B1",
+  "topics": [
+   "academic",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 707
+ },
+ {
+  "id": "for-example",
+  "type": "frame",
+  "pack": "C",
+  "headword": "example",
+  "pos": "noun",
+  "ipa": "/ɪɡˈzæmpl/",
+  "meaning_vi": "ví dụ",
+  "chunk": "for example / for instance",
+  "pattern": "for example / for instance, + ví dụ",
+  "meaning_vi_chunk": "ví dụ (như)",
+  "examples": [
+   {
+    "en": "Many fruits, for example mango and papaya, grow here.",
+    "vi": "Nhiều loại quả, ví dụ xoài và đu đủ, mọc ở đây.",
+    "chunked": "Many fruits, | for example | mango and papaya, | grow here."
+   },
+   {
+    "en": "You can save money. For instance, cook at home.",
+    "vi": "Bạn có thể tiết kiệm. Ví dụ, nấu ăn ở nhà.",
+    "chunked": "You can save money. | For instance, | cook at home."
+   },
+   {
+    "en": "Some words, for example 'read', have two pronunciations.",
+    "vi": "Một số từ, ví dụ 'read', có hai cách đọc.",
+    "chunked": "Some words, | for example | 'read', | have two pronunciations."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "Some cities, for example Hue, are very quiet.",
+    "vi": "Một số thành phố, ví dụ Huế, rất yên bình."
+   },
+   {
+    "label": "rút gọn",
+    "en": "For example, this one.",
+    "vi": "Ví dụ như cái này."
+   }
+  ],
+  "notes_vi": "Viết tắt: e.g. (trong văn viết).",
+  "match": [
+   "for example",
+   "for instance"
+  ],
+  "level": "A2",
+  "topics": [
+   "academic"
+  ],
+  "reviewed": true,
+  "freq_rank": 235
+ },
+ {
+  "id": "in-fact",
+  "type": "frame",
+  "pack": "C",
+  "headword": "fact",
+  "pos": "noun",
+  "ipa": "/fækt/",
+  "meaning_vi": "sự thật",
+  "chunk": "in fact",
+  "pattern": "in fact / actually",
+  "meaning_vi_chunk": "thật ra, trên thực tế",
+  "examples": [
+   {
+    "en": "I thought it was hard. In fact, it was easy.",
+    "vi": "Tôi tưởng khó. Thật ra lại dễ.",
+    "chunked": "I thought it was hard. | In fact, | it was easy."
+   },
+   {
+    "en": "He looks young. In fact, he is over fifty.",
+    "vi": "Trông anh ấy trẻ. Thật ra đã ngoài năm mươi.",
+    "chunked": "He looks young. | In fact, | he is over fifty."
+   },
+   {
+    "en": "In fact, most people don't read the instructions.",
+    "vi": "Thực tế, hầu hết mọi người không đọc hướng dẫn.",
+    "chunked": "In fact, | most people | don't read | the instructions."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "In fact, the shop opens at eight.",
+    "vi": "Thật ra cửa hàng mở lúc tám giờ."
+   },
+   {
+    "label": "rút gọn",
+    "en": "In fact, no.",
+    "vi": "Thật ra là không."
+   }
+  ],
+  "match": [
+   "in fact"
+  ],
+  "level": "A2",
+  "topics": [
+   "academic",
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 202
+ },
+ {
+  "id": "run-errands",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "errand",
+  "pos": "noun",
+  "ipa": "/ˈerənd/",
+  "meaning_vi": "việc vặt",
+  "chunk": "run errands",
+  "pattern": "run (an) errand(s)",
+  "meaning_vi_chunk": "chạy việc vặt",
+  "examples": [
+   {
+    "en": "I have to run some errands this morning.",
+    "vi": "Sáng nay tôi phải đi lo mấy việc vặt.",
+    "chunked": "I have to | run some errands | this morning."
+   },
+   {
+    "en": "She runs errands for her grandmother.",
+    "vi": "Cô ấy chạy việc vặt cho bà.",
+    "chunked": "She runs errands | for her grandmother."
+   },
+   {
+    "en": "Can you run an errand for me?",
+    "vi": "Bạn chạy giúp tôi một việc được không?",
+    "chunked": "Can you | run an errand | for me?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "We ran errands all Saturday.",
+    "vi": "Cả thứ Bảy chúng tôi chạy việc vặt."
+   },
+   {
+    "label": "tương lai",
+    "en": "I will run a few errands after work.",
+    "vi": "Tan làm tôi sẽ đi lo vài việc."
+   }
+  ],
+  "notes_vi": "Việc vặt: đi ngân hàng, mua đồ, gửi thư...",
+  "match": [
+   "run [0-1] errands",
+   "run [0-1] errand"
+  ],
+  "level": "B1",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "do-the-laundry",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "laundry",
+  "pos": "noun",
+  "ipa": "/ˈlɔːndri/",
+  "meaning_vi": "đồ giặt",
+  "chunk": "do the laundry",
+  "pattern": "do the laundry / the washing",
+  "meaning_vi_chunk": "giặt đồ",
+  "examples": [
+   {
+    "en": "I do the laundry every Sunday.",
+    "vi": "Chủ nhật nào tôi cũng giặt đồ.",
+    "chunked": "I do the laundry | every Sunday."
+   },
+   {
+    "en": "Who does the washing in your house?",
+    "vi": "Nhà bạn ai giặt đồ?",
+    "chunked": "Who | does the washing | in your house?"
+   },
+   {
+    "en": "I need to do some laundry tonight.",
+    "vi": "Tối nay tôi cần giặt ít đồ.",
+    "chunked": "I need | to do some laundry | tonight."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "He did the laundry and cleaned the kitchen.",
+    "vi": "Anh ấy giặt đồ và dọn bếp."
+   },
+   {
+    "label": "phủ định",
+    "en": "I didn't do the laundry this week.",
+    "vi": "Tuần này tôi chưa giặt đồ."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I wash the laundry clothes.",
+    "right": "I do the laundry.",
+    "note_vi": "Giặt đồ: DO the laundry."
+   }
+  ],
+  "match": [
+   "do [0-1] laundry",
+   "do [0-1] washing"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "pay-the-bills",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "bill",
+  "pos": "noun",
+  "ipa": "/bɪl/",
+  "meaning_vi": "hoá đơn",
+  "chunk": "pay the bills",
+  "pattern": "pay + the bill(s) / the rent",
+  "meaning_vi_chunk": "trả hoá đơn / tiền nhà",
+  "examples": [
+   {
+    "en": "I pay the bills online every month.",
+    "vi": "Tháng nào tôi cũng trả hoá đơn trên mạng.",
+    "chunked": "I pay the bills | online | every month."
+   },
+   {
+    "en": "Can we pay the bill, please?",
+    "vi": "Cho chúng tôi thanh toán nhé.",
+    "chunked": "Can we | pay the bill, | please?"
+   },
+   {
+    "en": "She works two jobs to pay the rent.",
+    "vi": "Cô ấy làm hai việc để trả tiền nhà.",
+    "chunked": "She works two jobs | to pay the rent."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "Did you pay the electricity bill?",
+    "vi": "Bạn trả tiền điện chưa?"
+   },
+   {
+    "label": "phủ định",
+    "en": "He forgot to pay the water bill.",
+    "vi": "Anh ấy quên trả tiền nước."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Can I pay for the bill?",
+    "right": "Can I pay the bill?",
+    "note_vi": "Trả hoá đơn: pay THE BILL (không 'for')."
+   }
+  ],
+  "match": [
+   "pay [0-2] bills",
+   "pay [0-2] bill",
+   "pay [0-2] rent"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 888
+ },
+ {
+  "id": "book-a-table",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "book",
+  "pos": "verb",
+  "ipa": "/bʊk/",
+  "meaning_vi": "đặt",
+  "chunk": "book a table/room",
+  "pattern": "book + a table / a room / a ticket",
+  "meaning_vi_chunk": "đặt bàn / phòng / vé",
+  "examples": [
+   {
+    "en": "I'd like to book a table for four.",
+    "vi": "Tôi muốn đặt bàn cho bốn người.",
+    "chunked": "I'd like | to book a table | for four."
+   },
+   {
+    "en": "We booked a room near the beach.",
+    "vi": "Chúng tôi đặt phòng gần biển.",
+    "chunked": "We booked a room | near the beach."
+   },
+   {
+    "en": "Have you booked the tickets yet?",
+    "vi": "Bạn đã đặt vé chưa?",
+    "chunked": "Have you | booked the tickets | yet?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "bị động",
+    "en": "The hotel is fully booked.",
+    "vi": "Khách sạn đã kín phòng."
+   },
+   {
+    "label": "tương lai",
+    "en": "I will book the flights tonight.",
+    "vi": "Tối nay tôi sẽ đặt vé máy bay."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I ordered a room in the hotel.",
+    "right": "I booked a room in the hotel.",
+    "note_vi": "Đặt trước phòng, bàn, vé: BOOK (order = gọi món, đặt hàng)."
+   }
+  ],
+  "match": [
+   "book [0-2] table",
+   "book [0-2] room",
+   "book [0-2] ticket",
+   "book [0-2] tickets"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "travel"
+  ],
+  "reviewed": true,
+  "freq_rank": 171
+ },
+ {
+  "id": "get-stuck-in-traffic",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "traffic",
+  "pos": "noun",
+  "ipa": "/ˈtræfɪk/",
+  "meaning_vi": "giao thông",
+  "chunk": "get stuck in traffic",
+  "pattern": "get/be stuck in traffic",
+  "meaning_vi_chunk": "bị kẹt xe",
+  "examples": [
+   {
+    "en": "Sorry I'm late, I got stuck in traffic.",
+    "vi": "Xin lỗi tôi đến muộn, tôi bị kẹt xe.",
+    "chunked": "Sorry I'm late, | I got stuck in traffic."
+   },
+   {
+    "en": "We were stuck in traffic for an hour.",
+    "vi": "Chúng tôi bị kẹt xe một tiếng.",
+    "chunked": "We were stuck in traffic | for an hour."
+   },
+   {
+    "en": "Leave early or you'll get stuck in heavy traffic.",
+    "vi": "Đi sớm không thì bị kẹt xe nặng đấy.",
+    "chunked": "Leave early | or you'll get stuck in | heavy traffic."
+   }
+  ],
+  "variations": [
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "I have been stuck in traffic since six.",
+    "vi": "Tôi bị kẹt xe từ sáu giờ."
+   },
+   {
+    "label": "phủ định",
+    "en": "We didn't get stuck in traffic today.",
+    "vi": "Hôm nay chúng tôi không bị kẹt xe."
+   }
+  ],
+  "notes_vi": "Gần nghĩa: traffic jam (tắc đường).",
+  "match": [
+   "stuck in [0-1] traffic"
+  ],
+  "level": "B1",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 1225
+ },
+ {
+  "id": "give-sb-a-lift",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "lift",
+  "pos": "noun",
+  "ipa": "/lɪft/",
+  "meaning_vi": "việc cho đi nhờ",
+  "chunk": "give someone a lift/ride",
+  "pattern": "give + O + a lift/ride (to + nơi)",
+  "meaning_vi_chunk": "cho ai đi nhờ xe",
+  "examples": [
+   {
+    "en": "Can you give me a lift to the station?",
+    "vi": "Bạn cho tôi đi nhờ ra ga được không?",
+    "chunked": "Can you | give me a lift | to the station?"
+   },
+   {
+    "en": "My neighbor gave us a ride home.",
+    "vi": "Hàng xóm cho chúng tôi đi nhờ về nhà.",
+    "chunked": "My neighbor | gave us a ride | home."
+   },
+   {
+    "en": "I'll give you a lift if you're ready.",
+    "vi": "Nếu bạn sẵn sàng thì tôi chở đi.",
+    "chunked": "I'll give you a lift | if you're ready."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "She gave me a lift to work.",
+    "vi": "Cô ấy cho tôi đi nhờ đến chỗ làm."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Do you need a lift?",
+    "vi": "Bạn có cần đi nhờ không?"
+   }
+  ],
+  "notes_vi": "lift (Anh-Anh), ride (Anh-Mỹ).",
+  "match": [
+   "give [1-2] lift",
+   "give [1-2] ride"
+  ],
+  "level": "B1",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 1167
+ },
+ {
+  "id": "have-a-day-off",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "day",
+  "pos": "noun",
+  "ipa": "/deɪ/",
+  "meaning_vi": "ngày",
+  "chunk": "have/take a day off",
+  "pattern": "have/take + a day off",
+  "meaning_vi_chunk": "nghỉ một ngày (không làm)",
+  "examples": [
+   {
+    "en": "I'm taking a day off tomorrow.",
+    "vi": "Mai tôi nghỉ một ngày.",
+    "chunked": "I'm taking a day off | tomorrow."
+   },
+   {
+    "en": "She had a day off and went shopping.",
+    "vi": "Cô ấy được nghỉ một ngày và đi mua sắm.",
+    "chunked": "She had a day off | and went shopping."
+   },
+   {
+    "en": "You look tired. Take a few days off.",
+    "vi": "Trông bạn mệt quá. Nghỉ vài ngày đi.",
+    "chunked": "You look tired. | Take a few days off."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Can I take a day off next Friday?",
+    "vi": "Thứ Sáu tới tôi nghỉ một ngày được không?"
+   },
+   {
+    "label": "phủ định",
+    "en": "He hasn't had a day off for months.",
+    "vi": "Mấy tháng nay anh ấy không được nghỉ ngày nào."
+   }
+  ],
+  "match": [
+   "have [0-1] day off",
+   "take [0-1] day off",
+   "take [0-2] days off"
+  ],
+  "level": "B1",
+  "topics": [
+   "office",
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 85
+ },
+ {
+  "id": "catch-up-with",
+  "type": "phrasal",
+  "pack": "C",
+  "headword": "catch",
+  "pos": "verb",
+  "ipa": "/kætʃ/",
+  "meaning_vi": "bắt",
+  "chunk": "catch up with someone",
+  "pattern": "catch up (with + người / on + việc)",
+  "meaning_vi_chunk": "gặp lại hàn huyên; bắt kịp",
+  "examples": [
+   {
+    "en": "Let's meet for coffee and catch up.",
+    "vi": "Gặp nhau uống cà phê hàn huyên nhé.",
+    "chunked": "Let's meet | for coffee | and catch up."
+   },
+   {
+    "en": "I need to catch up on my emails.",
+    "vi": "Tôi cần xử lý cho kịp đống email.",
+    "chunked": "I need | to catch up on | my emails."
+   },
+   {
+    "en": "She ran to catch up with her friends.",
+    "vi": "Cô ấy chạy để đuổi kịp bạn bè.",
+    "chunked": "She ran | to catch up with | her friends."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "We caught up with old classmates at the reunion.",
+    "vi": "Chúng tôi hàn huyên với bạn cũ ở buổi họp lớp."
+   },
+   {
+    "label": "tương lai",
+    "en": "I will catch up on sleep this weekend.",
+    "vi": "Cuối tuần tôi sẽ ngủ bù."
+   }
+  ],
+  "match": [
+   "catch up with [1-3]",
+   "catch up on [1-3]",
+   "catch up"
+  ],
+  "level": "B1",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 683
+ },
+ {
+  "id": "keep-in-touch",
+  "type": "fixed",
+  "pack": "C",
+  "headword": "touch",
+  "pos": "noun",
+  "ipa": "/tʌtʃ/",
+  "meaning_vi": "sự liên lạc",
+  "chunk": "keep in touch (with someone)",
+  "pattern": "keep/stay in touch (with + người)",
+  "meaning_vi_chunk": "giữ liên lạc",
+  "examples": [
+   {
+    "en": "Let's keep in touch after the course ends!",
+    "vi": "Học xong mình vẫn giữ liên lạc nhé!",
+    "chunked": "Let's | keep in touch | after the course ends!"
+   },
+   {
+    "en": "I still stay in touch with my school friends. We keep in touch online.",
+    "vi": "Tôi vẫn giữ liên lạc với bạn học. Chúng tôi liên lạc qua mạng.",
+    "chunked": "I still | stay in touch with | my school friends. | We keep in touch online."
+   },
+   {
+    "en": "Please get in touch with our office for details.",
+    "vi": "Vui lòng liên hệ văn phòng để biết chi tiết.",
+    "chunked": "Please | get in touch with | our office | for details."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "We kept in touch after the trip.",
+    "vi": "Sau chuyến đi chúng tôi vẫn giữ liên lạc."
+   },
+   {
+    "label": "phủ định",
+    "en": "They didn't keep in touch after school.",
+    "vi": "Ra trường họ không giữ liên lạc."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Let's keep contact.",
+    "right": "Let's keep in touch.",
+    "note_vi": "Giữ liên lạc: keep in touch."
+   }
+  ],
+  "notes_vi": "get in touch with = liên hệ (lần đầu).",
+  "match": [
+   "keep in touch",
+   "stay in touch",
+   "get in touch with [1-3]"
+  ],
+  "level": "B1",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 834
+ },
+ {
+  "id": "wait-in-line",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "line",
+  "pos": "noun",
+  "ipa": "/laɪn/",
+  "meaning_vi": "hàng",
+  "chunk": "wait in line",
+  "pattern": "wait/stand in line (for + N)",
+  "meaning_vi_chunk": "xếp hàng (chờ)",
+  "examples": [
+   {
+    "en": "We waited in line for an hour.",
+    "vi": "Chúng tôi xếp hàng một tiếng.",
+    "chunked": "We waited in line | for an hour."
+   },
+   {
+    "en": "Please stand in line and wait your turn.",
+    "vi": "Vui lòng xếp hàng chờ đến lượt.",
+    "chunked": "Please | stand in line | and wait your turn."
+   },
+   {
+    "en": "People queued up to buy tickets.",
+    "vi": "Mọi người xếp hàng mua vé.",
+    "chunked": "People | queued up | to buy tickets."
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "I don't like waiting in line.",
+    "vi": "Tôi không thích xếp hàng."
+   },
+   {
+    "label": "tương lai",
+    "en": "We will have to wait in line at the museum.",
+    "vi": "Ở bảo tàng mình sẽ phải xếp hàng."
+   }
+  ],
+  "notes_vi": "queue (Anh-Anh) = line (Anh-Mỹ).",
+  "match": [
+   "wait in line",
+   "stand in line",
+   "queue up"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 274
+ },
+ {
+  "id": "take-turns",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "turn",
+  "pos": "noun",
+  "ipa": "/tɜːrn/",
+  "meaning_vi": "lượt",
+  "chunk": "take turns (doing something)",
+  "pattern": "take turns + V-ing / to V",
+  "meaning_vi_chunk": "thay phiên nhau",
+  "examples": [
+   {
+    "en": "We take turns cooking dinner.",
+    "vi": "Chúng tôi thay phiên nhau nấu bữa tối.",
+    "chunked": "We take turns | cooking | dinner."
+   },
+   {
+    "en": "The kids took turns on the swing.",
+    "vi": "Bọn trẻ thay phiên nhau chơi xích đu.",
+    "chunked": "The kids | took turns | on the swing."
+   },
+   {
+    "en": "Let's take turns driving on the long trip.",
+    "vi": "Đường dài mình thay phiên nhau lái nhé.",
+    "chunked": "Let's | take turns | driving | on the long trip."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "They took turns reading aloud.",
+    "vi": "Họ thay phiên nhau đọc to."
+   },
+   {
+    "label": "phủ định",
+    "en": "They don't take turns, so they argue.",
+    "vi": "Họ không thay phiên nên cãi nhau."
+   }
+  ],
+  "notes_vi": "It's your turn = Đến lượt bạn.",
+  "match": [
+   "take turns"
+  ],
+  "level": "B1",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 194
+ },
+ {
+  "id": "go-to-bed",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "bed",
+  "pos": "noun",
+  "ipa": "/bed/",
+  "meaning_vi": "giường",
+  "chunk": "go to bed (early/late)",
+  "pattern": "go to bed + early/late",
+  "meaning_vi_chunk": "đi ngủ",
+  "examples": [
+   {
+    "en": "I usually go to bed at eleven.",
+    "vi": "Tôi thường đi ngủ lúc mười một giờ.",
+    "chunked": "I usually | go to bed | at eleven."
+   },
+   {
+    "en": "You should go to bed early tonight.",
+    "vi": "Tối nay bạn nên ngủ sớm.",
+    "chunked": "You should | go to bed early | tonight."
+   },
+   {
+    "en": "The kids went to bed after the film.",
+    "vi": "Xem phim xong bọn trẻ đi ngủ.",
+    "chunked": "The kids | went to bed | after the film."
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "Don't go to bed too late.",
+    "vi": "Đừng đi ngủ muộn quá."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "What time do you go to bed?",
+    "vi": "Bạn đi ngủ lúc mấy giờ?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I go to the bed at ten.",
+    "right": "I go to bed at ten.",
+    "note_vi": "Không có 'the': go to bed."
+   }
+  ],
+  "match": [
+   "go to bed"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 694
+ },
+ {
+  "id": "fall-asleep",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "asleep",
+  "pos": "adjective",
+  "ipa": "/əˈsliːp/",
+  "meaning_vi": "đang ngủ",
+  "chunk": "fall asleep",
+  "pattern": "fall asleep",
+  "meaning_vi_chunk": "ngủ thiếp đi",
+  "examples": [
+   {
+    "en": "I fell asleep on the sofa.",
+    "vi": "Tôi ngủ quên trên ghế sofa.",
+    "chunked": "I fell asleep | on the sofa."
+   },
+   {
+    "en": "The baby falls asleep quickly after milk.",
+    "vi": "Em bé uống sữa xong là ngủ ngay.",
+    "chunked": "The baby | falls asleep | quickly | after milk."
+   },
+   {
+    "en": "Don't fall asleep in class!",
+    "vi": "Đừng ngủ gật trong lớp!",
+    "chunked": "Don't | fall asleep | in class!"
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "She fell asleep during the film.",
+    "vi": "Cô ấy ngủ gật trong lúc xem phim."
+   },
+   {
+    "label": "phủ định",
+    "en": "I couldn't fall asleep last night.",
+    "vi": "Tối qua tôi không ngủ được."
+   }
+  ],
+  "notes_vi": "be asleep = đang ngủ; fall asleep = chìm vào giấc ngủ.",
+  "match": [
+   "fall asleep"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "make-the-bed",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "bed",
+  "pos": "noun",
+  "ipa": "/bed/",
+  "meaning_vi": "giường",
+  "chunk": "make the bed",
+  "pattern": "make + the/your bed",
+  "meaning_vi_chunk": "dọn giường",
+  "examples": [
+   {
+    "en": "I make my bed every morning.",
+    "vi": "Sáng nào tôi cũng dọn giường.",
+    "chunked": "I make my bed | every morning."
+   },
+   {
+    "en": "Please make the bed before you go out.",
+    "vi": "Dọn giường trước khi ra ngoài nhé.",
+    "chunked": "Please | make the bed | before you go out."
+   },
+   {
+    "en": "He never makes his bed.",
+    "vi": "Cậu ấy chẳng bao giờ dọn giường.",
+    "chunked": "He never | makes his bed."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "She made the bed and opened the window.",
+    "vi": "Cô ấy dọn giường và mở cửa sổ."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Did you make your bed?",
+    "vi": "Con dọn giường chưa?"
+   }
+  ],
+  "match": [
+   "make [0-1] bed"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 694
+ },
+ {
+  "id": "set-the-alarm",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "alarm",
+  "pos": "noun",
+  "ipa": "/əˈlɑːrm/",
+  "meaning_vi": "báo thức",
+  "chunk": "set the alarm (for a time)",
+  "pattern": "set + the/an alarm (for + giờ)",
+  "meaning_vi_chunk": "đặt báo thức",
+  "examples": [
+   {
+    "en": "I set the alarm for six thirty.",
+    "vi": "Tôi đặt báo thức sáu rưỡi.",
+    "chunked": "I set the alarm | for six thirty."
+   },
+   {
+    "en": "Don't forget to set an alarm for the flight.",
+    "vi": "Đừng quên đặt báo thức cho chuyến bay.",
+    "chunked": "Don't forget | to set an alarm | for the flight."
+   },
+   {
+    "en": "She sets two alarms every night.",
+    "vi": "Đêm nào cô ấy cũng đặt hai báo thức.",
+    "chunked": "She sets two alarms | every night."
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "I forgot to set my alarm.",
+    "vi": "Tôi quên đặt báo thức."
+   },
+   {
+    "label": "quá khứ",
+    "en": "He set the alarm for five.",
+    "vi": "Anh ấy đặt báo thức lúc năm giờ."
+   }
+  ],
+  "match": [
+   "set [0-2] alarm"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 2271
+ },
+ {
+  "id": "charge-the-phone",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "charge",
+  "pos": "verb",
+  "ipa": "/tʃɑːrdʒ/",
+  "meaning_vi": "sạc, tính phí",
+  "chunk": "charge a phone",
+  "pattern": "charge + the phone / the battery",
+  "meaning_vi_chunk": "sạc (điện thoại)",
+  "examples": [
+   {
+    "en": "Can I charge my phone here?",
+    "vi": "Tôi sạc điện thoại ở đây được không?",
+    "chunked": "Can I | charge my phone | here?"
+   },
+   {
+    "en": "I forgot to charge my laptop.",
+    "vi": "Tôi quên sạc laptop.",
+    "chunked": "I forgot | to charge | my laptop."
+   },
+   {
+    "en": "Charge the battery fully before the trip.",
+    "vi": "Sạc đầy pin trước chuyến đi.",
+    "chunked": "Charge the battery | fully | before the trip."
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "Don't charge your phone overnight.",
+    "vi": "Đừng sạc điện thoại qua đêm."
+   },
+   {
+    "label": "quá khứ",
+    "en": "She charged her phone in the car.",
+    "vi": "Cô ấy sạc điện thoại trên ô tô."
+   }
+  ],
+  "notes_vi": "charge còn nghĩa là tính phí: They charge 10 dollars.",
+  "match": [
+   "charge [0-2] phone",
+   "charge [0-2] laptop",
+   "charge [0-2] battery"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 498
+ },
+ {
+  "id": "have-a-haircut",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "haircut",
+  "pos": "noun",
+  "ipa": "/ˈherˌkʌt/",
+  "meaning_vi": "việc cắt tóc",
+  "chunk": "have/get a haircut",
+  "pattern": "have/get + a haircut",
+  "meaning_vi_chunk": "đi cắt tóc",
+  "examples": [
+   {
+    "en": "I need to get a haircut.",
+    "vi": "Tôi cần đi cắt tóc.",
+    "chunked": "I need | to get a haircut."
+   },
+   {
+    "en": "She had a haircut yesterday.",
+    "vi": "Hôm qua cô ấy đi cắt tóc.",
+    "chunked": "She had a haircut | yesterday."
+   },
+   {
+    "en": "Did you get a haircut? It looks great.",
+    "vi": "Bạn mới cắt tóc à? Đẹp lắm.",
+    "chunked": "Did you | get a haircut? | It looks great."
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "I will get a haircut before the interview.",
+    "vi": "Tôi sẽ đi cắt tóc trước buổi phỏng vấn."
+   },
+   {
+    "label": "phủ định",
+    "en": "He hasn't had a haircut for months.",
+    "vi": "Mấy tháng nay anh ấy không cắt tóc."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I cut my hair at the shop.",
+    "right": "I had my hair cut. / I got a haircut.",
+    "note_vi": "Thợ cắt cho mình: have/get a haircut; 'I cut my hair' = tự cắt."
+   }
+  ],
+  "notes_vi": "Lỗi hay gặp do dịch 'tôi đi cắt tóc'.",
+  "match": [
+   "have [0-1] haircut",
+   "get [0-1] haircut"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "lose-your-way",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "way",
+  "pos": "noun",
+  "ipa": "/weɪ/",
+  "meaning_vi": "đường",
+  "chunk": "lose your way",
+  "pattern": "lose one's way",
+  "meaning_vi_chunk": "bị lạc đường",
+  "examples": [
+   {
+    "en": "We lost our way in the forest.",
+    "vi": "Chúng tôi bị lạc trong rừng.",
+    "chunked": "We lost our way | in the forest."
+   },
+   {
+    "en": "It's easy to lose your way in Venice.",
+    "vi": "Ở Venice rất dễ lạc đường.",
+    "chunked": "It's easy | to lose your way | in Venice."
+   },
+   {
+    "en": "Use the map so you don't lose your way.",
+    "vi": "Dùng bản đồ để khỏi lạc đường.",
+    "chunked": "Use the map | so you don't lose your way."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "He lost his way and arrived late.",
+    "vi": "Anh ấy bị lạc nên đến muộn."
+   },
+   {
+    "label": "phủ định",
+    "en": "I never lose my way with this app.",
+    "vi": "Có ứng dụng này tôi không bao giờ lạc."
+   }
+  ],
+  "notes_vi": "Gần nghĩa: get lost.",
+  "match": [
+   "lose [0-1] way"
+  ],
+  "level": "B1",
+  "topics": [
+   "travel"
+  ],
+  "reviewed": true,
+  "freq_rank": 80
+ },
+ {
+  "id": "ask-for-directions",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "direction",
+  "pos": "noun",
+  "ipa": "/dərˈekʃən/",
+  "meaning_vi": "phương hướng",
+  "chunk": "ask for directions",
+  "pattern": "ask (sb) for directions (to + nơi)",
+  "meaning_vi_chunk": "hỏi đường",
+  "examples": [
+   {
+    "en": "Let's ask for directions at the hotel.",
+    "vi": "Mình hỏi đường ở khách sạn đi.",
+    "chunked": "Let's | ask for directions | at the hotel."
+   },
+   {
+    "en": "A tourist asked me for directions to the museum.",
+    "vi": "Một du khách hỏi tôi đường đến bảo tàng.",
+    "chunked": "A tourist | asked me for directions | to the museum."
+   },
+   {
+    "en": "Can you give me directions to the station?",
+    "vi": "Bạn chỉ đường cho tôi đến ga được không?",
+    "chunked": "Can you | give me directions | to the station?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "We asked a police officer for directions.",
+    "vi": "Chúng tôi hỏi đường một chú cảnh sát."
+   },
+   {
+    "label": "phủ định",
+    "en": "He never asks for directions.",
+    "vi": "Anh ấy chẳng bao giờ hỏi đường."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Can I ask you the way how to go?",
+    "right": "Can I ask you for directions?",
+    "note_vi": "Hỏi đường: ask for directions / ask the way to + nơi."
+   }
+  ],
+  "match": [
+   "ask [0-2] for directions",
+   "give [0-2] directions"
+  ],
+  "level": "B1",
+  "topics": [
+   "travel"
+  ],
+  "reviewed": true,
+  "freq_rank": 952
+ },
+ {
+  "id": "change-money",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "money",
+  "pos": "noun",
+  "ipa": "/ˈmʌni/",
+  "meaning_vi": "tiền",
+  "chunk": "change money",
+  "pattern": "change/exchange + money",
+  "meaning_vi_chunk": "đổi tiền",
+  "examples": [
+   {
+    "en": "Where can I change money near here?",
+    "vi": "Gần đây đổi tiền ở đâu?",
+    "chunked": "Where can I | change money | near here?"
+   },
+   {
+    "en": "I changed some money at the airport.",
+    "vi": "Tôi đổi một ít tiền ở sân bay.",
+    "chunked": "I changed some money | at the airport."
+   },
+   {
+    "en": "It's cheaper to exchange money at a bank.",
+    "vi": "Đổi tiền ở ngân hàng rẻ hơn.",
+    "chunked": "It's cheaper | to exchange money | at a bank."
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "I will change money before the trip.",
+    "vi": "Tôi sẽ đổi tiền trước chuyến đi."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Did you change any money yet?",
+    "vi": "Bạn đã đổi tiền chưa?"
+   }
+  ],
+  "match": [
+   "change [0-2] money",
+   "exchange [0-2] money"
+  ],
+  "level": "B1",
+  "topics": [
+   "travel"
+  ],
+  "reviewed": true,
+  "freq_rank": 201
+ },
+ {
+  "id": "go-sightseeing",
+  "type": "collocation",
+  "pack": "C",
+  "headword": "sightseeing",
+  "pos": "noun",
+  "ipa": "/ˈsaɪtˈsiːɪŋ/",
+  "meaning_vi": "việc tham quan",
+  "chunk": "go sightseeing",
+  "pattern": "go sightseeing",
+  "meaning_vi_chunk": "đi tham quan",
+  "examples": [
+   {
+    "en": "We went sightseeing in Hanoi.",
+    "vi": "Chúng tôi đi tham quan Hà Nội.",
+    "chunked": "We went sightseeing | in Hanoi."
+   },
+   {
+    "en": "Let's go sightseeing after breakfast.",
+    "vi": "Ăn sáng xong mình đi tham quan nhé.",
+    "chunked": "Let's | go sightseeing | after breakfast."
+   },
+   {
+    "en": "Do you want to go sightseeing tomorrow?",
+    "vi": "Mai bạn có muốn đi tham quan không?",
+    "chunked": "Do you | want to go sightseeing | tomorrow?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "It rained, so we didn't go sightseeing.",
+    "vi": "Trời mưa nên chúng tôi không đi tham quan."
+   },
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "They have gone sightseeing for the day.",
+    "vi": "Họ đi tham quan cả ngày rồi."
+   }
+  ],
+  "match": [
+   "go sightseeing"
+  ],
+  "level": "A2",
+  "topics": [
+   "travel"
+  ],
+  "reviewed": true
+ }
+]

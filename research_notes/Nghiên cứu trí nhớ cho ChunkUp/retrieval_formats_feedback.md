@@ -1,0 +1,141 @@
+# Retrieval practice formats and feedback for long-term retention of L2 vocabulary/chunks (evaluating ChunkUp's skill ladder)
+
+Scope note: ChunkUp ladder = recognize (4-option MC meaning, new sentence each time) -> cloze (type fixed words of frame; 50% audio-only) unlocked at S(recognize) >= 3 d -> produce (VI->EN translation using frame, then shadow) unlocked at S(cloze) >= 10 d; lower skill retires when higher skill S >= 21 d. Wrong answer -> correct answer + full sentence immediately; user can override ("I was actually right" / "I guessed").
+
+Method caveat: most findings below come from abstracts, publisher/PubMed records and citing papers. Full texts of Rowland (2014), Adesope et al. (2017) and Yang et al. (2021) could not be parsed (PDF fetch blocked or not text-extractable), so moderator numbers marked "secondary" were read from citing sources, not from the original tables. Evidence strength labels: **strong** = meta-analysis or multiple replicated controlled experiments; **moderate** = one or a few controlled experiments, consistent; **weak** = single study, secondary report, or inference.
+
+## Q1. Which test formats give the best long-term retention (recognition vs cued recall vs production), and is there evidence for a recognition -> recall -> production progression?
+
+### Takeaway
+Testing beats restudy robustly (g ~ 0.50-0.70 across three meta-analyses), and recall-type practice tests produce larger benefits than recognition/MC, consistent with an "effortful retrieval" account (strong). For L2 words, the format should match the knowledge you need: recall/productive formats build productive (spelling/form) knowledge; recognition is adequate only when form production is not needed (moderate). There is no direct experimental test of a staged recognition -> recall -> production ladder; the ladder is plausible but its justification is retrieval-success management, not evidence that recognition practice itself is valuable long-term.
+
+### Cited Findings
+- Rowland (2014), Psychological Bulletin 140(6), 1432-1463: meta-analysis of testing vs restudy; abstract states results support effortful processing as a contributor, with recall-based tests producing larger benefits than recognition tests. — [PubMed 25150680](https://pubmed.ncbi.nlm.nih.gov/25150680/); [record](https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_1660033006) (strong)
+- Rowland overall effect commonly cited as g ~ 0.50 (61 studies, 159 effect sizes). — [Donoghue & Hattie 2021, Frontiers in Education](https://www.doi.org/10.3389/feduc.2021.581216); [PMC10409703](https://pmc.ncbi.nlm.nih.gov/articles/PMC10409703) (strong)
+- Rowland moderators (secondary, numbers vary between citing sources): initial cued-recall tests gave the largest effects (g = 0.61, CI 0.52-0.69), but Rowland cautions cued-recall studies more often included feedback; another summary gives g ~ 0.72 cued recall, ~0.82 free recall vs ~0.36 for MC/old-new recognition; for final-test type in a high-exposure subset, cued recall g = 0.70 and free recall g = 0.79 vs recognition g = 0.32. — secondary reports retrieved via search of [Rowland 2014 (ResearchGate)](https://www.researchgate.net/publication/264988491_The_Effect_of_Testing_Versus_Restudy_on_Retention_A_Meta-Analytic_Review_of_the_Testing_Effect) and [Gereau meta-analysis of testing effects with free recall](https://cdr.lib.unc.edu/downloads/5m60r715w?locale=en) (moderate; exact values unverified against original tables)
+- Adesope, Trevisan & Sundararajan (2017), Review of Educational Research 87(3), 659-701: practice tests beat restudy and other comparison conditions; pooled g reported as 0.70 (larger than Rowland's 0.50). — [WSU record](https://rex.libraries.wsu.edu/esploro/outputs/journalArticle/Rethinking-the-Use-of-Tests-A/99900601154801842); [PMC10409703](https://pmc.ncbi.nlm.nih.gov/articles/PMC10409703) (strong)
+- Adesope et al. moderators (secondary): effects larger with a single practice test, larger for prose passages than word lists; feedback advantage slightly larger but not statistically significant. Sample counts reported inconsistently by secondary sources (118 vs 188 articles; 272 effect sizes). — [TIE summary](https://www.tieonline.com/article/2232/default.cfm); [Edmentum summary](https://edmentum.com/articles/5-proven-ways-to-get-the-most-out-of-practice-testing) (weak-moderate; secondary)
+- Yang, Luo, Vadillo, Yu & Shanks (2021), Psychological Bulletin 147(4), 399-435: classroom quizzing, 222 studies, 48,478 students, g ~ 0.50; moderators include test-format consistency, material matching, corrective feedback, number of repetitions, timing; proposed mechanisms include additional exposure, transfer-appropriate processing, motivation. — [HKBU record](https://scholars.hkbu.edu.hk/en/publications/testing-quizzing-boosts-classroom-learning-a-systematic-and-meta-/); [PubMed 33683913](https://www.pubmed.gov/33683913/) (strong for overall effect; moderator values not retrieved)
+- Pan & Rickard (2018), Psychological Bulletin 144(7), 710-756: transfer of test-enhanced learning, ~192 effect sizes, grand mean d ~ 0.40 (medium); transfer depends on moderators in a three-factor framework. — [author PDF](https://sc-pan.github.io/pdf/PR_2018.pdf); [Matuschak notes](https://notes.andymatuschak.org/zC1oBp6yE72b7YHzaJZmjXf); [Glaser & Richter 2023 preprint](https://www.psychologie.uni-wuerzburg.de/fileadmin/06020400/2023/Glaser_Richter_2023__ToP_preprint.pdf) (strong for existence of a smaller transfer effect)
+- Nakata (2016), IRAL 54(3), 257-289: compared recognition, recall, hybrid (recall + recognition) and productive-recall-only retrieval for L2 vocabulary; concluded recall formats are more effective than recognition for acquiring productive knowledge of orthography, and recognition formats are preferable when spelling knowledge is not required. — [De Gruyter](https://www.degruyterbrill.com/document/doi/10.1515/iral-2015-0022/html?lang=en) (moderate)
+- Nakata frames L2 retrieval along two dichotomies: recognition vs recall, and receptive (L2->L1) vs productive (L1->L2). — [De Gruyter](https://www.degruyterbrill.com/document/doi/10.1515/iral-2015-0022/html?lang=en)
+- Yanagisawa (2016, KATE Journal): productive retrieval practice group outperformed receptive retrieval and control on a productive test. — [J-STAGE](https://www.jstage.jst.go.jp/article/katejournal/30/0/30_11/_article) (weak-moderate; single study)
+- Webb (2005, SSLA): argues for productive over receptive learning tasks if the authentic-learning experiment holds; manuscript notes it has never been shown that receptive learning beats productive learning. Webb (2009, RELC Journal 40(3)) "Effects of receptive and productive learning of word pairs on vocabulary knowledge" exists but findings not retrieved. — [Cambridge SSLA 2005](https://cambridge.org/core/journals/studies-in-second-language-acquisition/article/receptive-and-productive-vocabulary-learning-the-effects-of-reading-and-writing-on-word-knowledge/DDF362AE7B13D1949B1CD591DA2F3414); [Scribd copy](https://www.scribd.com/document/562433755/webb-2005) (moderate for direction)
+- Chapter "Receptive, productive, and receptive + productive L2 vocabulary learning: What difference does it make?" in Bogaards & Laufer (eds., 2004), pp. 79-100 (attributed in the literature to Mondria & Wiersma; author names not confirmed by the snippet). — [Benjamins](https://benjamins.com/catalog/lllt.10.08mon)
+
+### Inferences
+- Recall-format practice (ChunkUp's cloze and produce) is where the durable gains come from; MC recognition is the weakest practice format, likely about half the benefit of cued recall on final tests (moderate, given variable secondary numbers).
+- Transfer-appropriate processing (Yang 2021; Nakata 2016; Yanagisawa 2016) implies the learner's real goal (using chunks in speech/writing) requires productive retrieval to be practised directly; recognition practice will not substitute for it.
+- The progression recognize -> cloze -> produce is a reasonable way to keep retrieval success high early, but nothing shows recognition practice is a necessary step. Its value is as a low-cost first encounter plus a success-rate stabilizer.
+- **Recommendation for ChunkUp:** keep the ladder, but (a) shorten time spent in MC: unlock cloze at S(recognize) >= 2-3 d (current 3 d is fine) and consider a hybrid trial (type first, then fall back to MC if blank) as in Nakata's hybrid condition; (b) treat produce as the core long-term skill and do not let recognize/cloze retire before produce exists (current rule retires lower only when higher S >= 21 d, which is consistent); (c) since the final goal is productive, consider lowering the produce unlock from S(cloze) >= 10 d to ~7 d if produce success rate stays >= ~70% in logs (tune with data, do not change docs/03 thresholds without owner approval).
+
+### Gaps
+- Exact Rowland and Adesope moderator tables (g by initial test format MC vs short answer vs free recall) were not readable; values above are secondary and inconsistent across citing sources.
+- Webb (2009) and Mondria & Wiersma (2004) findings (whether productive learning also builds receptive knowledge, and size of the asymmetry) were not retrieved. From memory (unverified): productive learning tends to yield both receptive and productive gains, receptive learning mostly receptive gains; treat as unconfirmed.
+- No study found testing a staged recognition -> recall -> production schedule against productive-only practice for multi-word chunks specifically.
+
+## Q2. Retrieval difficulty / retrieval effort: should harder formats start earlier? What is the risk of moving to production too early, and how do failed vs successful retrievals compare?
+
+### Takeaway
+Difficult-but-successful retrievals help more than easy successful ones (Pyc & Rawson 2009, moderate-strong), and even failed retrieval attempts help if the correct answer follows (Kornell, Hays & Bjork 2009). But without feedback, low initial retrieval success erases the testing effect (Rowland secondary: g ~ 0.03 when <= 50% correct vs 0.56 when > 75%). So harder formats can start early as long as feedback is always given; the main cost of premature production is time and frustration, not memory damage.
+
+### Cited Findings
+- Pyc & Rawson (2009), J. Memory and Language 60(4), 437-447: given that retrieval is successful, more difficult retrievals are better for memory than less difficult ones (retrieval effort hypothesis). — [core.ac.uk discussion](https://core.ac.uk/download/357306317.pdf); [Matuschak notes](https://notes.andymatuschak.org/z5zckzyAM1DwEQqt94qMpsd) (moderate-strong; replicated in later work)
+- Kornell, Hays & Bjork (2009), JEP:LMC 35(4), 989-998: using materials that guaranteed retrieval failure, unsuccessful retrieval attempts still enhanced subsequent learning (when followed by the answer). — [PubMed 19586265](https://pubmed.ncbi.nlm.nih.gov/19586265/) (moderate-strong)
+- Follow-up work notes unsuccessful retrieval attempts with immediate feedback can not only enhance but also impair learning depending on conditions. — [Vaughn, Hausman & Kornell 2016](https://hausman.sites.ucsc.edu/files/2023/02/Vaughn.Hausman.Kornell.2016.pdf); [Finley et al. 2011](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/Finley_Benjamin_Hays_RBjork_Kornell_2011.pdf) (moderate)
+- Rowland (2014) moderator (secondary): in no-feedback studies, initial test success <= 50% gave g ~ 0.03 vs g ~ 0.56 when success > 75%. — secondary report via search of [Rowland 2014](https://www.researchgate.net/publication/264988491_The_Effect_of_Testing_Versus_Restudy_on_Retention_A_Meta-Analytic_Review_of_the_Testing_Effect) (moderate; not verified in original)
+- Potts & Shanks (2014, JEP:General): guessing translations of foreign words before corrective feedback led to better memory than studying intact pairs, even when guesses were always wrong. — [Shanks errorful generation (UCL)](https://discovery-pp.ucl.ac.uk/id/eprint/1399515/1/RPottsLastRevision.pdf) (moderate)
+- Seabrooke et al. (2019, JML), 5 experiments: guessing improved target recognition (MC with unfamiliar foils) but impaired cued recall; benefit is item-level, not associative; wrong answers in a two-choice condition never beat study. — [Bristol PDF](https://research-information.bris.ac.uk/ws/files/170233459/Seabrooke_et_al_2018.pdf) (moderate; important boundary condition)
+- Term "pretesting effect" preferred for errorful generation / test-potentiated learning. — [Memory & Cognition 2021](https://link.springer.com/article/10.3758/s13421-021-01218-6)
+
+### Inferences
+- For L2 form-meaning associations (which is what cloze/produce test), the Seabrooke boundary condition suggests forced early production without prior knowledge may not help cued recall; errorful generation benefits are less reliable for associative recall than for recognition.
+- Therefore the ladder's unlock-by-stability logic (only move up once the lower skill shows reasonable retention) is consistent with keeping retrieval success in a "difficult but mostly successful" zone. FSRS's target retention (e.g. 0.85-0.9) already operationalises "difficult but successful" at the scheduling level.
+- **Recommendation for ChunkUp:** (a) keep always-on correct-answer feedback, which is what makes early hard attempts safe; (b) monitor per-skill success rate: if produce success < ~60-65% in the first few reviews, the unlock is too early; if cloze success on first attempt > ~90%, it is too late (log-based tuning, owner approval needed before changing docs/03 thresholds); (c) on a produce lapse, do not immediately demote to recognize; let FSRS shorten the interval and optionally insert a cloze "scaffold" for that chunk; (d) do not use pre-tests (guess the meaning before learning) for new chunks: evidence for associative benefit is mixed.
+
+### Gaps
+- No study found that directly compares unlock thresholds (e.g., stability-based progression) for format escalation in spaced-repetition software.
+- Original Rowland table for "initial test performance" moderator not verified.
+
+## Q3. Multiple-choice specifics: lure quality, negative suggestion, competitive lures
+
+### Takeaway
+MC testing can implant lures: later cued recall shows lure intrusions, more so with more lures (Roediger & Marsh 2005; Butler et al. 2006), but corrective feedback largely nullifies this (Butler & Roediger 2008) (strong). Competitive (plausible) lures make MC engage retrieval of both the correct and incorrect alternatives and can benefit related material (Little & Bjork) (moderate).
+
+### Cited Findings
+- Roediger & Marsh (2005): prior MC testing reduced the positive testing effect and increased production of MC lures as wrong answers on a final test, even when subjects were warned not to guess; more lures increased the negative effect. — [WashU profile](https://profiles.wustl.edu/en/publications/the-positive-and-negative-consequences-of-multiple-choice-testing/); [PMC4094137](https://pmc.ncbi.nlm.nih.gov/articles/PMC4094137) (strong)
+- Butler, Marsh, Goode & Roediger (2006): increasing number of MC lures led to robust costs in cued recall and smaller costs in free recall. — cited in [PMC4094137](https://pmc.ncbi.nlm.nih.gov/articles/PMC4094137) (moderate)
+- Butler & Roediger (2008), Memory & Cognition 36(3), 604-616: compared to no feedback, both immediate and delayed feedback increased correct responses and reduced lure intrusions on a delayed cued-recall test. — [PubMed 18491500](https://pubmed.ncbi.nlm.nih.gov/18491500/) (strong)
+- Little, Bjork and colleagues: MC with competitive incorrect alternatives leads learners to retrieve information about the alternatives; this enhanced later cued recall for non-tested questions whose answers had appeared as competitive lures (Little et al. 2012; Little & Bjork 2014). — [Little & Bjork MC 2014 PDF](https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2017/01/LittleBjorkMC2014.pdf); [escholarship](https://escholarship.org/content/qt6w80f5c3/qt6w80f5c3.pdf?t=op2lih) (moderate)
+- Seabrooke et al.: MC choice errors did not improve memory over study. — [Bristol PDF](https://research-information.bris.ac.uk/ws/files/170233459/Seabrooke_et_al_2018.pdf) (moderate)
+
+### Inferences
+- In ChunkUp, lures are other English meanings/chunks. A wrong pick risks binding the wrong meaning to the chunk; showing the correct answer immediately (already done) is the main mitigation.
+- Competitive lures that are themselves real chunks in the learner's notebook could double as incidental retrieval of those other chunks (Little & Bjork logic), but they also increase interference (e.g., "make a decision" vs "take a decision").
+- **Recommendation for ChunkUp:** (a) keep 4 options (3 lures) rather than more, since cost grows with lure count; (b) build lures from semantically close but clearly distinct meanings (same topic/frame family), avoid near-synonyms that are also acceptable, and avoid absurd fillers; (c) on a wrong MC answer, show the correct meaning and also the meaning of the chosen lure ("you picked X = ...") so the lure is labelled as belonging to a different chunk; (d) since MC is the weakest format, cap the recognize phase short (see Q1).
+
+### Gaps
+- No study found on MC lure effects specifically for multi-word chunk meaning (vs. trivia/prose facts). Size of the Little & Bjork benefit for L2 items unknown.
+
+## Q4. Feedback: immediate vs delayed, correct-answer vs right/wrong, hypercorrection, feedback after correct answers
+
+### Takeaway
+Feedback roughly doubles testing benefits in Rowland's meta-analysis (g ~ 0.73 vs 0.39, secondary) though Adesope found the difference non-significant. Feedback should contain the correct answer, not just right/wrong; it also helps low-confidence correct answers (doubling their retention; Butler, Karpicke & Roediger 2008). Delayed feedback was superior in some lab studies (Butler, Karpicke & Roediger 2007), but immediate feedback also works well and is practical. High-confidence errors are corrected best after feedback (hypercorrection) but can return later.
+
+### Cited Findings
+- Rowland (2014), secondary: testing with feedback g = 0.73 vs without g = 0.39. — secondary report via search of [Rowland 2014](https://www.researchgate.net/publication/264988491_The_Effect_of_Testing_Versus_Restudy_on_Retention_A_Meta-Analytic_Review_of_the_Testing_Effect) (moderate)
+- Adesope et al. (2017): feedback advantage slightly larger but not significant. — [TIE summary](https://www.tieonline.com/article/2232/default.cfm) (weak-moderate; secondary). Conflict with Rowland noted.
+- Yang et al. (2021) lists provision of corrective feedback as a moderator of classroom quizzing. — [HKBU record](https://scholars.hkbu.edu.hk/en/publications/testing-quizzing-boosts-classroom-learning-a-systematic-and-meta-/) (direction not retrieved)
+- Butler & Roediger (2008): both immediate and delayed feedback after MC increased later correct recall and reduced lure intrusions. — [PubMed 18491500](https://pubmed.ncbi.nlm.nih.gov/18491500/) (strong)
+- Butler, Karpicke & Roediger (2007, JEP:Applied): delayed feedback led to superior final test performance relative to immediate feedback. — [PCL lab PDF](https://pcllab.github.io/downloads/2007/2007_Butler_Karpicke_Roediger_JEPA.pdf) (moderate; lab, MC on prose)
+- Butler, Karpicke & Roediger (2008), JEP:LMC 34, 918-928: feedback doubled retention of correct-but-low-confidence responses vs no feedback; feedback corrects metacognitive errors, not only memory errors. — [WashU profile](https://profiles.wustl.edu/en/publications/correcting-a-metacognitive-error-feedback-increases-retention-of-/); [PDF](https://pcllab.github.io/downloads/2008/2008_Butler_Karpicke_Roediger_JEPLMC.pdf) (moderate-strong)
+- Butterfield & Metcalfe (2001), JEP:LMC 27(6): high-confidence errors more likely corrected on retest after feedback (hypercorrection), even with feedback duration held constant; Butterfield & Metcalfe (2006) propose attention to surprising feedback. — [Wikipedia overview](https://en.wikipedia.org/wiki/Hypercorrection_(psychology)); [Springer 2006](https://link.springer.com/article/10.1007/s11409-006-6894-z); [PMC3079415](https://pmc.ncbi.nlm.nih.gov/articles/PMC3079415) (strong; well replicated)
+- Butler, Fazio & Marsh (2011): hypercorrection persists over a week, but high-confidence errors are more likely to return on a delayed test. — [PubMed 21989771](https://pubmed.ncbi.nlm.nih.gov/21989771/) (moderate)
+
+### Inferences
+- ChunkUp's immediate correct-answer + full-sentence feedback on errors is well supported. The gap is feedback after correct answers: low-confidence correct answers benefit from seeing the answer again.
+- Hypercorrection implies "confident" errors in produce (e.g., a habitual Vietnamese-transfer error like "discuss about") get corrected well short term but tend to come back, so they deserve a short-interval relearning check.
+- **Recommendation for ChunkUp:** (a) always show the full correct sentence briefly after every answer, including correct ones (cheap; addresses low-confidence corrects); (b) on errors in cloze/produce, show a diff (user answer vs target) highlighting the fixed words, then require a quick re-type of the target before continuing (correction trial; inference, not directly tested in sources above); (c) keep immediate feedback for simplicity, but add a same-session "relearning" re-ask of failed items ~10 min later (gives a delayed second exposure, approximating delayed-feedback benefits); (d) flag repeated identical errors as "fossilised" for an extra check 1-2 days later.
+
+### Gaps
+- Correct-answer vs right/wrong-only feedback comparison (e.g., Pashler et al. 2005 on foreign vocabulary) not retrieved in this session; from memory, right/wrong-only feedback gave little benefit vs correct-answer feedback; mark unverified.
+- No meta-analytic number for immediate vs delayed feedback retrieved (e.g., Kulik & Kulik 1988 not checked).
+
+## Q5. Confidence and metacognition: letting the learner self-grade or override
+
+### Takeaway
+Learners' self-evaluations are often overconfident, and overconfidence leads to premature stopping and underachievement (Dunlosky & Rawson 2012). Showing a full "feedback standard" (the correct answer) at self-scoring time sharply reduces overconfidence (moderate). An override that can only make grades easier is a risk; one that makes grades harder ("I guessed") is low-risk and useful.
+
+### Cited Findings
+- Dunlosky & Rawson (2012), Learning and Instruction: students who overestimate their performance underachieve; overconfident learners stop studying material they believe they know. — [record](https://data.zhenzhi.com/details/1/881763520); [Metacognition & Learning 2016](https://link.springer.com/article/10.1007%2Fs11409-016-9159-5) (moderate-strong)
+- Self-scoring research: overconfidence in self-scored answers reported at ~55% without feedback vs ~25% when a feedback standard showing the full correct definition is provided; commission errors (wrong answers) are a main source of overconfidence. — reported in children's self-evaluation literature citing adult studies, e.g. [Van Loon et al. 2017 JECP](https://boris.unibe.ch/101010/8/Van%20Loon%20et%20al.%2C%202017%20JECP.pdf) (weak-moderate; exact source of the 55%/25% figures not pinned down, likely Rawson & Dunlosky 2007)
+- Feedback corrects metacognitive errors in low-confidence correct answers. — [Butler, Karpicke & Roediger 2008](https://pcllab.github.io/downloads/2008/2008_Butler_Karpicke_Roediger_JEPLMC.pdf) (moderate-strong)
+
+### Inferences
+- "I was actually right" overrides on typed answers are mostly legitimate for typos, contractions, or valid alternative wordings, but are also exactly where self-scoring overconfidence appears (partial/commission errors judged as correct).
+- "I guessed" on an MC-correct answer is metacognitively accurate information: a guessed correct MC is not evidence of memory and should not grow stability as much.
+- **Recommendation for ChunkUp:** (a) keep "I guessed" and map it to Hard (or Again for MC, since 25% chance level); (b) restrict "I was actually right" to answers within a small edit distance or in an accepted-variants list, and always show the target side by side when overriding (feedback standard); when overridden, grade Good not Easy; (c) log overrides and periodically compare later success of overridden items vs. auto-correct items; if overridden items lapse much more, tighten the rule; (d) consider an optional 2-level confidence tap (sure / unsure) on correct answers to trigger the extra feedback from Q4.
+
+### Gaps
+- No study found on self-override of automatic grading in SRS apps specifically. Accuracy of JOLs for multi-word chunks not found.
+
+## Q6. Response modality: typing vs choosing vs speaking (and shadowing)
+
+### Takeaway
+Producing the L2 form from memory beats imitating it: retrieval practice outperformed repeat-after-me imitation for foreign vocabulary, with no difference in pronunciation quality (Kang, Gollan & Pashler 2013, moderate). Typed recall builds orthographic/productive knowledge that recognition does not (Nakata 2016). Little direct evidence was found comparing typed vs spoken retrieval for long-term retention.
+
+### Cited Findings
+- Kang, Gollan & Pashler (2013), Psychonomic Bulletin & Review 20, 1259-1265, "Don't just repeat after me: Retrieval practice is better than imitation for foreign vocabulary learning": compared imitation (repeat a native speaker) vs retrieval practice (produce L2 word from picture/L1 cue, then feedback); title states retrieval was better; pronunciation quality did not differ. — [KB library record](https://ibl.kb.nl/article/00000000222180/20/6/11/lang/uk); [slides summary](https://fr.slideshare.net/alandon429/kang-2013-presentation) (moderate; full results not retrieved)
+- Recall formats beat recognition for productive orthographic knowledge. — [Nakata 2016](https://www.degruyterbrill.com/document/doi/10.1515/iral-2015-0022/html?lang=en) (moderate)
+- Barcroft (2007), Language Learning 57, 35-56, "Effects of opportunities for word retrieval during second language vocabulary learning" exists; findings not retrieved. — [Cambridge reference list](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/review-of-laboratory-studies-of-adult-second-language-vocabulary-training/18F0A5D1FFC829CE05931B2EEE83124A)
+
+### Inferences
+- Shadowing is imitation; it is useful for pronunciation/fluency but should come after retrieval (produce), not replace it. ChunkUp's "translate, then shadow" order matches this.
+- Typing the fixed words in cloze is the right modality for learning exact chunk form (articles, prepositions), which is the main error source for Vietnamese learners (inference).
+- Audio-only "listen then fill" cloze adds a listening-recognition component; it is still recall of form, so it keeps the recall benefit, but it may lower success rates; monitor separately.
+- **Recommendation for ChunkUp:** (a) keep typed cloze as the main form-learning test; (b) in produce, require typed (or spoken-then-transcribed) output before revealing the model sentence, then shadow; never show the model before the attempt; (c) track audio-cloze vs text-cloze success separately and, if audio success is much lower, count audio as a harder variant (e.g., don't let a failed audio cloze lapse the card as severely); (d) do not treat spoken recognition-free answers as superior without data; if speech recognition is added later, test it against typing on the learner's own logs.
+
+### Gaps
+- No controlled study retrieved comparing typed vs spoken retrieval practice for L2 retention; production effect (reading aloud) literature not checked.
+- Barcroft (2007) and Barcroft's work on output demands ("TOPRA"/forced output can hurt early learning) not retrieved; from memory, Barcroft argued that forced sentence writing during initial encoding can reduce form learning, but this is unverified here.
+- Multi-word chunk (formulaic sequence) specific retrieval-format studies were not found in this session; findings are extrapolated from single-word vocabulary and general testing-effect research.

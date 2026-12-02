@@ -1,0 +1,29 @@
+# Thư viện & bản build
+node_modules/
+.output/
+.wxt/
+dist/
+web-ext.config.local.ts
+
+# Khoá bí mật của extension (khoá công khai đã nằm trong wxt.config.ts) — KHÔNG commit
+.keys/
+*.pem
+
+# Biến môi trường / API key
+.env
+.env.*
+!.env.example
+
+# Sao lưu dữ liệu học cá nhân
+backups/
+*.chunkup-backup.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Hệ điều hành / editor
+Thumbs.db
+.DS_Store
+.vscode/*
+!.vscode/extensions.json

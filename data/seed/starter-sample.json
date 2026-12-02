@@ -1,0 +1,1116 @@
+[
+  {
+    "id": "allow-sb-to-v",
+    "type": "pattern",
+    "pack": "A",
+    "headword": "allow",
+    "pos": "verb",
+    "ipa": "/əˈlaʊ/",
+    "meaning_vi": "cho phép",
+    "chunk": "allow someone to do something",
+    "pattern": "allow + O + to V",
+    "meaning_vi_chunk": "cho phép ai làm gì",
+    "examples": [
+      {
+        "en": "The manager allows staff to listen to music.",
+        "vi": "Quản lý cho phép nhân viên nghe nhạc.",
+        "chunked": "The manager | allows staff | to listen to music."
+      },
+      {
+        "en": "My parents didn't allow me to stay out late.",
+        "vi": "Bố mẹ không cho tôi đi chơi về muộn.",
+        "chunked": "My parents | didn't allow me | to stay out late."
+      },
+      {
+        "en": "This software allows users to edit maps online.",
+        "vi": "Phần mềm này cho phép người dùng chỉnh sửa bản đồ trực tuyến.",
+        "chunked": "This software | allows users | to edit maps online."
+      }
+    ],
+    "variations": [
+      {
+        "label": "bị động",
+        "en": "Staff are allowed to listen to music.",
+        "vi": "Nhân viên được phép nghe nhạc."
+      },
+      {
+        "label": "câu hỏi",
+        "en": "Are visitors allowed to take photos here?",
+        "vi": "Khách có được phép chụp ảnh ở đây không?"
+      },
+      {
+        "label": "phủ định",
+        "en": "The company doesn't allow employees to work from home.",
+        "vi": "Công ty không cho phép nhân viên làm việc tại nhà."
+      }
+    ],
+    "contrast": [
+      {
+        "chunk": "allow for something",
+        "meaning_vi": "tính đến, chừa chỗ cho (điều có thể xảy ra)",
+        "example": {
+          "en": "We should allow for delays when we plan the trip.",
+          "vi": "Chúng ta nên tính đến việc bị trễ khi lên kế hoạch chuyến đi."
+        },
+        "note_vi": "allow for KHÔNG có nghĩa là 'cho phép'."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "The manager allows staff listen to music.",
+        "right": "The manager allows staff to listen to music.",
+        "note_vi": "Sau tân ngữ phải có 'to V'."
+      },
+      {
+        "wrong": "They allow to use phones.",
+        "right": "They allow people to use phones. / They allow using phones.",
+        "note_vi": "allow cần tân ngữ (ai) trước 'to V'; không có tân ngữ thì dùng allow + V-ing hoặc câu bị động."
+      }
+    ],
+    "notes_vi": "Không có tân ngữ: allow + V-ing (They don't allow smoking here.)",
+    "match": [
+      "allow [1-3] to [V]",
+      "be [0-2] allow to [V]"
+    ],
+    "level": "A2",
+    "topics": [
+      "office",
+      "daily"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "make-an-adjustment-to",
+    "type": "collocation",
+    "pack": "B",
+    "headword": "adjustment",
+    "pos": "noun",
+    "ipa": "/əˈdʒʌstmənt/",
+    "meaning_vi": "sự điều chỉnh",
+    "chunk": "make an adjustment to something",
+    "pattern": "S + make + (a/an/some/several) adjustment(s) + to + N",
+    "meaning_vi_chunk": "điều chỉnh (cái gì)",
+    "examples": [
+      {
+        "en": "The engineer made an adjustment to the system.",
+        "vi": "Kỹ sư đã điều chỉnh hệ thống.",
+        "chunked": "The engineer | made an adjustment | to the system."
+      },
+      {
+        "en": "The manager made some adjustments to the schedule.",
+        "vi": "Quản lý đã điều chỉnh lịch làm việc một chút.",
+        "chunked": "The manager | made some adjustments | to the schedule."
+      },
+      {
+        "en": "We need to make a few adjustments to the model before the next test.",
+        "vi": "Chúng ta cần chỉnh mô hình một chút trước lần thử nghiệm tới.",
+        "chunked": "We need to | make a few adjustments | to the model | before the next test."
+      }
+    ],
+    "variations": [
+      {
+        "label": "quá khứ",
+        "en": "They made several adjustments to the project.",
+        "vi": "Họ đã điều chỉnh dự án vài lần."
+      },
+      {
+        "label": "câu hỏi",
+        "en": "Should we make any adjustments to the budget?",
+        "vi": "Chúng ta có nên điều chỉnh ngân sách không?"
+      },
+      {
+        "label": "bị động",
+        "en": "Some adjustments were made to the design.",
+        "vi": "Bản thiết kế đã được điều chỉnh một số chỗ."
+      }
+    ],
+    "contrast": [
+      {
+        "chunk": "adjust to something",
+        "meaning_vi": "thích nghi với (hoàn cảnh mới)",
+        "example": {
+          "en": "It took me a month to adjust to the new job.",
+          "vi": "Tôi mất một tháng để thích nghi với công việc mới."
+        },
+        "note_vi": "adjust to = thích nghi; make an adjustment to = điều chỉnh một thứ."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "do an adjustment",
+        "right": "make an adjustment",
+        "note_vi": "adjustment đi với make, không đi với do."
+      },
+      {
+        "wrong": "make an adjustment for the plan",
+        "right": "make an adjustment to the plan",
+        "note_vi": "Điều chỉnh CÁI GÌ → 'to'. ('adjustment for' = điều chỉnh để tính đến một yếu tố, ví dụ adjustment for inflation.)"
+      }
+    ],
+    "match": [
+      "make [0-3] adjustment to"
+    ],
+    "level": "B1",
+    "topics": [
+      "office",
+      "academic"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "handle-sth",
+    "type": "collocation",
+    "pack": "B",
+    "headword": "handle",
+    "pos": "verb",
+    "ipa": "/ˈhændl/",
+    "meaning_vi": "xử lý, đảm nhận",
+    "chunk": "handle something (a task, a complaint, a situation)",
+    "pattern": "S + handle + N (việc / vấn đề)",
+    "meaning_vi_chunk": "xử lý việc gì, đảm nhận việc gì",
+    "examples": [
+      {
+        "en": "He handles administrative tasks for the whole team.",
+        "vi": "Anh ấy lo các công việc hành chính cho cả nhóm.",
+        "chunked": "He handles | administrative tasks | for the whole team."
+      },
+      {
+        "en": "She handled the customer's complaint very calmly.",
+        "vi": "Cô ấy xử lý lời phàn nàn của khách hàng rất bình tĩnh.",
+        "chunked": "She handled | the customer's complaint | very calmly."
+      },
+      {
+        "en": "This script can handle large amounts of data.",
+        "vi": "Đoạn mã này xử lý được lượng dữ liệu lớn.",
+        "chunked": "This script | can handle | large amounts of data."
+      }
+    ],
+    "variations": [
+      {
+        "label": "câu hỏi",
+        "en": "Who handles the payments in your office?",
+        "vi": "Ai phụ trách việc thanh toán ở văn phòng bạn?"
+      },
+      {
+        "label": "bị động",
+        "en": "All requests are handled within two days.",
+        "vi": "Mọi yêu cầu đều được xử lý trong vòng hai ngày."
+      },
+      {
+        "label": "phủ định",
+        "en": "I can't handle so much pressure.",
+        "vi": "Tôi không chịu nổi nhiều áp lực như vậy."
+      }
+    ],
+    "contrast": [
+      {
+        "chunk": "deal with something",
+        "meaning_vi": "giải quyết, đối phó với",
+        "example": {
+          "en": "We need to deal with this problem today.",
+          "vi": "Chúng ta cần giải quyết vấn đề này hôm nay."
+        },
+        "note_vi": "handle + N (không giới từ); deal WITH + N."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "handle with the problem",
+        "right": "handle the problem / deal with the problem",
+        "note_vi": "handle không cần giới từ."
+      }
+    ],
+    "match": [
+      "handle [N]"
+    ],
+    "level": "B1",
+    "topics": [
+      "office"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "remind-sb-to-v",
+    "type": "pattern",
+    "pack": "A",
+    "headword": "remind",
+    "pos": "verb",
+    "ipa": "/rɪˈmaɪnd/",
+    "meaning_vi": "nhắc nhở",
+    "chunk": "remind someone to do something",
+    "pattern": "remind + O + to V",
+    "meaning_vi_chunk": "nhắc ai làm gì",
+    "examples": [
+      {
+        "en": "Please remind me to call the client at three.",
+        "vi": "Nhắc tôi gọi cho khách hàng lúc ba giờ nhé.",
+        "chunked": "Please | remind me | to call the client | at three."
+      },
+      {
+        "en": "The teacher reminded us to submit the report on Friday.",
+        "vi": "Giáo viên nhắc chúng tôi nộp báo cáo vào thứ Sáu.",
+        "chunked": "The teacher | reminded us | to submit the report | on Friday."
+      },
+      {
+        "en": "My phone reminds me to drink water every hour.",
+        "vi": "Điện thoại nhắc tôi uống nước mỗi giờ.",
+        "chunked": "My phone | reminds me | to drink water | every hour."
+      }
+    ],
+    "variations": [
+      {
+        "label": "phủ định",
+        "en": "Nobody reminded him to bring his laptop.",
+        "vi": "Không ai nhắc anh ấy mang theo laptop."
+      },
+      {
+        "label": "bị động",
+        "en": "Students are reminded to turn off their phones.",
+        "vi": "Sinh viên được nhắc tắt điện thoại."
+      }
+    ],
+    "contrast": [
+      {
+        "chunk": "remind someone of something",
+        "meaning_vi": "gợi cho ai nhớ đến",
+        "example": {
+          "en": "This song reminds me of my hometown.",
+          "vi": "Bài hát này làm tôi nhớ quê."
+        },
+        "note_vi": "remind sb TO V = nhắc làm việc; remind sb OF sth = gợi nhớ."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "Remind me call him.",
+        "right": "Remind me to call him.",
+        "note_vi": "Thiếu 'to'."
+      }
+    ],
+    "match": [
+      "remind [1-3] to [V]"
+    ],
+    "level": "A2",
+    "topics": [
+      "daily",
+      "office"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "prevent-sb-from-v-ing",
+    "type": "pattern",
+    "pack": "A",
+    "headword": "prevent",
+    "pos": "verb",
+    "ipa": "/prɪˈvent/",
+    "meaning_vi": "ngăn chặn, ngăn cản",
+    "chunk": "prevent someone/something from doing something",
+    "pattern": "prevent + O + from + V-ing",
+    "meaning_vi_chunk": "ngăn ai/cái gì làm gì",
+    "examples": [
+      {
+        "en": "Heavy rain prevented us from going out.",
+        "vi": "Mưa to khiến chúng tôi không ra ngoài được.",
+        "chunked": "Heavy rain | prevented us | from going out."
+      },
+      {
+        "en": "A password prevents other people from opening your files.",
+        "vi": "Mật khẩu ngăn người khác mở tệp của bạn.",
+        "chunked": "A password | prevents other people | from opening your files."
+      },
+      {
+        "en": "Clouds can prevent the drone from capturing clear images.",
+        "vi": "Mây có thể khiến drone không chụp được ảnh rõ nét.",
+        "chunked": "Clouds | can prevent the drone | from capturing clear images."
+      }
+    ],
+    "variations": [
+      {
+        "label": "bị động",
+        "en": "He was prevented from entering the building.",
+        "vi": "Anh ấy bị ngăn không cho vào tòa nhà."
+      },
+      {
+        "label": "câu hỏi",
+        "en": "What prevents you from starting today?",
+        "vi": "Điều gì ngăn bạn bắt đầu ngay hôm nay?"
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "prevent us to go out",
+        "right": "prevent us from going out",
+        "note_vi": "prevent đi với from + V-ing, không đi với to V."
+      }
+    ],
+    "notes_vi": "Cùng khung: stop sb from V-ing, keep sb from V-ing.",
+    "match": [
+      "prevent [1-4] from [V-ing]"
+    ],
+    "level": "B1",
+    "topics": [
+      "general",
+      "academic"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "it-takes-sb-time-to-v",
+    "type": "frame",
+    "pack": "A",
+    "headword": "take",
+    "pos": "verb",
+    "ipa": "/teɪk/",
+    "meaning_vi": "mất (thời gian)",
+    "chunk": "it takes someone + time + to do something",
+    "pattern": "It + take + (O) + khoảng thời gian + to V",
+    "meaning_vi_chunk": "ai đó mất bao lâu để làm gì",
+    "examples": [
+      {
+        "en": "It takes me thirty minutes to get to work.",
+        "vi": "Tôi mất ba mươi phút để đi làm.",
+        "chunked": "It takes me | thirty minutes | to get to work."
+      },
+      {
+        "en": "It took the team two weeks to label the data.",
+        "vi": "Nhóm mất hai tuần để gán nhãn dữ liệu.",
+        "chunked": "It took the team | two weeks | to label the data."
+      },
+      {
+        "en": "It will take a long time to fix this bug.",
+        "vi": "Sẽ mất nhiều thời gian để sửa lỗi này.",
+        "chunked": "It will take | a long time | to fix this bug."
+      }
+    ],
+    "variations": [
+      {
+        "label": "câu hỏi",
+        "en": "How long does it take you to cook dinner?",
+        "vi": "Bạn mất bao lâu để nấu bữa tối?"
+      },
+      {
+        "label": "phủ định",
+        "en": "It didn't take her long to find a new job.",
+        "vi": "Cô ấy không mất nhiều thời gian để tìm được việc mới."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "It takes me thirty minutes for going to work.",
+        "right": "It takes me thirty minutes to go to work.",
+        "note_vi": "Sau khoảng thời gian dùng 'to V', không dùng 'for V-ing'."
+      }
+    ],
+    "match": [
+      "it [0-2] take [1-5] to [V]"
+    ],
+    "level": "A2",
+    "topics": [
+      "daily",
+      "general"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "be-used-to-v-ing",
+    "type": "pattern",
+    "pack": "A",
+    "headword": "used to",
+    "pos": "phrase",
+    "meaning_vi": "quen với",
+    "chunk": "be used to doing something",
+    "pattern": "S + be/get + used to + V-ing / N",
+    "meaning_vi_chunk": "quen với việc gì (get used to = dần quen)",
+    "examples": [
+      {
+        "en": "I'm used to working late at night.",
+        "vi": "Tôi quen làm việc khuya rồi.",
+        "chunked": "I'm used to | working late | at night."
+      },
+      {
+        "en": "She isn't used to speaking in front of a large audience.",
+        "vi": "Cô ấy không quen nói trước đông người.",
+        "chunked": "She isn't used to | speaking | in front of a large audience."
+      },
+      {
+        "en": "You will soon get used to the new software.",
+        "vi": "Bạn sẽ sớm quen với phần mềm mới.",
+        "chunked": "You will soon | get used to | the new software."
+      }
+    ],
+    "variations": [
+      {
+        "label": "câu hỏi",
+        "en": "Are you used to driving on the left?",
+        "vi": "Bạn có quen lái xe bên trái không?"
+      },
+      {
+        "label": "quá khứ",
+        "en": "It took me a while to get used to the cold weather.",
+        "vi": "Tôi mất một thời gian mới quen với thời tiết lạnh."
+      }
+    ],
+    "contrast": [
+      {
+        "chunk": "used to do something",
+        "meaning_vi": "đã từng (thói quen trong quá khứ, nay không còn)",
+        "example": {
+          "en": "I used to play football every weekend.",
+          "vi": "Tôi từng chơi bóng đá mỗi cuối tuần."
+        },
+        "note_vi": "be used to + V-ING = quen với; used to + V = đã từng."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "I'm used to work late.",
+        "right": "I'm used to working late.",
+        "note_vi": "'to' ở đây là giới từ → theo sau là V-ing."
+      }
+    ],
+    "match": [
+      "be [0-1] use to [V-ing]",
+      "get [0-1] use to [V-ing]",
+      "be [0-1] use to [N]",
+      "get [0-1] use to [N]"
+    ],
+    "level": "B1",
+    "topics": [
+      "daily",
+      "general"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "look-forward-to-v-ing",
+    "type": "phrasal",
+    "pack": "A",
+    "headword": "look forward to",
+    "pos": "phrase",
+    "meaning_vi": "mong chờ, trông đợi",
+    "chunk": "look forward to doing something",
+    "pattern": "S + look forward to + V-ing / N",
+    "meaning_vi_chunk": "mong được làm gì",
+    "examples": [
+      {
+        "en": "I look forward to hearing from you.",
+        "vi": "Tôi mong sớm nhận được hồi âm của bạn.",
+        "chunked": "I look forward to | hearing from you."
+      },
+      {
+        "en": "We are looking forward to the summer holiday.",
+        "vi": "Chúng tôi đang mong đến kỳ nghỉ hè.",
+        "chunked": "We are looking forward to | the summer holiday."
+      },
+      {
+        "en": "She is looking forward to meeting her new colleagues.",
+        "vi": "Cô ấy rất mong được gặp các đồng nghiệp mới.",
+        "chunked": "She is looking forward to | meeting | her new colleagues."
+      }
+    ],
+    "variations": [
+      {
+        "label": "câu hỏi",
+        "en": "Are you looking forward to the trip?",
+        "vi": "Bạn có háo hức với chuyến đi không?"
+      },
+      {
+        "label": "phủ định",
+        "en": "I'm not looking forward to the exam.",
+        "vi": "Tôi chẳng mong gì đến kỳ thi."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "I look forward to hear from you.",
+        "right": "I look forward to hearing from you.",
+        "note_vi": "'to' là giới từ → V-ing."
+      }
+    ],
+    "notes_vi": "Câu kết email trang trọng: I look forward to hearing from you.",
+    "match": [
+      "look forward to [V-ing]",
+      "look forward to [N]"
+    ],
+    "level": "A2",
+    "topics": [
+      "office",
+      "daily"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "be-worth-v-ing",
+    "type": "frame",
+    "pack": "A",
+    "headword": "worth",
+    "pos": "adjective",
+    "ipa": "/wɜːrθ/",
+    "meaning_vi": "đáng (giá trị)",
+    "chunk": "something is worth doing",
+    "pattern": "S / It + be + worth + V-ing / N",
+    "meaning_vi_chunk": "đáng để làm gì",
+    "examples": [
+      {
+        "en": "This book is worth reading.",
+        "vi": "Cuốn sách này đáng đọc.",
+        "chunked": "This book | is worth reading."
+      },
+      {
+        "en": "It is worth checking the data before training the model.",
+        "vi": "Nên kiểm tra dữ liệu trước khi huấn luyện mô hình.",
+        "chunked": "It is worth | checking the data | before training the model."
+      },
+      {
+        "en": "The museum is definitely worth a visit.",
+        "vi": "Bảo tàng này chắc chắn đáng để ghé thăm.",
+        "chunked": "The museum | is definitely worth | a visit."
+      }
+    ],
+    "variations": [
+      {
+        "label": "phủ định",
+        "en": "It isn't worth arguing about.",
+        "vi": "Chuyện đó không đáng để tranh cãi."
+      },
+      {
+        "label": "câu hỏi",
+        "en": "Is it worth buying a new laptop now?",
+        "vi": "Bây giờ có đáng mua laptop mới không?"
+      }
+    ],
+    "contrast": [
+      {
+        "chunk": "there is no point in doing something",
+        "meaning_vi": "làm gì cũng chẳng ích gì",
+        "example": {
+          "en": "There is no point in waiting any longer.",
+          "vi": "Chờ thêm nữa cũng chẳng ích gì."
+        }
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "This book is worth to read.",
+        "right": "This book is worth reading.",
+        "note_vi": "worth + V-ing (hoặc + danh từ), không + to V."
+      }
+    ],
+    "match": [
+      "be [0-1] worth [V-ing]",
+      "be [0-1] worth [N]"
+    ],
+    "level": "B1",
+    "topics": [
+      "daily",
+      "general"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "make-a-decision",
+    "type": "collocation",
+    "pack": "B",
+    "headword": "decision",
+    "pos": "noun",
+    "ipa": "/dɪˈsɪʒn/",
+    "meaning_vi": "quyết định",
+    "chunk": "make a decision (about/on something)",
+    "pattern": "S + make + a/the + (adj) + decision + (about/on N | to V)",
+    "meaning_vi_chunk": "đưa ra quyết định",
+    "examples": [
+      {
+        "en": "We have to make a decision by Friday.",
+        "vi": "Chúng ta phải quyết định trước thứ Sáu.",
+        "chunked": "We have to | make a decision | by Friday."
+      },
+      {
+        "en": "She made the decision to change jobs.",
+        "vi": "Cô ấy đã quyết định đổi việc.",
+        "chunked": "She made the decision | to change jobs."
+      },
+      {
+        "en": "The board will make a final decision on the budget next week.",
+        "vi": "Hội đồng sẽ ra quyết định cuối cùng về ngân sách vào tuần tới.",
+        "chunked": "The board | will make a final decision | on the budget | next week."
+      }
+    ],
+    "variations": [
+      {
+        "label": "câu hỏi",
+        "en": "Have you made a decision yet?",
+        "vi": "Bạn đã quyết định chưa?"
+      },
+      {
+        "label": "bị động",
+        "en": "A decision was made to delay the launch.",
+        "vi": "Đã có quyết định hoãn ngày ra mắt."
+      }
+    ],
+    "contrast": [
+      {
+        "chunk": "do research / do homework / do a task",
+        "meaning_vi": "do = thực hiện một hoạt động; make = tạo ra, đưa ra",
+        "example": {
+          "en": "I did some research before I made my decision.",
+          "vi": "Tôi đã tìm hiểu trước khi đưa ra quyết định."
+        },
+        "note_vi": "make: a decision, a mistake, a plan, progress, an effort · do: research, homework, a task, your best."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "do a decision",
+        "right": "make a decision"
+      }
+    ],
+    "match": [
+      "make [0-3] decision"
+    ],
+    "level": "A2",
+    "topics": [
+      "office",
+      "daily"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "meet-a-deadline",
+    "type": "collocation",
+    "pack": "C",
+    "headword": "deadline",
+    "pos": "noun",
+    "ipa": "/ˈdedlaɪn/",
+    "meaning_vi": "hạn chót",
+    "chunk": "meet a deadline",
+    "pattern": "S + meet + the/a + (adj) + deadline",
+    "meaning_vi_chunk": "kịp hạn chót",
+    "examples": [
+      {
+        "en": "We worked all weekend to meet the deadline.",
+        "vi": "Chúng tôi làm cả cuối tuần để kịp hạn chót.",
+        "chunked": "We worked all weekend | to meet the deadline."
+      },
+      {
+        "en": "If we can't meet the deadline, we should tell the client early.",
+        "vi": "Nếu không kịp hạn, chúng ta nên báo khách hàng sớm.",
+        "chunked": "If we can't meet the deadline, | we should tell the client | early."
+      },
+      {
+        "en": "She always meets her deadlines.",
+        "vi": "Cô ấy luôn hoàn thành đúng hạn.",
+        "chunked": "She always | meets her deadlines."
+      }
+    ],
+    "variations": [
+      {
+        "label": "phủ định",
+        "en": "I'm afraid we won't meet the deadline.",
+        "vi": "Tôi e là chúng ta sẽ không kịp hạn."
+      },
+      {
+        "label": "câu hỏi",
+        "en": "Can we meet the deadline if two people are on leave?",
+        "vi": "Liệu chúng ta có kịp hạn nếu hai người nghỉ phép không?"
+      }
+    ],
+    "contrast": [
+      {
+        "chunk": "miss a deadline",
+        "meaning_vi": "trễ hạn",
+        "example": {
+          "en": "Don't miss the deadline for the application.",
+          "vi": "Đừng để trễ hạn nộp hồ sơ."
+        }
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "catch the deadline",
+        "right": "meet the deadline",
+        "note_vi": "Kịp hạn = meet; trễ hạn = miss."
+      }
+    ],
+    "notes_vi": "Hay đi cùng: a tight deadline (hạn gấp), extend the deadline (gia hạn).",
+    "match": [
+      "meet [0-2] deadline"
+    ],
+    "level": "B1",
+    "topics": [
+      "office",
+      "academic"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "pay-attention-to",
+    "type": "collocation",
+    "pack": "B",
+    "headword": "attention",
+    "pos": "noun",
+    "ipa": "/əˈtenʃn/",
+    "meaning_vi": "sự chú ý",
+    "chunk": "pay attention to something/someone",
+    "pattern": "S + pay + (close/more/no) + attention + to + N",
+    "meaning_vi_chunk": "chú ý đến",
+    "examples": [
+      {
+        "en": "Please pay attention to the safety instructions.",
+        "vi": "Vui lòng chú ý đến hướng dẫn an toàn.",
+        "chunked": "Please | pay attention | to the safety instructions."
+      },
+      {
+        "en": "He didn't pay attention to what the teacher said.",
+        "vi": "Anh ấy không chú ý đến lời giáo viên nói.",
+        "chunked": "He didn't pay attention | to what the teacher said."
+      },
+      {
+        "en": "We should pay more attention to small errors in the labels.",
+        "vi": "Chúng ta nên chú ý hơn đến những lỗi nhỏ trong nhãn dữ liệu.",
+        "chunked": "We should | pay more attention | to small errors | in the labels."
+      }
+    ],
+    "variations": [
+      {
+        "label": "câu hỏi",
+        "en": "Were you paying attention?",
+        "vi": "Bạn có đang chú ý không đấy?"
+      },
+      {
+        "label": "bị động",
+        "en": "More attention should be paid to data quality.",
+        "vi": "Cần chú ý hơn đến chất lượng dữ liệu."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "pay attention on",
+        "right": "pay attention to"
+      },
+      {
+        "wrong": "put attention to",
+        "right": "pay attention to",
+        "note_vi": "Động từ đi với attention là pay."
+      }
+    ],
+    "match": [
+      "pay [0-2] attention to"
+    ],
+    "level": "A2",
+    "topics": [
+      "daily",
+      "office"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "depend-on",
+    "type": "phrasal",
+    "pack": "B",
+    "headword": "depend",
+    "pos": "verb",
+    "ipa": "/dɪˈpend/",
+    "meaning_vi": "phụ thuộc",
+    "chunk": "depend on something/someone",
+    "pattern": "S + depend(s) on + N / wh-clause",
+    "meaning_vi_chunk": "phụ thuộc vào; tin cậy vào",
+    "examples": [
+      {
+        "en": "The price depends on the size of the room.",
+        "vi": "Giá phụ thuộc vào diện tích phòng.",
+        "chunked": "The price | depends on | the size of the room."
+      },
+      {
+        "en": "The accuracy of the model depends on the quality of the training data.",
+        "vi": "Độ chính xác của mô hình phụ thuộc vào chất lượng dữ liệu huấn luyện.",
+        "chunked": "The accuracy of the model | depends on | the quality of the training data."
+      },
+      {
+        "en": "You can depend on her; she never lets people down.",
+        "vi": "Bạn có thể tin cậy cô ấy; cô ấy không bao giờ làm ai thất vọng.",
+        "chunked": "You can depend on her; | she never | lets people down."
+      }
+    ],
+    "variations": [
+      {
+        "label": "rút gọn",
+        "en": "\"Are you coming?\" \"It depends.\"",
+        "vi": "\"Bạn có đến không?\" \"Còn tùy.\""
+      },
+      {
+        "label": "phủ định",
+        "en": "Our plan doesn't depend on the weather.",
+        "vi": "Kế hoạch của chúng ta không phụ thuộc vào thời tiết."
+      },
+      {
+        "label": "câu hỏi",
+        "en": "What does the result depend on?",
+        "vi": "Kết quả phụ thuộc vào điều gì?"
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "It depends of the weather.",
+        "right": "It depends on the weather.",
+        "note_vi": "Giới từ là on (không phải of / in)."
+      }
+    ],
+    "match": [
+      "depend on"
+    ],
+    "level": "A2",
+    "topics": [
+      "general",
+      "academic"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "deal-with",
+    "type": "phrasal",
+    "pack": "B",
+    "headword": "deal",
+    "pos": "verb",
+    "ipa": "/diːl/",
+    "meaning_vi": "giải quyết, xử lý",
+    "chunk": "deal with a problem / an issue / someone",
+    "pattern": "S + deal with + N",
+    "meaning_vi_chunk": "giải quyết, đối phó với; (sách/bài) đề cập đến",
+    "examples": [
+      {
+        "en": "I'll deal with the emails after lunch.",
+        "vi": "Tôi sẽ xử lý email sau bữa trưa.",
+        "chunked": "I'll deal with | the emails | after lunch."
+      },
+      {
+        "en": "This chapter deals with missing values in the dataset.",
+        "vi": "Chương này đề cập đến các giá trị bị thiếu trong bộ dữ liệu.",
+        "chunked": "This chapter | deals with | missing values | in the dataset."
+      },
+      {
+        "en": "She knows how to deal with difficult customers.",
+        "vi": "Cô ấy biết cách ứng xử với những khách hàng khó tính.",
+        "chunked": "She knows | how to deal with | difficult customers."
+      }
+    ],
+    "variations": [
+      {
+        "label": "quá khứ",
+        "en": "We dealt with the issue quickly.",
+        "vi": "Chúng tôi đã giải quyết vấn đề nhanh chóng."
+      },
+      {
+        "label": "bị động",
+        "en": "The complaint has already been dealt with.",
+        "vi": "Lời phàn nàn đó đã được giải quyết rồi."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "We dealed with it.",
+        "right": "We dealt with it.",
+        "note_vi": "deal – dealt – dealt (bất quy tắc)."
+      }
+    ],
+    "match": [
+      "deal with"
+    ],
+    "level": "B1",
+    "topics": [
+      "office",
+      "academic"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "take-sth-into-account",
+    "type": "fixed",
+    "pack": "B",
+    "headword": "account",
+    "pos": "noun",
+    "ipa": "/əˈkaʊnt/",
+    "meaning_vi": "sự tính đến (trong cụm này)",
+    "chunk": "take something into account",
+    "pattern": "S + take + N + into account | take into account + N (dài)",
+    "meaning_vi_chunk": "tính đến, cân nhắc đến",
+    "examples": [
+      {
+        "en": "We need to take the cost into account.",
+        "vi": "Chúng ta cần tính đến chi phí.",
+        "chunked": "We need to | take the cost | into account."
+      },
+      {
+        "en": "The model takes shadows and trees into account.",
+        "vi": "Mô hình có tính đến bóng đổ và cây cối.",
+        "chunked": "The model | takes shadows and trees | into account."
+      },
+      {
+        "en": "Please take into account the time difference between the two cities.",
+        "vi": "Hãy tính đến chênh lệch múi giờ giữa hai thành phố.",
+        "chunked": "Please | take into account | the time difference | between the two cities."
+      }
+    ],
+    "variations": [
+      {
+        "label": "bị động",
+        "en": "Weather conditions were taken into account.",
+        "vi": "Điều kiện thời tiết đã được tính đến."
+      },
+      {
+        "label": "phủ định",
+        "en": "They didn't take my opinion into account.",
+        "vi": "Họ không cân nhắc ý kiến của tôi."
+      }
+    ],
+    "contrast": [
+      {
+        "chunk": "allow for something",
+        "meaning_vi": "tính đến (để chừa thời gian/chỗ dự phòng)",
+        "example": {
+          "en": "Allow for traffic when you plan your trip.",
+          "vi": "Hãy tính đến chuyện kẹt xe khi lên kế hoạch đi lại."
+        },
+        "note_vi": "Gần nghĩa; allow for nhấn mạnh việc chừa dự phòng."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "take into account of the cost",
+        "right": "take the cost into account / take into account the cost",
+        "note_vi": "Không có 'of' (lẫn với 'take account of')."
+      }
+    ],
+    "notes_vi": "Tân ngữ ngắn đặt giữa (take it into account); tân ngữ dài đặt sau.",
+    "match": [
+      "take [1-4] into account",
+      "take into account [N]"
+    ],
+    "level": "B1",
+    "topics": [
+      "office",
+      "academic"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "play-a-key-role-in",
+    "type": "collocation",
+    "pack": "C",
+    "headword": "role",
+    "pos": "noun",
+    "ipa": "/roʊl/",
+    "meaning_vi": "vai trò",
+    "chunk": "play a key role in something / doing something",
+    "pattern": "S + play + a (key/major/important) role + in + N / V-ing",
+    "meaning_vi_chunk": "đóng vai trò then chốt trong",
+    "examples": [
+      {
+        "en": "Data quality plays a key role in model performance.",
+        "vi": "Chất lượng dữ liệu đóng vai trò then chốt đối với hiệu năng mô hình.",
+        "chunked": "Data quality | plays a key role | in model performance."
+      },
+      {
+        "en": "Teachers play an important role in shaping young people's lives.",
+        "vi": "Giáo viên đóng vai trò quan trọng trong việc định hình cuộc sống của người trẻ.",
+        "chunked": "Teachers | play an important role | in shaping | young people's lives."
+      },
+      {
+        "en": "Post-processing played a major role in improving the final maps.",
+        "vi": "Bước hậu xử lý đóng vai trò lớn trong việc cải thiện bản đồ cuối cùng.",
+        "chunked": "Post-processing | played a major role | in improving the final maps."
+      }
+    ],
+    "variations": [
+      {
+        "label": "câu hỏi",
+        "en": "What role does tourism play in the local economy?",
+        "vi": "Du lịch đóng vai trò gì trong kinh tế địa phương?"
+      },
+      {
+        "label": "hiện tại hoàn thành",
+        "en": "Drones have played a growing role in mapping.",
+        "vi": "Drone ngày càng đóng vai trò lớn trong công tác lập bản đồ."
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "play a key role on",
+        "right": "play a key role in"
+      }
+    ],
+    "match": [
+      "play [0-3] role in"
+    ],
+    "level": "B1",
+    "topics": [
+      "academic"
+    ],
+    "reviewed": true
+  },
+  {
+    "id": "be-consistent-with",
+    "type": "collocation",
+    "pack": "C",
+    "headword": "consistent",
+    "pos": "adjective",
+    "ipa": "/kənˈsɪstənt/",
+    "meaning_vi": "nhất quán, phù hợp",
+    "chunk": "be consistent with something",
+    "pattern": "S + be + (fully/broadly) consistent with + N",
+    "meaning_vi_chunk": "phù hợp với, khớp với",
+    "examples": [
+      {
+        "en": "These results are consistent with previous studies.",
+        "vi": "Các kết quả này phù hợp với các nghiên cứu trước.",
+        "chunked": "These results | are consistent with | previous studies."
+      },
+      {
+        "en": "His story is not consistent with the evidence.",
+        "vi": "Lời kể của anh ta không khớp với bằng chứng.",
+        "chunked": "His story | is not consistent with | the evidence."
+      },
+      {
+        "en": "The new design should be consistent with our brand colors.",
+        "vi": "Thiết kế mới nên đồng bộ với màu thương hiệu của chúng ta.",
+        "chunked": "The new design | should be consistent with | our brand colors."
+      }
+    ],
+    "variations": [
+      {
+        "label": "câu hỏi",
+        "en": "Is the output consistent with the ground truth?",
+        "vi": "Kết quả đầu ra có khớp với dữ liệu thực địa không?"
+      },
+      {
+        "label": "chủ ngữ khác",
+        "en": "Our findings are broadly consistent with this theory.",
+        "vi": "Phát hiện của chúng tôi về cơ bản phù hợp với lý thuyết này."
+      }
+    ],
+    "contrast": [
+      {
+        "chunk": "be consistent in something",
+        "meaning_vi": "nhất quán trong (cách làm)",
+        "example": {
+          "en": "Be consistent in the way you name your files.",
+          "vi": "Hãy nhất quán trong cách đặt tên tệp."
+        }
+      }
+    ],
+    "common_errors": [
+      {
+        "wrong": "consistent to previous studies",
+        "right": "consistent with previous studies"
+      }
+    ],
+    "match": [
+      "be [0-2] consistent with"
+    ],
+    "level": "B2",
+    "topics": [
+      "academic"
+    ],
+    "reviewed": true
+  }
+]

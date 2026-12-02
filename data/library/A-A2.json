@@ -1,0 +1,2941 @@
+[
+ {
+  "id": "want-sb-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "want",
+  "pos": "verb",
+  "ipa": "/wɑːnt/",
+  "meaning_vi": "muốn",
+  "chunk": "want someone to do something",
+  "pattern": "want + O + to V",
+  "meaning_vi_chunk": "muốn ai làm gì",
+  "examples": [
+   {
+    "en": "My mother wants me to call her every Sunday.",
+    "vi": "Mẹ muốn tôi gọi cho bà mỗi Chủ nhật.",
+    "chunked": "My mother | wants me | to call her | every Sunday."
+   },
+   {
+    "en": "The boss wants us to finish the report by Friday.",
+    "vi": "Sếp muốn chúng tôi làm xong báo cáo trước thứ Sáu.",
+    "chunked": "The boss | wants us | to finish the report | by Friday."
+   },
+   {
+    "en": "Do you want me to open the window?",
+    "vi": "Bạn có muốn tôi mở cửa sổ không?",
+    "chunked": "Do you | want me | to open the window?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "I don't want you to worry about me.",
+    "vi": "Tôi không muốn bạn lo cho tôi."
+   },
+   {
+    "label": "quá khứ",
+    "en": "She wanted her son to study medicine.",
+    "vi": "Cô ấy đã muốn con trai học y."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I want that you help me.",
+    "right": "I want you to help me.",
+    "note_vi": "Không dùng 'want that + mệnh đề'; dùng 'want + người + to V'."
+   }
+  ],
+  "match": [
+   "want [1-3] to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 76
+ },
+ {
+  "id": "tell-sb-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "tell",
+  "pos": "verb",
+  "ipa": "/tel/",
+  "meaning_vi": "bảo, nói",
+  "chunk": "tell someone to do something",
+  "pattern": "tell + O + to V",
+  "meaning_vi_chunk": "bảo ai làm gì",
+  "examples": [
+   {
+    "en": "The teacher told us to close our books.",
+    "vi": "Cô giáo bảo chúng tôi gấp sách lại.",
+    "chunked": "The teacher | told us | to close our books."
+   },
+   {
+    "en": "Please tell him to wait for me at the gate.",
+    "vi": "Làm ơn bảo anh ấy đợi tôi ở cổng.",
+    "chunked": "Please | tell him | to wait for me | at the gate."
+   },
+   {
+    "en": "My doctor told me not to eat too much sugar.",
+    "vi": "Bác sĩ dặn tôi đừng ăn quá nhiều đường.",
+    "chunked": "My doctor | told me | not to eat | too much sugar."
+   }
+  ],
+  "variations": [
+   {
+    "label": "bị động",
+    "en": "We were told to wear a helmet.",
+    "vi": "Chúng tôi được dặn phải đội mũ bảo hiểm."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Who told you to leave early?",
+    "vi": "Ai bảo bạn về sớm?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "He told to me to sit down.",
+    "right": "He told me to sit down.",
+    "note_vi": "'tell' đi thẳng với người, không có 'to' trước người."
+   }
+  ],
+  "notes_vi": "Phủ định: tell someone NOT to do something.",
+  "match": [
+   "tell [1-3] to [V]",
+   "tell [1-3] not to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 103
+ },
+ {
+  "id": "ask-sb-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "ask",
+  "pos": "verb",
+  "ipa": "/æsk/",
+  "meaning_vi": "hỏi, nhờ",
+  "chunk": "ask someone to do something",
+  "pattern": "ask + O + to V",
+  "meaning_vi_chunk": "nhờ / yêu cầu ai làm gì",
+  "examples": [
+   {
+    "en": "I asked my brother to fix my bike.",
+    "vi": "Tôi nhờ anh trai sửa xe đạp.",
+    "chunked": "I asked my brother | to fix my bike."
+   },
+   {
+    "en": "The hotel asks guests to leave the room by noon.",
+    "vi": "Khách sạn yêu cầu khách trả phòng trước trưa.",
+    "chunked": "The hotel | asks guests | to leave the room | by noon."
+   },
+   {
+    "en": "Can I ask you to send me the file again?",
+    "vi": "Tôi có thể nhờ bạn gửi lại file cho tôi không?",
+    "chunked": "Can I ask you | to send me the file | again?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "bị động",
+    "en": "Visitors are asked to turn off their phones.",
+    "vi": "Khách tham quan được yêu cầu tắt điện thoại."
+   },
+   {
+    "label": "phủ định",
+    "en": "She asked us not to make any noise.",
+    "vi": "Cô ấy nhờ chúng tôi đừng làm ồn."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I asked him help me.",
+    "right": "I asked him to help me.",
+    "note_vi": "Sau 'ask + người' cần 'to V'."
+   }
+  ],
+  "match": [
+   "ask [1-3] to [V]",
+   "ask [1-3] not to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 134
+ },
+ {
+  "id": "help-sb-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "help",
+  "pos": "verb",
+  "ipa": "/help/",
+  "meaning_vi": "giúp",
+  "chunk": "help someone (to) do something",
+  "pattern": "help + O + (to) V",
+  "meaning_vi_chunk": "giúp ai làm gì",
+  "examples": [
+   {
+    "en": "Can you help me carry these bags?",
+    "vi": "Bạn giúp tôi xách mấy cái túi này được không?",
+    "chunked": "Can you | help me | carry these bags?"
+   },
+   {
+    "en": "This app helps students learn new words every day.",
+    "vi": "Ứng dụng này giúp học sinh học từ mới mỗi ngày.",
+    "chunked": "This app | helps students | learn new words | every day."
+   },
+   {
+    "en": "My friend helped me to find a cheap flat.",
+    "vi": "Bạn tôi đã giúp tôi tìm một căn hộ rẻ.",
+    "chunked": "My friend | helped me | to find a cheap flat."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "She helped her grandmother cook dinner.",
+    "vi": "Cô ấy đã giúp bà nấu bữa tối."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Could you help me move this table?",
+    "vi": "Bạn có thể giúp tôi dời cái bàn này không?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "He helped me for finding a job.",
+    "right": "He helped me find a job.",
+    "note_vi": "Không dùng 'help + người + for V-ing'."
+   }
+  ],
+  "notes_vi": "Có 'to' hay không đều đúng; văn nói thường bỏ 'to'.",
+  "match": [
+   "help [1-3] [V]",
+   "help [1-3] to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 133
+ },
+ {
+  "id": "let-sb-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "let",
+  "pos": "verb",
+  "ipa": "/let/",
+  "meaning_vi": "để, cho phép",
+  "chunk": "let someone do something",
+  "pattern": "let + O + V (nguyên mẫu, không 'to')",
+  "meaning_vi_chunk": "để ai làm gì",
+  "examples": [
+   {
+    "en": "My parents let me stay up late on Saturdays.",
+    "vi": "Bố mẹ cho tôi thức khuya vào thứ Bảy.",
+    "chunked": "My parents | let me | stay up late | on Saturdays."
+   },
+   {
+    "en": "Let me check my calendar first.",
+    "vi": "Để tôi xem lịch trước đã.",
+    "chunked": "Let me | check my calendar | first."
+   },
+   {
+    "en": "The manager won't let anyone leave early today.",
+    "vi": "Hôm nay quản lý sẽ không cho ai về sớm.",
+    "chunked": "The manager | won't let anyone | leave early | today."
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "They didn't let us take photos inside.",
+    "vi": "Họ không cho chúng tôi chụp ảnh bên trong."
+   },
+   {
+    "label": "quá khứ",
+    "en": "She let her son play outside after dinner.",
+    "vi": "Cô ấy đã để con trai chơi ngoài trời sau bữa tối."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Let me to explain.",
+    "right": "Let me explain.",
+    "note_vi": "Sau 'let + người' dùng động từ nguyên mẫu, không có 'to'."
+   }
+  ],
+  "notes_vi": "Khác 'allow': let sb V (không 'to'), allow sb to V.",
+  "match": [
+   "let [1-3] [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 174
+ },
+ {
+  "id": "make-sb-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "make",
+  "pos": "verb",
+  "ipa": "/meɪk/",
+  "meaning_vi": "làm, khiến",
+  "chunk": "make someone do something",
+  "pattern": "make + O + V (nguyên mẫu)",
+  "meaning_vi_chunk": "bắt / khiến ai làm gì",
+  "examples": [
+   {
+    "en": "Sad movies always make me cry.",
+    "vi": "Phim buồn lúc nào cũng làm tôi khóc.",
+    "chunked": "Sad movies | always make me | cry."
+   },
+   {
+    "en": "Our coach made us run ten laps.",
+    "vi": "Huấn luyện viên bắt chúng tôi chạy mười vòng.",
+    "chunked": "Our coach | made us | run ten laps."
+   },
+   {
+    "en": "Don't make me wait too long!",
+    "vi": "Đừng bắt tôi đợi lâu quá nhé!",
+    "chunked": "Don't make me | wait | too long!"
+   }
+  ],
+  "variations": [
+   {
+    "label": "bị động",
+    "en": "We were made to wait for an hour.",
+    "vi": "Chúng tôi bị bắt phải đợi một tiếng."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "What made you change your mind?",
+    "vi": "Điều gì khiến bạn đổi ý?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "She made me to clean the room.",
+    "right": "She made me clean the room.",
+    "note_vi": "Chủ động: make + người + V (không 'to'). Bị động mới có 'to': be made to V."
+   }
+  ],
+  "match": [
+   "make [1-3] [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "general"
+  ],
+  "reviewed": true,
+  "freq_rank": 48
+ },
+ {
+  "id": "try-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "try",
+  "pos": "verb",
+  "ipa": "/traɪ/",
+  "meaning_vi": "cố gắng, thử",
+  "chunk": "try to do something",
+  "pattern": "try + to V",
+  "meaning_vi_chunk": "cố gắng làm gì",
+  "examples": [
+   {
+    "en": "I'm trying to sleep, so please be quiet.",
+    "vi": "Tôi đang cố ngủ, nên làm ơn giữ yên lặng.",
+    "chunked": "I'm trying | to sleep, | so please be quiet."
+   },
+   {
+    "en": "She tried to call you three times this morning.",
+    "vi": "Sáng nay cô ấy đã cố gọi cho bạn ba lần.",
+    "chunked": "She tried | to call you | three times | this morning."
+   },
+   {
+    "en": "We should try to save a little money each month.",
+    "vi": "Chúng ta nên cố tiết kiệm một ít tiền mỗi tháng.",
+    "chunked": "We should try | to save | a little money | each month."
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "Don't try to do everything at once.",
+    "vi": "Đừng cố làm mọi thứ cùng một lúc."
+   },
+   {
+    "label": "tương lai",
+    "en": "I will try to be on time tomorrow.",
+    "vi": "Ngày mai tôi sẽ cố đến đúng giờ."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I try to studying every day.",
+    "right": "I try to study every day.",
+    "note_vi": "Sau 'try to' dùng động từ nguyên mẫu."
+   }
+  ],
+  "notes_vi": "try V-ing = thử làm gì (xem có hiệu quả không), khác try to V = cố gắng.",
+  "match": [
+   "try to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 125
+ },
+ {
+  "id": "need-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "need",
+  "pos": "verb",
+  "ipa": "/niːd/",
+  "meaning_vi": "cần",
+  "chunk": "need to do something",
+  "pattern": "need + to V",
+  "meaning_vi_chunk": "cần làm gì",
+  "examples": [
+   {
+    "en": "I need to buy some milk on the way home.",
+    "vi": "Tôi cần mua ít sữa trên đường về.",
+    "chunked": "I need | to buy | some milk | on the way home."
+   },
+   {
+    "en": "You don't need to bring anything to the party.",
+    "vi": "Bạn không cần mang gì đến bữa tiệc.",
+    "chunked": "You don't need | to bring | anything | to the party."
+   },
+   {
+    "en": "We need to talk about the budget.",
+    "vi": "Chúng ta cần nói chuyện về ngân sách.",
+    "chunked": "We need | to talk | about the budget."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Do I need to print the ticket?",
+    "vi": "Tôi có cần in vé không?"
+   },
+   {
+    "label": "quá khứ",
+    "en": "She needed to leave before nine.",
+    "vi": "Cô ấy đã cần đi trước chín giờ."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I need go to the bank.",
+    "right": "I need to go to the bank.",
+    "note_vi": "'need' là động từ thường: cần 'to' trước động từ sau nó."
+   }
+  ],
+  "match": [
+   "need to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 90
+ },
+ {
+  "id": "start-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "start",
+  "pos": "verb",
+  "ipa": "/stɑːrt/",
+  "meaning_vi": "bắt đầu",
+  "chunk": "start doing something / start to do something",
+  "pattern": "start + V-ing / to V",
+  "meaning_vi_chunk": "bắt đầu làm gì",
+  "examples": [
+   {
+    "en": "It started raining as soon as we left.",
+    "vi": "Trời bắt đầu mưa ngay khi chúng tôi đi.",
+    "chunked": "It started | raining | as soon as we left."
+   },
+   {
+    "en": "When did you start learning English?",
+    "vi": "Bạn bắt đầu học tiếng Anh từ khi nào?",
+    "chunked": "When did you | start learning | English?"
+   },
+   {
+    "en": "The baby started to cry at midnight.",
+    "vi": "Em bé bắt đầu khóc lúc nửa đêm.",
+    "chunked": "The baby | started to cry | at midnight."
+   }
+  ],
+  "variations": [
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "I have started going to the gym.",
+    "vi": "Tôi đã bắt đầu đi tập gym."
+   },
+   {
+    "label": "tương lai",
+    "en": "We will start working on the project next week.",
+    "vi": "Tuần sau chúng ta sẽ bắt đầu làm dự án."
+   }
+  ],
+  "notes_vi": "Cả V-ing và to V đều đúng, nghĩa gần như nhau.",
+  "match": [
+   "start [V-ing]",
+   "start to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 136
+ },
+ {
+  "id": "stop-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "stop",
+  "pos": "verb",
+  "ipa": "/stɑːp/",
+  "meaning_vi": "dừng",
+  "chunk": "stop doing something",
+  "pattern": "stop + V-ing",
+  "meaning_vi_chunk": "ngừng làm gì",
+  "examples": [
+   {
+    "en": "Please stop talking during the film.",
+    "vi": "Làm ơn ngừng nói chuyện trong lúc chiếu phim.",
+    "chunked": "Please | stop talking | during the film."
+   },
+   {
+    "en": "My father stopped smoking ten years ago.",
+    "vi": "Bố tôi đã bỏ thuốc lá mười năm trước.",
+    "chunked": "My father | stopped smoking | ten years ago."
+   },
+   {
+    "en": "The rain finally stopped falling at six.",
+    "vi": "Mưa cuối cùng cũng tạnh lúc sáu giờ.",
+    "chunked": "The rain | finally stopped falling | at six."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Can you stop playing that song?",
+    "vi": "Bạn có thể ngừng bật bài hát đó được không?"
+   },
+   {
+    "label": "phủ định",
+    "en": "He never stops asking questions.",
+    "vi": "Cậu ấy không bao giờ ngừng hỏi."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "He stopped to smoke last year, so he is healthier now.",
+    "right": "He stopped smoking last year, so he is healthier now.",
+    "note_vi": "'stop to V' nghĩa là dừng lại ĐỂ làm việc khác, không phải bỏ hẳn."
+   }
+  ],
+  "notes_vi": "stop V-ing = thôi làm gì; stop to V = dừng lại để làm gì.",
+  "match": [
+   "stop [V-ing]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "general"
+  ],
+  "reviewed": true,
+  "freq_rank": 347
+ },
+ {
+  "id": "keep-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "keep",
+  "pos": "verb",
+  "ipa": "/kiːp/",
+  "meaning_vi": "giữ, tiếp tục",
+  "chunk": "keep doing something",
+  "pattern": "keep (on) + V-ing",
+  "meaning_vi_chunk": "cứ tiếp tục làm gì",
+  "examples": [
+   {
+    "en": "Keep walking until you see a red door.",
+    "vi": "Cứ đi tiếp cho đến khi bạn thấy một cánh cửa đỏ.",
+    "chunked": "Keep walking | until you see | a red door."
+   },
+   {
+    "en": "My phone keeps turning off by itself.",
+    "vi": "Điện thoại của tôi cứ tự tắt.",
+    "chunked": "My phone | keeps turning off | by itself."
+   },
+   {
+    "en": "She kept smiling even when she was tired.",
+    "vi": "Cô ấy vẫn luôn mỉm cười kể cả khi mệt.",
+    "chunked": "She kept smiling | even when | she was tired."
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "Don't keep checking your phone at dinner.",
+    "vi": "Đừng cứ kiểm tra điện thoại trong bữa tối."
+   },
+   {
+    "label": "quá khứ",
+    "en": "They kept on working after midnight.",
+    "vi": "Họ cứ làm việc tiếp sau nửa đêm."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Keep to try!",
+    "right": "Keep trying!",
+    "note_vi": "Sau 'keep' dùng V-ing."
+   }
+  ],
+  "notes_vi": "Hay dùng cho việc lặp đi lặp lại gây khó chịu: It keeps happening.",
+  "match": [
+   "keep [V-ing]",
+   "keep on [V-ing]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "general"
+  ],
+  "reviewed": true,
+  "freq_rank": 177
+ },
+ {
+  "id": "finish-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "finish",
+  "pos": "verb",
+  "ipa": "/ˈfɪnɪʃ/",
+  "meaning_vi": "hoàn thành",
+  "chunk": "finish doing something",
+  "pattern": "finish + V-ing",
+  "meaning_vi_chunk": "làm xong việc gì",
+  "examples": [
+   {
+    "en": "Have you finished reading the report?",
+    "vi": "Bạn đã đọc xong bản báo cáo chưa?",
+    "chunked": "Have you | finished reading | the report?"
+   },
+   {
+    "en": "I usually finish working at six.",
+    "vi": "Tôi thường làm việc xong lúc sáu giờ.",
+    "chunked": "I usually | finish working | at six."
+   },
+   {
+    "en": "Let me finish eating first.",
+    "vi": "Để tôi ăn xong đã.",
+    "chunked": "Let me | finish eating | first."
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "She will finish painting the room tomorrow.",
+    "vi": "Ngày mai cô ấy sẽ sơn xong căn phòng."
+   },
+   {
+    "label": "phủ định",
+    "en": "We didn't finish cleaning before the guests came.",
+    "vi": "Chúng tôi chưa dọn dẹp xong thì khách đã đến."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I finished to write the email.",
+    "right": "I finished writing the email.",
+    "note_vi": "Sau 'finish' dùng V-ing, không dùng to V."
+   }
+  ],
+  "match": [
+   "finish [V-ing]"
+  ],
+  "level": "A2",
+  "topics": [
+   "office",
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 609
+ },
+ {
+  "id": "enjoy-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "enjoy",
+  "pos": "verb",
+  "ipa": "/ˌenˈdʒɔɪ/",
+  "meaning_vi": "thích, tận hưởng",
+  "chunk": "enjoy doing something",
+  "pattern": "enjoy + V-ing",
+  "meaning_vi_chunk": "thích làm gì",
+  "examples": [
+   {
+    "en": "I really enjoy cooking for my friends.",
+    "vi": "Tôi rất thích nấu ăn cho bạn bè.",
+    "chunked": "I really | enjoy cooking | for my friends."
+   },
+   {
+    "en": "Did you enjoy visiting the old town?",
+    "vi": "Bạn có thích đi thăm phố cổ không?",
+    "chunked": "Did you | enjoy visiting | the old town?"
+   },
+   {
+    "en": "My grandfather enjoys reading the newspaper every morning.",
+    "vi": "Ông tôi thích đọc báo mỗi sáng.",
+    "chunked": "My grandfather | enjoys reading | the newspaper | every morning."
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "She doesn't enjoy talking on the phone.",
+    "vi": "Cô ấy không thích nói chuyện điện thoại."
+   },
+   {
+    "label": "quá khứ",
+    "en": "We enjoyed swimming in the lake.",
+    "vi": "Chúng tôi đã rất thích bơi ở hồ."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I enjoy to travel.",
+    "right": "I enjoy traveling.",
+    "note_vi": "Sau 'enjoy' dùng V-ing."
+   },
+   {
+    "wrong": "I enjoyed.",
+    "right": "I enjoyed it. / I enjoyed myself.",
+    "note_vi": "'enjoy' cần tân ngữ."
+   }
+  ],
+  "match": [
+   "enjoy [V-ing]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "travel"
+  ],
+  "reviewed": true,
+  "freq_rank": 504
+ },
+ {
+  "id": "decide-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "decide",
+  "pos": "verb",
+  "ipa": "/ˌdɪˈsaɪd/",
+  "meaning_vi": "quyết định",
+  "chunk": "decide to do something",
+  "pattern": "decide + to V",
+  "meaning_vi_chunk": "quyết định làm gì",
+  "examples": [
+   {
+    "en": "We decided to stay home because of the storm.",
+    "vi": "Chúng tôi quyết định ở nhà vì có bão.",
+    "chunked": "We decided | to stay home | because of the storm."
+   },
+   {
+    "en": "She has decided to change her job.",
+    "vi": "Cô ấy đã quyết định đổi việc.",
+    "chunked": "She has decided | to change | her job."
+   },
+   {
+    "en": "He decided not to buy the expensive phone.",
+    "vi": "Anh ấy quyết định không mua chiếc điện thoại đắt tiền.",
+    "chunked": "He decided | not to buy | the expensive phone."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Have you decided to accept the offer?",
+    "vi": "Bạn đã quyết định nhận lời đề nghị chưa?"
+   },
+   {
+    "label": "tương lai",
+    "en": "I will decide to go or not tomorrow.",
+    "vi": "Ngày mai tôi sẽ quyết định có đi hay không."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I decided going home.",
+    "right": "I decided to go home.",
+    "note_vi": "Sau 'decide' dùng to V."
+   }
+  ],
+  "match": [
+   "decide to [V]",
+   "decide not to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 359
+ },
+ {
+  "id": "plan-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "plan",
+  "pos": "verb",
+  "ipa": "/plæn/",
+  "meaning_vi": "lên kế hoạch",
+  "chunk": "plan to do something",
+  "pattern": "plan + to V",
+  "meaning_vi_chunk": "dự định làm gì",
+  "examples": [
+   {
+    "en": "We're planning to visit Da Lat next month.",
+    "vi": "Chúng tôi đang dự định đi Đà Lạt tháng sau.",
+    "chunked": "We're planning | to visit Da Lat | next month."
+   },
+   {
+    "en": "I plan to finish this course by June.",
+    "vi": "Tôi dự định học xong khoá này trước tháng Sáu.",
+    "chunked": "I plan | to finish | this course | by June."
+   },
+   {
+    "en": "They planned to open a small café.",
+    "vi": "Họ đã dự định mở một quán cà phê nhỏ.",
+    "chunked": "They planned | to open | a small café."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "What do you plan to do after university?",
+    "vi": "Bạn dự định làm gì sau đại học?"
+   },
+   {
+    "label": "phủ định",
+    "en": "I don't plan to move this year.",
+    "vi": "Năm nay tôi không định chuyển nhà."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "We plan going to Hue.",
+    "right": "We plan to go to Hue.",
+    "note_vi": "Sau 'plan' dùng to V (hoặc plan on V-ing)."
+   }
+  ],
+  "match": [
+   "plan to [V]",
+   "plan on [V-ing]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "travel"
+  ],
+  "reviewed": true,
+  "freq_rank": 232
+ },
+ {
+  "id": "forget-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "forget",
+  "pos": "verb",
+  "ipa": "/fərˈɡet/",
+  "meaning_vi": "quên",
+  "chunk": "forget to do something",
+  "pattern": "forget + to V",
+  "meaning_vi_chunk": "quên (không) làm việc cần làm",
+  "examples": [
+   {
+    "en": "I forgot to lock the door this morning.",
+    "vi": "Sáng nay tôi quên khoá cửa.",
+    "chunked": "I forgot | to lock | the door | this morning."
+   },
+   {
+    "en": "Don't forget to bring your passport.",
+    "vi": "Đừng quên mang hộ chiếu.",
+    "chunked": "Don't forget | to bring | your passport."
+   },
+   {
+    "en": "She often forgets to reply to emails.",
+    "vi": "Cô ấy hay quên trả lời email.",
+    "chunked": "She often forgets | to reply | to emails."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Did you forget to call the client?",
+    "vi": "Bạn quên gọi cho khách hàng à?"
+   },
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "I have forgotten to pay the bill again.",
+    "vi": "Tôi lại quên trả hoá đơn rồi."
+   }
+  ],
+  "notes_vi": "forget to V = quên làm (việc chưa làm); forget V-ing = quên là đã từng làm.",
+  "match": [
+   "forget to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 651
+ },
+ {
+  "id": "remember-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "remember",
+  "pos": "verb",
+  "ipa": "/rɪˈmembər/",
+  "meaning_vi": "nhớ",
+  "chunk": "remember to do something",
+  "pattern": "remember + to V",
+  "meaning_vi_chunk": "nhớ (phải) làm gì",
+  "examples": [
+   {
+    "en": "Remember to turn off the lights.",
+    "vi": "Nhớ tắt đèn nhé.",
+    "chunked": "Remember | to turn off | the lights."
+   },
+   {
+    "en": "Did you remember to buy eggs?",
+    "vi": "Bạn có nhớ mua trứng không?",
+    "chunked": "Did you remember | to buy | eggs?"
+   },
+   {
+    "en": "I always remember to drink water at work.",
+    "vi": "Tôi luôn nhớ uống nước khi làm việc.",
+    "chunked": "I always remember | to drink water | at work."
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "He didn't remember to sign the form.",
+    "vi": "Anh ấy không nhớ ký vào mẫu đơn."
+   },
+   {
+    "label": "tương lai",
+    "en": "I'll remember to water the plants.",
+    "vi": "Tôi sẽ nhớ tưới cây."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Remember locking the door when you leave.",
+    "right": "Remember to lock the door when you leave.",
+    "note_vi": "Việc sắp phải làm: remember to V. remember V-ing = nhớ lại việc đã làm."
+   }
+  ],
+  "notes_vi": "remember V-ing = nhớ là đã làm: I remember meeting her.",
+  "match": [
+   "remember to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 351
+ },
+ {
+  "id": "hope-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "hope",
+  "pos": "verb",
+  "ipa": "/hoʊp/",
+  "meaning_vi": "hy vọng",
+  "chunk": "hope to do something",
+  "pattern": "hope + to V",
+  "meaning_vi_chunk": "hy vọng làm được gì",
+  "examples": [
+   {
+    "en": "I hope to see you again soon.",
+    "vi": "Tôi hy vọng sớm gặp lại bạn.",
+    "chunked": "I hope | to see you | again soon."
+   },
+   {
+    "en": "She hopes to become a doctor one day.",
+    "vi": "Cô ấy hy vọng một ngày nào đó trở thành bác sĩ.",
+    "chunked": "She hopes | to become | a doctor | one day."
+   },
+   {
+    "en": "We were hoping to get a table by the window.",
+    "vi": "Chúng tôi đã mong có được bàn cạnh cửa sổ.",
+    "chunked": "We were hoping | to get | a table | by the window."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "They hoped to finish before the rain.",
+    "vi": "Họ đã hy vọng xong trước khi mưa."
+   },
+   {
+    "label": "chủ ngữ khác",
+    "en": "My parents hope to travel to Japan.",
+    "vi": "Bố mẹ tôi hy vọng được đi Nhật."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I hope you to pass the exam.",
+    "right": "I hope you pass the exam.",
+    "note_vi": "Không dùng 'hope + người + to V'; dùng 'hope (that) + mệnh đề'."
+   }
+  ],
+  "match": [
+   "hope to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "general"
+  ],
+  "reviewed": true,
+  "freq_rank": 250
+ },
+ {
+  "id": "learn-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "learn",
+  "pos": "verb",
+  "ipa": "/lɜːrn/",
+  "meaning_vi": "học",
+  "chunk": "learn (how) to do something",
+  "pattern": "learn + (how) to V",
+  "meaning_vi_chunk": "học (cách) làm gì",
+  "examples": [
+   {
+    "en": "My son is learning to swim.",
+    "vi": "Con trai tôi đang học bơi.",
+    "chunked": "My son | is learning | to swim."
+   },
+   {
+    "en": "I learned how to cook from my mother.",
+    "vi": "Tôi học nấu ăn từ mẹ.",
+    "chunked": "I learned | how to cook | from my mother."
+   },
+   {
+    "en": "You can learn to code online for free.",
+    "vi": "Bạn có thể học lập trình trên mạng miễn phí.",
+    "chunked": "You can learn | to code | online | for free."
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "She will learn to drive next summer.",
+    "vi": "Hè tới cô ấy sẽ học lái xe."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Where did you learn to speak French?",
+    "vi": "Bạn học nói tiếng Pháp ở đâu?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I learn swimming how.",
+    "right": "I am learning how to swim.",
+    "note_vi": "Cấu trúc: learn how to V."
+   }
+  ],
+  "match": [
+   "learn to [V]",
+   "learn how to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "academic"
+  ],
+  "reviewed": true,
+  "freq_rank": 261
+ },
+ {
+  "id": "seem-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "seem",
+  "pos": "verb",
+  "ipa": "/siːm/",
+  "meaning_vi": "có vẻ",
+  "chunk": "seem to do something",
+  "pattern": "S + seem + to V",
+  "meaning_vi_chunk": "có vẻ (như) làm gì / là gì",
+  "examples": [
+   {
+    "en": "She seems to know everyone here.",
+    "vi": "Cô ấy có vẻ quen hết mọi người ở đây.",
+    "chunked": "She seems | to know | everyone here."
+   },
+   {
+    "en": "The printer doesn't seem to work.",
+    "vi": "Máy in có vẻ không hoạt động.",
+    "chunked": "The printer | doesn't seem | to work."
+   },
+   {
+    "en": "They seemed to enjoy the meal.",
+    "vi": "Họ có vẻ thích bữa ăn.",
+    "chunked": "They seemed | to enjoy | the meal."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Does he seem to understand the task?",
+    "vi": "Anh ấy có vẻ hiểu nhiệm vụ không?"
+   },
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "The problem seems to have disappeared.",
+    "vi": "Vấn đề có vẻ đã biến mất."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "He seems know the answer.",
+    "right": "He seems to know the answer.",
+    "note_vi": "Sau 'seem' cần 'to V' (hoặc tính từ: He seems tired)."
+   }
+  ],
+  "notes_vi": "Cũng dùng: seem + tính từ (You seem happy).",
+  "match": [
+   "seem to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "general",
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 173
+ },
+ {
+  "id": "be-able-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "able",
+  "pos": "adjective",
+  "ipa": "/ˈeɪbl/",
+  "meaning_vi": "có thể",
+  "chunk": "be able to do something",
+  "pattern": "be able to + V",
+  "meaning_vi_chunk": "có khả năng / làm được gì",
+  "examples": [
+   {
+    "en": "I'm not able to come to the meeting today.",
+    "vi": "Hôm nay tôi không thể đến cuộc họp.",
+    "chunked": "I'm not able | to come | to the meeting | today."
+   },
+   {
+    "en": "Will you be able to help me tomorrow?",
+    "vi": "Ngày mai bạn có giúp tôi được không?",
+    "chunked": "Will you be able | to help me | tomorrow?"
+   },
+   {
+    "en": "She was able to fix the problem quickly.",
+    "vi": "Cô ấy đã sửa được vấn đề rất nhanh.",
+    "chunked": "She was able | to fix | the problem | quickly."
+   }
+  ],
+  "variations": [
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "We have been able to save some money.",
+    "vi": "Chúng tôi đã tiết kiệm được một ít tiền."
+   },
+   {
+    "label": "tương lai",
+    "en": "You will be able to speak English well.",
+    "vi": "Bạn sẽ nói tiếng Anh giỏi được."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I will can come.",
+    "right": "I will be able to come.",
+    "note_vi": "Sau 'will' không dùng 'can'; dùng 'be able to'."
+   }
+  ],
+  "notes_vi": "Dùng thay 'can' ở các thì mà 'can' không có: will be able to, have been able to.",
+  "match": [
+   "be [0-1] able to [V]",
+   "be [0-1] not able to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 271
+ },
+ {
+  "id": "have-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "have",
+  "pos": "verb",
+  "ipa": "/hæv/",
+  "meaning_vi": "phải",
+  "chunk": "have to do something",
+  "pattern": "have to + V",
+  "meaning_vi_chunk": "phải làm gì (vì bắt buộc)",
+  "examples": [
+   {
+    "en": "I have to get up at five tomorrow.",
+    "vi": "Ngày mai tôi phải dậy lúc năm giờ.",
+    "chunked": "I have to | get up | at five | tomorrow."
+   },
+   {
+    "en": "You don't have to pay for the drinks.",
+    "vi": "Bạn không phải trả tiền đồ uống.",
+    "chunked": "You don't have to | pay | for the drinks."
+   },
+   {
+    "en": "We had to wait in the rain for an hour.",
+    "vi": "Chúng tôi đã phải đợi dưới mưa một tiếng.",
+    "chunked": "We had to | wait | in the rain | for an hour."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Do I have to wear a tie?",
+    "vi": "Tôi có phải đeo cà vạt không?"
+   },
+   {
+    "label": "chủ ngữ khác",
+    "en": "She has to work on Saturdays.",
+    "vi": "Cô ấy phải làm việc vào thứ Bảy."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "You don't have to smoke here.",
+    "right": "You must not smoke here.",
+    "note_vi": "'don't have to' = không cần; cấm thì dùng 'must not'."
+   }
+  ],
+  "notes_vi": "don't have to = không bắt buộc (khác must not = cấm).",
+  "match": [
+   "have to [V]",
+   "do not have to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 8
+ },
+ {
+  "id": "used-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "use",
+  "pos": "verb",
+  "ipa": "/juːs/",
+  "meaning_vi": "dùng",
+  "chunk": "used to do something",
+  "pattern": "S + used to + V",
+  "meaning_vi_chunk": "đã từng (thường) làm gì",
+  "examples": [
+   {
+    "en": "I used to live near the river.",
+    "vi": "Tôi từng sống gần sông.",
+    "chunked": "I used to | live | near the river."
+   },
+   {
+    "en": "We used to play football after school.",
+    "vi": "Chúng tôi từng đá bóng sau giờ học.",
+    "chunked": "We used to | play football | after school."
+   },
+   {
+    "en": "Did you use to have long hair?",
+    "vi": "Bạn từng để tóc dài à?",
+    "chunked": "Did you | use to | have long hair?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "She didn't use to like coffee.",
+    "vi": "Trước đây cô ấy không thích cà phê."
+   },
+   {
+    "label": "chủ ngữ khác",
+    "en": "My parents used to run a small shop.",
+    "vi": "Bố mẹ tôi từng mở một cửa hàng nhỏ."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I use to go there every week.",
+    "right": "I used to go there every week.",
+    "note_vi": "Thói quen trong quá khứ: used to V. Hiện tại thì dùng 'usually'."
+   }
+  ],
+  "notes_vi": "Khác 'be used to V-ing' (quen với việc gì).",
+  "match": [
+   "use to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "general"
+  ],
+  "reviewed": true,
+  "freq_rank": 68
+ },
+ {
+  "id": "would-like-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "like",
+  "pos": "verb",
+  "ipa": "/laɪk/",
+  "meaning_vi": "thích",
+  "chunk": "would like to do something",
+  "pattern": "would like + to V",
+  "meaning_vi_chunk": "muốn làm gì (lịch sự)",
+  "examples": [
+   {
+    "en": "I'd like to book a table for two.",
+    "vi": "Tôi muốn đặt một bàn cho hai người.",
+    "chunked": "I'd like | to book | a table | for two."
+   },
+   {
+    "en": "Would you like to join us for lunch?",
+    "vi": "Bạn có muốn ăn trưa cùng chúng tôi không?",
+    "chunked": "Would you like | to join us | for lunch?"
+   },
+   {
+    "en": "We would like to thank everyone for coming.",
+    "vi": "Chúng tôi muốn cảm ơn mọi người đã đến.",
+    "chunked": "We would like | to thank everyone | for coming."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "My manager would like to meet you.",
+    "vi": "Quản lý của tôi muốn gặp bạn."
+   },
+   {
+    "label": "phủ định",
+    "en": "I wouldn't like to live in a big city.",
+    "vi": "Tôi không muốn sống ở thành phố lớn."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I would like go now.",
+    "right": "I would like to go now.",
+    "note_vi": "Cần 'to' trước động từ."
+   }
+  ],
+  "notes_vi": "Lịch sự hơn 'want'.",
+  "match": [
+   "would like to [V]",
+   "would [1-2] like to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "travel",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 45
+ },
+ {
+  "id": "feel-like-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "feel",
+  "pos": "verb",
+  "ipa": "/fiːl/",
+  "meaning_vi": "cảm thấy",
+  "chunk": "feel like doing something",
+  "pattern": "feel like + V-ing",
+  "meaning_vi_chunk": "muốn / thấy thích làm gì",
+  "examples": [
+   {
+    "en": "I don't feel like cooking tonight.",
+    "vi": "Tối nay tôi không muốn nấu ăn.",
+    "chunked": "I don't feel like | cooking | tonight."
+   },
+   {
+    "en": "Do you feel like going for a walk?",
+    "vi": "Bạn có muốn đi dạo không?",
+    "chunked": "Do you | feel like | going | for a walk?"
+   },
+   {
+    "en": "She felt like crying after the call.",
+    "vi": "Sau cuộc gọi cô ấy chỉ muốn khóc.",
+    "chunked": "She felt like | crying | after the call."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "The kids feel like watching a movie.",
+    "vi": "Bọn trẻ muốn xem phim."
+   },
+   {
+    "label": "quá khứ",
+    "en": "I felt like eating something sweet.",
+    "vi": "Lúc đó tôi thèm ăn gì đó ngọt."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I feel like to sleep.",
+    "right": "I feel like sleeping.",
+    "note_vi": "Sau 'feel like' dùng V-ing."
+   }
+  ],
+  "match": [
+   "feel like [V-ing]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 117
+ },
+ {
+  "id": "spend-time-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "spend",
+  "pos": "verb",
+  "ipa": "/spend/",
+  "meaning_vi": "tiêu, dành",
+  "chunk": "spend time doing something",
+  "pattern": "spend + time/money + V-ing",
+  "meaning_vi_chunk": "dành thời gian/tiền làm gì",
+  "examples": [
+   {
+    "en": "I spend two hours commuting every day.",
+    "vi": "Mỗi ngày tôi mất hai tiếng đi lại.",
+    "chunked": "I spend | two hours | commuting | every day."
+   },
+   {
+    "en": "She spent the weekend painting her room.",
+    "vi": "Cô ấy dành cuối tuần để sơn phòng.",
+    "chunked": "She spent | the weekend | painting | her room."
+   },
+   {
+    "en": "Don't spend too much time playing games.",
+    "vi": "Đừng dành quá nhiều thời gian chơi game.",
+    "chunked": "Don't spend | too much time | playing games."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "How much time do you spend reading?",
+    "vi": "Bạn dành bao nhiêu thời gian để đọc?"
+   },
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "We have spent a lot of money on repairs.",
+    "vi": "Chúng tôi đã tốn nhiều tiền sửa chữa."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I spend two hours to study.",
+    "right": "I spend two hours studying.",
+    "note_vi": "Sau 'spend + thời gian' dùng V-ing, không dùng to V."
+   }
+  ],
+  "match": [
+   "spend [1-3] [V-ing]",
+   "spend [1-3] on [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 258
+ },
+ {
+  "id": "it-is-adj-to-v",
+  "type": "frame",
+  "pack": "A",
+  "headword": "important",
+  "pos": "adjective",
+  "ipa": "/ˌɪmˈpɔːrtənt/",
+  "meaning_vi": "quan trọng",
+  "chunk": "it is important to do something",
+  "pattern": "It is + adj + (for sb) + to V",
+  "meaning_vi_chunk": "việc làm gì là (quan trọng/khó/dễ...)",
+  "examples": [
+   {
+    "en": "It is important to drink enough water.",
+    "vi": "Uống đủ nước là điều quan trọng.",
+    "chunked": "It is important | to drink | enough water."
+   },
+   {
+    "en": "It's not easy to find a good job.",
+    "vi": "Tìm được việc tốt không dễ.",
+    "chunked": "It's not easy | to find | a good job."
+   },
+   {
+    "en": "It was hard for me to say goodbye.",
+    "vi": "Nói lời tạm biệt thật khó với tôi.",
+    "chunked": "It was hard | for me | to say goodbye."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Is it possible to change my seat?",
+    "vi": "Tôi đổi chỗ ngồi được không?"
+   },
+   {
+    "label": "tương lai",
+    "en": "It will be difficult to finish on time.",
+    "vi": "Sẽ khó mà xong đúng hạn."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Is important to sleep well.",
+    "right": "It is important to sleep well.",
+    "note_vi": "Tiếng Anh cần chủ ngữ giả 'It'; không bỏ được như tiếng Việt."
+   }
+  ],
+  "notes_vi": "Người Việt hay quên chủ ngữ 'It'.",
+  "match": [
+   "it be [1-3] to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "general",
+   "academic",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 190
+ },
+ {
+  "id": "too-adj-to-v",
+  "type": "frame",
+  "pack": "A",
+  "headword": "too",
+  "pos": "adverb",
+  "ipa": "/tuː/",
+  "meaning_vi": "quá",
+  "chunk": "too + adjective + to do something",
+  "pattern": "too + adj + (for sb) + to V",
+  "meaning_vi_chunk": "quá ... đến nỗi không thể làm gì",
+  "examples": [
+   {
+    "en": "This box is too heavy to carry.",
+    "vi": "Cái hộp này nặng quá không mang nổi.",
+    "chunked": "This box | is too heavy | to carry."
+   },
+   {
+    "en": "I was too tired to cook dinner.",
+    "vi": "Tôi mệt quá nên không nấu bữa tối được.",
+    "chunked": "I was | too tired | to cook dinner."
+   },
+   {
+    "en": "The coffee is too hot for me to drink.",
+    "vi": "Cà phê nóng quá tôi không uống được.",
+    "chunked": "The coffee | is too hot | for me | to drink."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Is it too late to call him?",
+    "vi": "Giờ gọi cho anh ấy có muộn quá không?"
+   },
+   {
+    "label": "tương lai",
+    "en": "The road will be too dark to see.",
+    "vi": "Đường sẽ tối quá không nhìn thấy gì."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "The tea is too hot to drink it.",
+    "right": "The tea is too hot to drink.",
+    "note_vi": "Không lặp lại tân ngữ 'it' ở cuối."
+   }
+  ],
+  "notes_vi": "Mang nghĩa phủ định: quá ... nên KHÔNG thể.",
+  "match": [
+   "too [1-2] to [V]",
+   "too [1-2] [1-3] to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "general"
+  ],
+  "reviewed": true,
+  "freq_rank": 118
+ },
+ {
+  "id": "adj-enough-to-v",
+  "type": "frame",
+  "pack": "A",
+  "headword": "enough",
+  "pos": "adverb",
+  "ipa": "/ɪˈnʌf/",
+  "meaning_vi": "đủ",
+  "chunk": "adjective + enough to do something",
+  "pattern": "adj + enough + to V",
+  "meaning_vi_chunk": "đủ ... để làm gì",
+  "examples": [
+   {
+    "en": "She is old enough to drive.",
+    "vi": "Cô ấy đủ tuổi lái xe.",
+    "chunked": "She is old enough | to drive."
+   },
+   {
+    "en": "The room is big enough to hold ten people.",
+    "vi": "Căn phòng đủ rộng để chứa mười người.",
+    "chunked": "The room is | big enough | to hold | ten people."
+   },
+   {
+    "en": "I didn't have enough time to finish the test.",
+    "vi": "Tôi không có đủ thời gian để làm xong bài kiểm tra.",
+    "chunked": "I didn't have | enough time | to finish the test."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Are you strong enough to lift it?",
+    "vi": "Bạn có đủ khoẻ để nâng nó không?"
+   },
+   {
+    "label": "phủ định",
+    "en": "He isn't tall enough to reach the shelf.",
+    "vi": "Anh ấy không đủ cao để với tới cái kệ."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "She is enough old to vote.",
+    "right": "She is old enough to vote.",
+    "note_vi": "'enough' đứng SAU tính từ nhưng TRƯỚC danh từ (enough time)."
+   }
+  ],
+  "notes_vi": "Trước danh từ: enough + N (enough money).",
+  "match": [
+   "enough to [V]",
+   "enough [1-2] to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "general"
+  ],
+  "reviewed": true,
+  "freq_rank": 267
+ },
+ {
+  "id": "so-adj-that",
+  "type": "frame",
+  "pack": "A",
+  "headword": "so",
+  "pos": "adverb",
+  "ipa": "/soʊ/",
+  "meaning_vi": "quá, rất",
+  "chunk": "so + adjective + that ...",
+  "pattern": "so + adj/adv + that + mệnh đề",
+  "meaning_vi_chunk": "quá ... đến nỗi ...",
+  "examples": [
+   {
+    "en": "The film was so boring that I fell asleep.",
+    "vi": "Bộ phim chán đến nỗi tôi ngủ gật.",
+    "chunked": "The film was | so boring | that I fell asleep."
+   },
+   {
+    "en": "He spoke so fast that nobody understood him.",
+    "vi": "Anh ấy nói nhanh đến nỗi không ai hiểu.",
+    "chunked": "He spoke | so fast | that nobody understood him."
+   },
+   {
+    "en": "It was so cold that the lake froze.",
+    "vi": "Trời lạnh đến nỗi hồ đóng băng.",
+    "chunked": "It was | so cold | that the lake froze."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "The test was so easy that everyone passed.",
+    "vi": "Bài kiểm tra dễ đến nỗi ai cũng đỗ."
+   },
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "I have been so busy that I forgot to eat.",
+    "vi": "Tôi bận đến nỗi quên ăn."
+   }
+  ],
+  "notes_vi": "Với danh từ dùng 'such': such a good film that ...",
+  "match": [
+   "so [1-2] that"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "general"
+  ],
+  "reviewed": true,
+  "freq_rank": 32
+ },
+ {
+  "id": "give-sb-sth",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "give",
+  "pos": "verb",
+  "ipa": "/ɡɪv/",
+  "meaning_vi": "đưa, cho",
+  "chunk": "give someone something",
+  "pattern": "give + người + vật / give + vật + to + người",
+  "meaning_vi_chunk": "đưa / cho ai cái gì",
+  "examples": [
+   {
+    "en": "Can you give me a glass of water?",
+    "vi": "Bạn đưa tôi một cốc nước được không?",
+    "chunked": "Can you | give me | a glass of water?"
+   },
+   {
+    "en": "My aunt gave us a lovely present.",
+    "vi": "Dì tôi tặng chúng tôi một món quà rất đẹp.",
+    "chunked": "My aunt | gave us | a lovely present."
+   },
+   {
+    "en": "Please give this letter to the manager.",
+    "vi": "Làm ơn đưa lá thư này cho quản lý.",
+    "chunked": "Please | give this letter | to the manager."
+   }
+  ],
+  "variations": [
+   {
+    "label": "bị động",
+    "en": "I was given a second chance.",
+    "vi": "Tôi được cho thêm một cơ hội."
+   },
+   {
+    "label": "phủ định",
+    "en": "They didn't give us any information.",
+    "vi": "Họ không cho chúng tôi thông tin gì."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Give to me the key.",
+    "right": "Give me the key.",
+    "note_vi": "Người nhận đứng ngay sau 'give' (không 'to'); nếu vật đứng trước thì mới có 'to'."
+   }
+  ],
+  "match": [
+   "give [1-2] [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 77
+ },
+ {
+  "id": "show-sb-how-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "show",
+  "pos": "verb",
+  "ipa": "/ʃoʊ/",
+  "meaning_vi": "chỉ, cho xem",
+  "chunk": "show someone how to do something",
+  "pattern": "show + O + how to V",
+  "meaning_vi_chunk": "chỉ cho ai cách làm gì",
+  "examples": [
+   {
+    "en": "Can you show me how to use this machine?",
+    "vi": "Bạn chỉ tôi cách dùng cái máy này được không?",
+    "chunked": "Can you | show me | how to use | this machine?"
+   },
+   {
+    "en": "My colleague showed me how to fill in the form.",
+    "vi": "Đồng nghiệp chỉ tôi cách điền mẫu đơn.",
+    "chunked": "My colleague | showed me | how to fill in | the form."
+   },
+   {
+    "en": "The video shows you how to make fresh bread.",
+    "vi": "Video chỉ bạn cách làm bánh mì tươi.",
+    "chunked": "The video | shows you | how to make | fresh bread."
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "I will show you how to get there.",
+    "vi": "Tôi sẽ chỉ bạn cách đến đó."
+   },
+   {
+    "label": "bị động",
+    "en": "We were shown how to use the new software.",
+    "vi": "Chúng tôi được hướng dẫn cách dùng phần mềm mới."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Show me how I can to do it.",
+    "right": "Show me how to do it.",
+    "note_vi": "Dùng gọn: how to V."
+   }
+  ],
+  "match": [
+   "show [1-3] how to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 110
+ },
+ {
+  "id": "explain-sth-to-sb",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "explain",
+  "pos": "verb",
+  "ipa": "/ɪkˈspleɪn/",
+  "meaning_vi": "giải thích",
+  "chunk": "explain something to someone",
+  "pattern": "explain + vật + to + người",
+  "meaning_vi_chunk": "giải thích điều gì cho ai",
+  "examples": [
+   {
+    "en": "Could you explain the rules to me again?",
+    "vi": "Bạn có thể giải thích lại luật cho tôi không?",
+    "chunked": "Could you | explain the rules | to me | again?"
+   },
+   {
+    "en": "The teacher explained the problem to the class.",
+    "vi": "Giáo viên giải thích vấn đề cho cả lớp.",
+    "chunked": "The teacher | explained the problem | to the class."
+   },
+   {
+    "en": "I'll explain everything to you later.",
+    "vi": "Tôi sẽ giải thích mọi chuyện cho bạn sau.",
+    "chunked": "I'll explain | everything | to you | later."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Did he explain the plan to the team?",
+    "vi": "Anh ấy đã giải thích kế hoạch cho nhóm chưa?"
+   },
+   {
+    "label": "bị động",
+    "en": "The changes were explained to all staff.",
+    "vi": "Các thay đổi đã được giải thích cho toàn bộ nhân viên."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Can you explain me this word?",
+    "right": "Can you explain this word to me?",
+    "note_vi": "'explain' không đi thẳng với người: explain sth TO sb."
+   }
+  ],
+  "notes_vi": "Lỗi rất hay gặp với người Việt: 'explain me'.",
+  "match": [
+   "explain [1-4] to"
+  ],
+  "level": "A2",
+  "topics": [
+   "office",
+   "academic"
+  ],
+  "reviewed": true,
+  "freq_rank": 489
+ },
+ {
+  "id": "thank-sb-for-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "thank",
+  "pos": "verb",
+  "ipa": "/θæŋk/",
+  "meaning_vi": "cảm ơn",
+  "chunk": "thank someone for doing something",
+  "pattern": "thank + O + for + V-ing / N",
+  "meaning_vi_chunk": "cảm ơn ai vì đã làm gì",
+  "examples": [
+   {
+    "en": "Thank you for helping me with the move.",
+    "vi": "Cảm ơn bạn đã giúp tôi chuyển nhà.",
+    "chunked": "Thank you | for helping me | with the move."
+   },
+   {
+    "en": "She thanked us for coming to her wedding.",
+    "vi": "Cô ấy cảm ơn chúng tôi đã đến dự đám cưới.",
+    "chunked": "She thanked us | for coming | to her wedding."
+   },
+   {
+    "en": "I want to thank everyone for the kind messages.",
+    "vi": "Tôi muốn cảm ơn mọi người vì những lời nhắn tử tế.",
+    "chunked": "I want | to thank everyone | for the kind messages."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "He thanked me for waiting.",
+    "vi": "Anh ấy cảm ơn tôi đã đợi."
+   },
+   {
+    "label": "chủ ngữ khác",
+    "en": "The team thanked the manager for her support.",
+    "vi": "Cả nhóm cảm ơn quản lý vì sự hỗ trợ."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Thank you for help me.",
+    "right": "Thank you for helping me.",
+    "note_vi": "Sau giới từ 'for' dùng V-ing."
+   }
+  ],
+  "match": [
+   "thank [1-3] for [V-ing]",
+   "thank [1-3] for [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 244
+ },
+ {
+  "id": "be-good-at-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "good",
+  "pos": "adjective",
+  "ipa": "/ɡʊd/",
+  "meaning_vi": "giỏi, tốt",
+  "chunk": "be good at doing something",
+  "pattern": "be good at + V-ing / N",
+  "meaning_vi_chunk": "giỏi làm gì",
+  "examples": [
+   {
+    "en": "She is really good at drawing.",
+    "vi": "Cô ấy vẽ rất giỏi.",
+    "chunked": "She is | really good at | drawing."
+   },
+   {
+    "en": "I'm not good at remembering names.",
+    "vi": "Tôi không giỏi nhớ tên người.",
+    "chunked": "I'm not good at | remembering names."
+   },
+   {
+    "en": "My brother is good at fixing things.",
+    "vi": "Anh trai tôi sửa đồ rất khéo.",
+    "chunked": "My brother | is good at | fixing things."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Are you good at cooking?",
+    "vi": "Bạn nấu ăn có giỏi không?"
+   },
+   {
+    "label": "quá khứ",
+    "en": "He was good at math at school.",
+    "vi": "Hồi đi học cậu ấy giỏi toán."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "She is good in English.",
+    "right": "She is good at English.",
+    "note_vi": "Giỏi môn/việc gì: good AT."
+   }
+  ],
+  "notes_vi": "Kém ở việc gì: be bad at V-ing.",
+  "match": [
+   "be [0-1] good at [V-ing]",
+   "be [0-1] good at [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office",
+   "academic"
+  ],
+  "reviewed": true,
+  "freq_rank": 56
+ },
+ {
+  "id": "be-interested-in-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "interest",
+  "pos": "adjective",
+  "ipa": "/ˈɪntrəst/",
+  "meaning_vi": "quan tâm",
+  "chunk": "be interested in doing something",
+  "pattern": "be interested in + V-ing / N",
+  "meaning_vi_chunk": "quan tâm / thích việc gì",
+  "examples": [
+   {
+    "en": "I'm interested in learning Japanese.",
+    "vi": "Tôi muốn học tiếng Nhật.",
+    "chunked": "I'm interested in | learning | Japanese."
+   },
+   {
+    "en": "He isn't very interested in sports.",
+    "vi": "Anh ấy không mấy quan tâm đến thể thao.",
+    "chunked": "He isn't | very interested in | sports."
+   },
+   {
+    "en": "Are you interested in joining our club?",
+    "vi": "Bạn có muốn tham gia câu lạc bộ của chúng tôi không?",
+    "chunked": "Are you interested in | joining | our club?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "She was interested in becoming a nurse.",
+    "vi": "Cô ấy từng muốn trở thành y tá."
+   },
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "I have always been interested in history.",
+    "vi": "Tôi luôn thích lịch sử."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I am interesting in music.",
+    "right": "I am interested in music.",
+    "note_vi": "interested = người cảm thấy; interesting = thứ gây thích thú."
+   }
+  ],
+  "notes_vi": "Phân biệt interested (tôi thấy thích) và interesting (cái đó thú vị).",
+  "match": [
+   "be [0-2] interested in [V-ing]",
+   "be [0-2] interested in [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "academic"
+  ],
+  "reviewed": true,
+  "freq_rank": 142
+ },
+ {
+  "id": "be-afraid-of-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "afraid",
+  "pos": "adjective",
+  "ipa": "/əˈfreɪd/",
+  "meaning_vi": "sợ",
+  "chunk": "be afraid of doing something",
+  "pattern": "be afraid of + V-ing / N",
+  "meaning_vi_chunk": "sợ (làm) gì",
+  "examples": [
+   {
+    "en": "My sister is afraid of flying.",
+    "vi": "Chị tôi sợ đi máy bay.",
+    "chunked": "My sister | is afraid of | flying."
+   },
+   {
+    "en": "Don't be afraid of making mistakes.",
+    "vi": "Đừng sợ mắc lỗi.",
+    "chunked": "Don't be | afraid of | making mistakes."
+   },
+   {
+    "en": "The little boy was afraid of the dark.",
+    "vi": "Cậu bé sợ bóng tối.",
+    "chunked": "The little boy | was afraid of | the dark."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Are you afraid of dogs?",
+    "vi": "Bạn có sợ chó không?"
+   },
+   {
+    "label": "phủ định",
+    "en": "I'm not afraid of speaking in public.",
+    "vi": "Tôi không sợ nói trước đám đông."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I am afraid to the dog.",
+    "right": "I am afraid of the dog.",
+    "note_vi": "Sợ cái gì: afraid OF."
+   }
+  ],
+  "notes_vi": "I'm afraid (that) ... còn dùng để nói lời xin lỗi lịch sự: I'm afraid I can't come.",
+  "match": [
+   "be [0-1] afraid of [V-ing]",
+   "be [0-1] afraid of [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 1353
+ },
+ {
+  "id": "be-going-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "go",
+  "pos": "verb",
+  "ipa": "/ɡoʊ/",
+  "meaning_vi": "đi",
+  "chunk": "be going to do something",
+  "pattern": "be going to + V",
+  "meaning_vi_chunk": "sắp / định làm gì",
+  "examples": [
+   {
+    "en": "I'm going to visit my grandparents this weekend.",
+    "vi": "Cuối tuần này tôi sẽ đi thăm ông bà.",
+    "chunked": "I'm going to | visit | my grandparents | this weekend."
+   },
+   {
+    "en": "Look at the clouds. It's going to rain.",
+    "vi": "Nhìn mây kìa. Trời sắp mưa rồi.",
+    "chunked": "Look at the clouds. | It's going to rain."
+   },
+   {
+    "en": "Are you going to apply for that job?",
+    "vi": "Bạn có định nộp đơn xin việc đó không?",
+    "chunked": "Are you going to | apply for | that job?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "We aren't going to move this year.",
+    "vi": "Năm nay chúng tôi sẽ không chuyển nhà."
+   },
+   {
+    "label": "quá khứ",
+    "en": "She was going to call you, but she forgot.",
+    "vi": "Cô ấy định gọi bạn nhưng quên mất."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I going to buy a car.",
+    "right": "I am going to buy a car.",
+    "note_vi": "Không bỏ được 'am/is/are'."
+   }
+  ],
+  "notes_vi": "Dùng cho kế hoạch đã định hoặc dự đoán có dấu hiệu rõ.",
+  "match": [
+   "be [0-1] go to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "general"
+  ],
+  "reviewed": true,
+  "freq_rank": 31
+ },
+ {
+  "id": "agree-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "agree",
+  "pos": "verb",
+  "ipa": "/əˈɡriː/",
+  "meaning_vi": "đồng ý",
+  "chunk": "agree to do something",
+  "pattern": "agree + to V",
+  "meaning_vi_chunk": "đồng ý làm gì",
+  "examples": [
+   {
+    "en": "She agreed to help us with the event.",
+    "vi": "Cô ấy đồng ý giúp chúng tôi tổ chức sự kiện.",
+    "chunked": "She agreed | to help us | with the event."
+   },
+   {
+    "en": "The company agreed to pay for the training.",
+    "vi": "Công ty đồng ý trả tiền khoá đào tạo.",
+    "chunked": "The company | agreed | to pay | for the training."
+   },
+   {
+    "en": "They finally agreed to meet on Monday.",
+    "vi": "Cuối cùng họ đồng ý gặp nhau vào thứ Hai.",
+    "chunked": "They finally agreed | to meet | on Monday."
+   }
+  ],
+  "variations": [
+   {
+    "label": "phủ định",
+    "en": "He didn't agree to sign the contract.",
+    "vi": "Anh ấy không đồng ý ký hợp đồng."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Did your parents agree to let you go?",
+    "vi": "Bố mẹ bạn có đồng ý cho bạn đi không?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I agree with going.",
+    "right": "I agree to go.",
+    "note_vi": "Đồng ý làm gì: agree to V. Đồng ý với ai/ý kiến gì: agree with."
+   }
+  ],
+  "notes_vi": "agree WITH someone/an idea; agree TO do something.",
+  "match": [
+   "agree to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "office",
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 420
+ },
+ {
+  "id": "offer-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "offer",
+  "pos": "verb",
+  "ipa": "/ˈɔːfər/",
+  "meaning_vi": "đề nghị",
+  "chunk": "offer to do something",
+  "pattern": "offer + to V",
+  "meaning_vi_chunk": "ngỏ ý / đề nghị làm gì (giúp)",
+  "examples": [
+   {
+    "en": "My neighbor offered to water my plants.",
+    "vi": "Hàng xóm ngỏ ý tưới cây giúp tôi.",
+    "chunked": "My neighbor | offered | to water | my plants."
+   },
+   {
+    "en": "He offered to drive me to the airport.",
+    "vi": "Anh ấy đề nghị chở tôi ra sân bay.",
+    "chunked": "He offered | to drive me | to the airport."
+   },
+   {
+    "en": "Nobody offered to help with the dishes.",
+    "vi": "Không ai ngỏ ý giúp rửa bát.",
+    "chunked": "Nobody | offered | to help | with the dishes."
+   }
+  ],
+  "variations": [
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "She has offered to stay late tonight.",
+    "vi": "Cô ấy đã đề nghị ở lại muộn tối nay."
+   },
+   {
+    "label": "chủ ngữ khác",
+    "en": "The shop offered to fix the phone for free.",
+    "vi": "Cửa hàng đề nghị sửa điện thoại miễn phí."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "He offered me to help.",
+    "right": "He offered to help me.",
+    "note_vi": "Ngỏ ý tự mình làm: offer to V. 'offer sb sth' là mời/tặng ai thứ gì."
+   }
+  ],
+  "notes_vi": "offer someone something = mời ai cái gì: She offered me a cup of tea.",
+  "match": [
+   "offer to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 237
+ },
+ {
+  "id": "promise-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "promise",
+  "pos": "verb",
+  "ipa": "/ˈprɑːməs/",
+  "meaning_vi": "hứa",
+  "chunk": "promise to do something",
+  "pattern": "promise + (sb) + to V",
+  "meaning_vi_chunk": "hứa làm gì",
+  "examples": [
+   {
+    "en": "I promise to call you when I arrive.",
+    "vi": "Tôi hứa sẽ gọi bạn khi đến nơi.",
+    "chunked": "I promise | to call you | when I arrive."
+   },
+   {
+    "en": "He promised not to be late again.",
+    "vi": "Anh ấy hứa sẽ không đến muộn nữa.",
+    "chunked": "He promised | not to be late | again."
+   },
+   {
+    "en": "She promised me to keep the secret.",
+    "vi": "Cô ấy hứa với tôi sẽ giữ bí mật.",
+    "chunked": "She promised me | to keep | the secret."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "They promised to send the package on Monday.",
+    "vi": "Họ đã hứa gửi gói hàng vào thứ Hai."
+   },
+   {
+    "label": "câu hỏi",
+    "en": "Can you promise to be careful?",
+    "vi": "Bạn có thể hứa sẽ cẩn thận không?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I promise I will to help you.",
+    "right": "I promise to help you.",
+    "note_vi": "Dùng gọn: promise to V (hoặc promise (that) I will V)."
+   }
+  ],
+  "match": [
+   "promise to [V]",
+   "promise [1-2] to [V]",
+   "promise not to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 829
+ },
+ {
+  "id": "mind-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "mind",
+  "pos": "verb",
+  "ipa": "/maɪnd/",
+  "meaning_vi": "phiền",
+  "chunk": "mind doing something",
+  "pattern": "(not) mind + V-ing; Would you mind + V-ing?",
+  "meaning_vi_chunk": "phiền / ngại làm gì",
+  "examples": [
+   {
+    "en": "Would you mind opening the window?",
+    "vi": "Bạn có phiền mở cửa sổ giúp không?",
+    "chunked": "Would you mind | opening | the window?"
+   },
+   {
+    "en": "I don't mind waiting for a few minutes.",
+    "vi": "Tôi không ngại đợi vài phút.",
+    "chunked": "I don't mind | waiting | for a few minutes."
+   },
+   {
+    "en": "Do you mind sharing the table?",
+    "vi": "Bạn có phiền ngồi chung bàn không?",
+    "chunked": "Do you mind | sharing | the table?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "My boss doesn't mind working on weekends.",
+    "vi": "Sếp tôi không ngại làm cuối tuần."
+   },
+   {
+    "label": "quá khứ",
+    "en": "She didn't mind helping us at all.",
+    "vi": "Cô ấy hoàn toàn không ngại giúp chúng tôi."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Would you mind to close the door?",
+    "right": "Would you mind closing the door?",
+    "note_vi": "Sau 'mind' dùng V-ing."
+   }
+  ],
+  "notes_vi": "Trả lời 'Would you mind ...?' đồng ý thì nói 'No, not at all.' (không phiền).",
+  "match": [
+   "mind [V-ing]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 341
+ },
+ {
+  "id": "go-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "go",
+  "pos": "verb",
+  "ipa": "/ɡoʊ/",
+  "meaning_vi": "đi",
+  "chunk": "go doing something (go shopping, go swimming)",
+  "pattern": "go + V-ing (hoạt động giải trí)",
+  "meaning_vi_chunk": "đi (làm hoạt động gì)",
+  "examples": [
+   {
+    "en": "Let's go shopping after lunch.",
+    "vi": "Ăn trưa xong mình đi mua sắm nhé.",
+    "chunked": "Let's go | shopping | after lunch."
+   },
+   {
+    "en": "We often go swimming in the summer.",
+    "vi": "Mùa hè chúng tôi hay đi bơi.",
+    "chunked": "We often go | swimming | in the summer."
+   },
+   {
+    "en": "Did you go running this morning?",
+    "vi": "Sáng nay bạn có đi chạy bộ không?",
+    "chunked": "Did you go | running | this morning?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "tương lai",
+    "en": "They will go camping next weekend.",
+    "vi": "Cuối tuần sau họ sẽ đi cắm trại."
+   },
+   {
+    "label": "hiện tại hoàn thành",
+    "en": "Have you ever gone fishing?",
+    "vi": "Bạn đã bao giờ đi câu cá chưa?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "We went to shopping yesterday.",
+    "right": "We went shopping yesterday.",
+    "note_vi": "Không có 'to' giữa 'go' và V-ing."
+   }
+  ],
+  "match": [
+   "go [V-ing]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "travel"
+  ],
+  "reviewed": true,
+  "freq_rank": 31
+ },
+ {
+  "id": "be-busy-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "busy",
+  "pos": "adjective",
+  "ipa": "/ˈbɪzi/",
+  "meaning_vi": "bận",
+  "chunk": "be busy doing something",
+  "pattern": "be busy + V-ing / with N",
+  "meaning_vi_chunk": "bận làm gì",
+  "examples": [
+   {
+    "en": "I'm busy preparing for the exam.",
+    "vi": "Tôi đang bận ôn thi.",
+    "chunked": "I'm busy | preparing | for the exam."
+   },
+   {
+    "en": "She was busy cooking when I called.",
+    "vi": "Cô ấy đang bận nấu ăn khi tôi gọi.",
+    "chunked": "She was | busy cooking | when I called."
+   },
+   {
+    "en": "The whole team is busy with the new project.",
+    "vi": "Cả nhóm đang bận với dự án mới.",
+    "chunked": "The whole team | is busy with | the new project."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Are you busy writing the report?",
+    "vi": "Bạn đang bận viết báo cáo à?"
+   },
+   {
+    "label": "tương lai",
+    "en": "I will be busy packing all evening.",
+    "vi": "Cả tối tôi sẽ bận xếp đồ."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I am busy to work.",
+    "right": "I am busy working.",
+    "note_vi": "Bận làm gì: busy + V-ing."
+   }
+  ],
+  "match": [
+   "be [0-1] busy [V-ing]",
+   "be [0-1] busy with [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "office",
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 1233
+ },
+ {
+  "id": "how-about-v-ing",
+  "type": "frame",
+  "pack": "A",
+  "headword": "about",
+  "pos": "phrase",
+  "meaning_vi": "về",
+  "chunk": "How about doing something?",
+  "pattern": "How about + V-ing / N?",
+  "meaning_vi_chunk": "hay là ... nhé? (gợi ý)",
+  "examples": [
+   {
+    "en": "How about going to the beach this weekend?",
+    "vi": "Cuối tuần này đi biển nhé?",
+    "chunked": "How about | going | to the beach | this weekend?"
+   },
+   {
+    "en": "How about ordering some pizza?",
+    "vi": "Hay là mình gọi pizza đi?",
+    "chunked": "How about | ordering | some pizza?"
+   },
+   {
+    "en": "How about meeting at seven instead?",
+    "vi": "Hay là gặp lúc bảy giờ nhé?",
+    "chunked": "How about | meeting | at seven | instead?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "How about we take a taxi?",
+    "vi": "Hay là chúng ta đi taxi nhé?"
+   },
+   {
+    "label": "rút gọn",
+    "en": "How about tomorrow?",
+    "vi": "Mai thì sao?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "How about go to the cinema?",
+    "right": "How about going to the cinema?",
+    "note_vi": "Sau 'How about' dùng V-ing hoặc danh từ."
+   }
+  ],
+  "notes_vi": "Gần nghĩa: What about ...? / Why don't we ...?",
+  "match": [
+   "how about [V-ing]",
+   "how about [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "travel"
+  ],
+  "reviewed": true,
+  "freq_rank": 37
+ },
+ {
+  "id": "why-dont-we-v",
+  "type": "frame",
+  "pack": "A",
+  "headword": "why",
+  "pos": "phrase",
+  "meaning_vi": "tại sao",
+  "chunk": "Why don't we do something?",
+  "pattern": "Why don't we + V?",
+  "meaning_vi_chunk": "sao chúng ta không ... nhỉ? (rủ rê)",
+  "examples": [
+   {
+    "en": "Why don't we eat out tonight?",
+    "vi": "Sao tối nay mình không ra ngoài ăn nhỉ?",
+    "chunked": "Why don't we | eat out | tonight?"
+   },
+   {
+    "en": "Why don't we take a short break?",
+    "vi": "Sao mình không nghỉ một chút nhỉ?",
+    "chunked": "Why don't we | take a short break?"
+   },
+   {
+    "en": "Why don't you ask the teacher for help?",
+    "vi": "Sao bạn không nhờ giáo viên giúp?",
+    "chunked": "Why don't you | ask the teacher | for help?"
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "Why don't they come with us?",
+    "vi": "Sao họ không đi cùng chúng ta?"
+   },
+   {
+    "label": "rút gọn",
+    "en": "Why not try again?",
+    "vi": "Sao không thử lại?"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "Why don't we to go now?",
+    "right": "Why don't we go now?",
+    "note_vi": "Sau 'Why don't we' dùng động từ nguyên mẫu."
+   }
+  ],
+  "notes_vi": "Là lời rủ, không phải câu hỏi tại sao thật.",
+  "match": [
+   "why do not we [V]",
+   "why do not you [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 154
+ },
+ {
+  "id": "be-ready-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "ready",
+  "pos": "adjective",
+  "ipa": "/ˈredi/",
+  "meaning_vi": "sẵn sàng",
+  "chunk": "be ready to do something",
+  "pattern": "be ready + to V / for N",
+  "meaning_vi_chunk": "sẵn sàng làm gì",
+  "examples": [
+   {
+    "en": "Are you ready to order?",
+    "vi": "Anh chị gọi món chưa ạ?",
+    "chunked": "Are you ready | to order?"
+   },
+   {
+    "en": "I'm not ready to give up yet.",
+    "vi": "Tôi chưa sẵn sàng bỏ cuộc.",
+    "chunked": "I'm not ready | to give up | yet."
+   },
+   {
+    "en": "The team is ready for the presentation.",
+    "vi": "Cả nhóm đã sẵn sàng cho buổi thuyết trình.",
+    "chunked": "The team | is ready for | the presentation."
+   }
+  ],
+  "variations": [
+   {
+    "label": "quá khứ",
+    "en": "She was ready to leave at six.",
+    "vi": "Cô ấy đã sẵn sàng đi lúc sáu giờ."
+   },
+   {
+    "label": "tương lai",
+    "en": "Dinner will be ready in ten minutes.",
+    "vi": "Mười phút nữa bữa tối sẽ xong."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I am ready for start.",
+    "right": "I am ready to start.",
+    "note_vi": "Trước động từ dùng 'to'; trước danh từ dùng 'for'."
+   }
+  ],
+  "match": [
+   "be [0-1] ready to [V]",
+   "be [0-1] ready for [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 774
+ },
+ {
+  "id": "be-happy-to-v",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "happy",
+  "pos": "adjective",
+  "ipa": "/ˈhæpi/",
+  "meaning_vi": "vui",
+  "chunk": "be happy to do something",
+  "pattern": "be happy + to V",
+  "meaning_vi_chunk": "sẵn lòng / vui được làm gì",
+  "examples": [
+   {
+    "en": "I'd be happy to show you around.",
+    "vi": "Tôi rất sẵn lòng dẫn bạn đi tham quan.",
+    "chunked": "I'd be happy | to show you | around."
+   },
+   {
+    "en": "We are happy to answer your questions.",
+    "vi": "Chúng tôi sẵn lòng trả lời câu hỏi của bạn.",
+    "chunked": "We are happy | to answer | your questions."
+   },
+   {
+    "en": "She was happy to see her old friends.",
+    "vi": "Cô ấy vui được gặp lại bạn cũ.",
+    "chunked": "She was happy | to see | her old friends."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "The staff are always happy to help.",
+    "vi": "Nhân viên luôn sẵn lòng giúp đỡ."
+   },
+   {
+    "label": "phủ định",
+    "en": "He wasn't happy to hear the news.",
+    "vi": "Anh ấy không vui khi nghe tin đó."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I am happy for help you.",
+    "right": "I am happy to help you.",
+    "note_vi": "Trước động từ dùng 'to V'."
+   }
+  ],
+  "notes_vi": "Trong email công việc: I'd be happy to ... = Tôi sẵn lòng ...",
+  "match": [
+   "be [0-1] happy to [V]"
+  ],
+  "level": "A2",
+  "topics": [
+   "office",
+   "daily"
+  ],
+  "reviewed": true,
+  "freq_rank": 513
+ },
+ {
+  "id": "be-worried-about",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "worry",
+  "pos": "adjective",
+  "ipa": "/ˈwɜːri/",
+  "meaning_vi": "lo lắng",
+  "chunk": "be worried about something",
+  "pattern": "be worried about + N / V-ing",
+  "meaning_vi_chunk": "lo lắng về điều gì",
+  "examples": [
+   {
+    "en": "I'm worried about my exam next week.",
+    "vi": "Tôi lo về bài thi tuần sau.",
+    "chunked": "I'm worried about | my exam | next week."
+   },
+   {
+    "en": "She is a bit worried about her mother's health.",
+    "vi": "Cô ấy hơi lo về sức khoẻ của mẹ.",
+    "chunked": "She is | a bit worried about | her mother's health."
+   },
+   {
+    "en": "Don't be worried about the cost.",
+    "vi": "Đừng lo về chi phí.",
+    "chunked": "Don't be | worried about | the cost."
+   }
+  ],
+  "variations": [
+   {
+    "label": "câu hỏi",
+    "en": "Are you worried about the interview?",
+    "vi": "Bạn có lo về buổi phỏng vấn không?"
+   },
+   {
+    "label": "quá khứ",
+    "en": "We were worried about missing the train.",
+    "vi": "Chúng tôi đã lo bị lỡ tàu."
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I am worry about you.",
+    "right": "I am worried about you.",
+    "note_vi": "Dùng tính từ 'worried' sau 'be' (hoặc động từ: I worry about you)."
+   }
+  ],
+  "notes_vi": "Cũng dùng động từ: worry about something.",
+  "match": [
+   "be [0-2] worry about [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 653
+ },
+ {
+  "id": "be-sorry-for-v-ing",
+  "type": "pattern",
+  "pack": "A",
+  "headword": "sorry",
+  "pos": "adjective",
+  "ipa": "/ˈsɑːri/",
+  "meaning_vi": "xin lỗi, tiếc",
+  "chunk": "be sorry for doing something",
+  "pattern": "be sorry for/about + V-ing / N",
+  "meaning_vi_chunk": "xin lỗi vì đã làm gì",
+  "examples": [
+   {
+    "en": "I'm sorry for being late again.",
+    "vi": "Xin lỗi vì lại đến muộn.",
+    "chunked": "I'm sorry for | being late | again."
+   },
+   {
+    "en": "She was very sorry for breaking the vase.",
+    "vi": "Cô ấy rất xin lỗi vì làm vỡ bình hoa.",
+    "chunked": "She was | very sorry for | breaking the vase."
+   },
+   {
+    "en": "We're sorry about the delay.",
+    "vi": "Chúng tôi xin lỗi vì sự chậm trễ.",
+    "chunked": "We're sorry about | the delay."
+   }
+  ],
+  "variations": [
+   {
+    "label": "chủ ngữ khác",
+    "en": "The company is sorry for the mistake.",
+    "vi": "Công ty xin lỗi vì sai sót."
+   },
+   {
+    "label": "rút gọn",
+    "en": "Sorry for the noise!",
+    "vi": "Xin lỗi vì làm ồn nhé!"
+   }
+  ],
+  "common_errors": [
+   {
+    "wrong": "I am sorry for I am late.",
+    "right": "I am sorry for being late. / I am sorry (that) I am late.",
+    "note_vi": "Sau 'for' dùng V-ing hoặc danh từ, không dùng mệnh đề."
+   }
+  ],
+  "match": [
+   "be [0-1] sorry for [V-ing]",
+   "be [0-1] sorry for [1-3]",
+   "be [0-1] sorry about [1-3]"
+  ],
+  "level": "A2",
+  "topics": [
+   "daily",
+   "office"
+  ],
+  "reviewed": true,
+  "freq_rank": 765
+ }
+]

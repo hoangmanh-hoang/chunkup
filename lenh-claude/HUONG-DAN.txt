@@ -1,0 +1,21 @@
+LỆNH TẮT CHO CLAUDE CODE (/buoc-tiep, /sinh-cum, /kiem-tra)
+================================================================
+
+Claude Code chỉ nhận lệnh tắt nằm trong thư mục .claude\commands\ của dự án.
+Hãy chép 3 file .md trong thư mục này vào đó MỘT LẦN.
+
+Cách 1 — PowerShell (mở tại D:\ChunkUp):
+
+    New-Item -ItemType Directory -Force .claude\commands | Out-Null
+    Copy-Item lenh-claude\*.md .claude\commands\
+
+Cách 2 — Nhờ Claude Code: mở Claude Code tại D:\ChunkUp rồi gõ
+    "Hãy chép các file .md trong lenh-claude vào .claude/commands"
+
+Sau khi chép, khởi động lại Claude Code. Gõ "/" sẽ thấy:
+    /buoc-tiep   làm bước kế tiếp trong docs/08-lo-trinh-xay-dung.md
+    /sinh-cum    sinh một lô cụm từ, ví dụ: /sinh-cum A A2 50
+    /kiem-tra    chạy toàn bộ kiểm tra và tóm tắt lỗi bằng tiếng Việt
+
+Chưa chép cũng không sao: có thể gõ thẳng
+    "Làm theo lenh-claude/buoc-tiep.md"
