@@ -124,6 +124,12 @@ async function mountUi(ctx: ContentScriptContext, onLaunch: () => void) {
   return ui;
 }
 
+/** Vị trí nút "C": trên đầu vùng bôi đen; sát mép trên trang thì đặt xuống dưới */
+function launcherPos(a: Anchor): { x: number; y: number } {
+  const above = a.top - 34;
+  return { x: Math.max(window.scrollX + 4, a.x - 4), y: above > window.scrollY + 2 ? above : a.bottom + 6 };
+}
+
 export default defineContentScript({
   matches: ['<all_urls>'],
   allFrames: true,
@@ -176,7 +182,9 @@ export default defineContentScript({
           if (!sel) return;
           if (e.detail === 2 && prefs.dblClick) openBubble(sel);
           else if (e.detail === 1)
-            ensureUi().then(() => setView({ kind: 'launcher', x: e.pageX + 6, y: e.pageY + 10 }));
+            // Đặt nút ở TRÊN, đầu vùng bôi đen — không phải cạnh con trỏ: extension tra từ khác (DDict…)
+            // hay hiện icon ngay cạnh con trỏ và che mất nút của ChunkUp
+            ensureUi().then(() => setView({ kind: 'launcher', ...launcherPos(sel.anchor) }));
         }, 0);
       },
       true,
