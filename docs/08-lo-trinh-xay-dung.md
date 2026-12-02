@@ -21,7 +21,7 @@ Song song từ GĐ0: sinh dữ liệu thư viện bằng /sinh-cum (300 cụm đ
 - [x] Trình quản lý gói: dùng **npm** (có sẵn cùng Node), không cần cài pnpm.
 - [x] `pip install --user jsonschema` → `npm run validate:data` báo **17 đạt · 0 lỗi** (đã chạy trên Windows)
 - [ ] (Không bắt buộc) Giọng đọc: chọn sau trong app (Cài đặt › Giọng đọc, có từ GĐ 4). Trong lúc chờ, app tự chọn giọng "Natural" tiếng Anh. `tools/voice-lab.html` vẫn dùng được nếu muốn nghe thử sớm.
-- [ ] Git (máy có 2.48): tại `D:\ChunkUp` chạy `git init`, rồi commit đầu tiên `chore: khung ChunkUp GĐ 0–1`
+- [x] Git (máy có 2.48): tại `D:\ChunkUp` chạy `git init`, rồi commit đầu tiên `chore: khung ChunkUp GĐ 0–1`
 - [ ] Chép lệnh tắt: `New-Item -ItemType Directory -Force .claude\commands | Out-Null; Copy-Item lenh-claude\*.md .claude\commands\` (PowerShell tại `D:\ChunkUp`)
 - [ ] Bật **Developer mode** ở `edge://extensions`
 - [ ] (Tuỳ chọn) Tạo Azure Translator gói **F0** (miễn phí 2 triệu ký tự/tháng), lưu key riêng, **không** dán vào repo
