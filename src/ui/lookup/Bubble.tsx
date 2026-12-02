@@ -99,12 +99,15 @@ export function Bubble({ req, result, error, page, onClose, save, speak, openNot
     );
   }, [req]);
 
-  const single = keyOf(req.text) === keyOf(req.sentence);
+  // Bôi đen gần hết câu thì không hiện lại "Trong câu" (chỉ lặp chữ, bong bóng dài vô ích)
+  const single = keyOf(req.text) === keyOf(req.sentence) || keyOf(req.text).length >= keyOf(req.sentence).length * 0.8;
 
   return (
     <div className="cu-bubble" role="dialog" aria-label="ChunkUp" data-testid="cu-bubble">
       <div className="cu-head">
-        <span className="cu-word">{req.text.length > 60 ? `${req.text.slice(0, 60)}…` : req.text}</span>
+        <span className={`cu-word${req.text.length > 40 ? ' cu-long' : ''}`} title={req.text}>
+          {req.text}
+        </span>
         {result?.ipa && <span className="cu-ipa">{result.ipa}</span>}
         <button type="button" className="cu-icon" title={t.listen} onClick={() => speak(req.text, 'slow')}>
           🔊

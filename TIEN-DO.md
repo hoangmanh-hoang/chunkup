@@ -76,3 +76,4 @@
 - 2026-12-02 — Viết lại README thành báo cáo + hướng dẫn dùng, cài đặt (web / extension / zip), chia sẻ cho người khác, bảng công nghệ.
 - 2026-12-02 — Chế độ ngôn ngữ VI/EN: nút gạt ở trang chủ + mục Ngôn ngữ trong Cài đặt; bộ chuỗi `src/ui/strings.en.ts` (proxy `vi` đổi theo ngôn ngữ đang chọn); thư viện thêm `meaning_en`, `meaning_en_chunk`, `pattern_en` (tự viết, 306 cụm + 17 cụm mẫu, script `tools/dien_nghia_en.py`); ôn tập, chi tiết cụm, sổ tay (`meaningEn`), tra từ, menu chuột phải đều theo ngôn ngữ. Bản điện thoại giờ tự nạp thư viện đóng gói. Test quét: bộ chuỗi EN và dữ liệu thư viện không có chữ Việt. 1.674 test xanh.
 - 2026-12-02 — Sửa nút "C" tra từ bị icon DDict che: nút giờ hiện trên đầu vùng bôi đen thay vì cạnh con trỏ.
+- 2026-12-02 — Bong bóng tra từ với đoạn bôi đen dài: tiêu đề tối đa 3 dòng, gợi ý tối đa 2 dòng, chữ tự xuống dòng; bôi gần hết câu thì ẩn phần "Trong câu".

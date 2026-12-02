@@ -29,13 +29,27 @@
 }
 .cu-head {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
 }
+.cu-head > .cu-icon {
+  flex-shrink: 0;
+}
 .cu-word {
+  min-width: 0;
   font-size: 18px;
   font-weight: 700;
   color: #1cb0f6;
+  overflow-wrap: anywhere;
+}
+/* Bôi đen cả đoạn dài: chữ nhỏ lại, tối đa 3 dòng, không đẩy nút loa/đóng ra ngoài */
+.cu-word.cu-long {
+  font-size: 15px;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
 }
 .cu-ipa {
   color: #777;
@@ -61,6 +75,7 @@
   padding-top: 8px;
 }
 .cu-vi {
+  overflow-wrap: anywhere;
   font-weight: 600;
   font-size: 15px;
 }
@@ -81,6 +96,7 @@
 }
 .cu-sentence {
   font-size: 14px;
+  overflow-wrap: anywhere;
 }
 .cu-sentence b {
   color: #1cb0f6;
@@ -104,6 +120,14 @@
 .cu-chip {
   all: unset;
   cursor: pointer;
+  /* Gợi ý dài (cả câu) phải xuống dòng trong bong bóng, không tràn ngang bị cắt */
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
   font-size: 13px;
   padding: 3px 10px;
   border: 2px solid #e5e5e5;

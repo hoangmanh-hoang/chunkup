@@ -1,6 +1,30 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "pwa", "runtimeExecutable": "npx", "runtimeArgs": ["vite", "preview", "--config", "vite.pwa.config.ts", "--port", "4173"], "port": 4173 }
+    {
+      "name": "pwa",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "preview",
+        "--config",
+        "vite.pwa.config.ts",
+        "--port",
+        "4173"
+      ],
+      "port": 4173
+    },
+    {
+      "name": "pwa-dev",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "--config",
+        "vite.pwa.config.ts",
+        "--port",
+        "4174"
+      ],
+      "port": 4174
+    }
   ]
 }
