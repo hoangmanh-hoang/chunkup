@@ -29,8 +29,13 @@
   --color-muted: #6b7280; /* chữ phụ */
   --color-line: #f1e8da; /* viền nhạt */
 
-  --shadow-card: 0 6px 24px rgb(31 41 55 / 0.07);
-  --shadow-glow: 0 8px 20px rgb(16 185 129 / 0.3);
+  /* Khung "nổi" hẳn khỏi nền hoa lá: 3 lớp bóng (sát, vừa, xa) cho cảm giác có độ dày */
+  --shadow-card:
+    0 1px 2px rgb(31 41 55 / 0.05), 0 10px 28px -8px rgb(31 41 55 / 0.14), 0 28px 56px -20px rgb(16 185 129 / 0.18);
+  --shadow-lift:
+    0 2px 4px rgb(31 41 55 / 0.06), 0 18px 40px -10px rgb(31 41 55 / 0.18), 0 40px 70px -24px rgb(16 185 129 / 0.28);
+  --shadow-glow: 0 10px 24px -6px rgb(16 185 129 / 0.55);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @layer base {
@@ -57,17 +62,170 @@ html body {
    Nút dùng 2 lớp: "btn btn-primary" hoặc "btn btn-ghost". */
 @utility card {
   @apply rounded-3xl bg-surface p-5 shadow-card;
+  border: 1px solid rgb(255 255 255 / 0.9);
+  transition:
+    transform 0.45s var(--ease-spring),
+    box-shadow 0.45s var(--ease-spring);
 }
 @utility btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-semibold transition
-    active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50;
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-semibold
+    disabled:cursor-not-allowed disabled:opacity-50;
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.35s var(--ease-spring),
+    box-shadow 0.35s var(--ease-spring),
+    background-color 0.2s;
 }
 @utility btn-primary {
-  @apply bg-primary text-white shadow-glow hover:bg-primary-dark;
+  @apply text-white shadow-glow;
+  background-image: linear-gradient(135deg, #34d399 0%, #10b981 45%, #059669 100%);
 }
 @utility btn-ghost {
   @apply bg-gray-100 text-ink hover:bg-gray-200;
 }
 @utility chip {
   @apply rounded-full bg-gray-100 px-2.5 py-0.5 text-xs font-medium text-muted;
+}
+
+/* ==========================================================================
+   Nền hoa lá mờ + hiệu ứng (GĐ giao diện). Chỉ animate transform/opacity để chạy trên GPU, luôn 60 fps.
+   Đặt ngoài @layer vì cùng lý do với html body ở trên.
+   ========================================================================== */
+/* Nền kem đặt ở html; body trong suốt để hai lớp ::before/::after (z-index âm) không bị nền body che */
+html {
+  background: #fffbf5;
+}
+html body {
+  background: transparent;
+  min-height: 100vh;
+}
+/* Lớp hoa lá: cố định, nằm dưới mọi thứ, mờ để không giành mắt với nội dung */
+html body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'> <g fill='none' stroke-linecap='round' stroke-linejoin='round'> <g transform='translate(40 50) rotate(-30)' stroke='%236ee7b7' stroke-width='2'><path d='M0 0C12-20 40-20 48 0C40 20 12 20 0 0Z' fill='%23d1fae5'/><path d='M4 0H44'/></g> <g transform='translate(190 40) rotate(35)' stroke='%23a7f3d0' stroke-width='2'><path d='M0 0C10-16 32-16 38 0C32 16 10 16 0 0Z' fill='%23ecfdf5'/><path d='M4 0H34'/></g> <g transform='translate(150 150)'><g fill='%23fbcfe8' stroke='%23f9a8d4' stroke-width='1.5'><circle cx='0' cy='-12' r='9'/><circle cx='11.4' cy='-3.7' r='9'/><circle cx='7' cy='9.7' r='9'/><circle cx='-7' cy='9.7' r='9'/><circle cx='-11.4' cy='-3.7' r='9'/></g><circle r='5.5' fill='%23fde68a' stroke='%23fcd34d' stroke-width='1.5'/></g> <g transform='translate(60 190)'><g fill='%23ddd6fe' stroke='%23c4b5fd' stroke-width='1.5'><circle cx='0' cy='-8' r='6'/><circle cx='7.6' cy='-2.5' r='6'/><circle cx='4.7' cy='6.5' r='6'/><circle cx='-4.7' cy='6.5' r='6'/><circle cx='-7.6' cy='-2.5' r='6'/></g><circle r='3.5' fill='%23fef3c7'/></g> <g transform='translate(225 200) rotate(-70)' stroke='%23bae6fd' stroke-width='2'><path d='M0 0C8-13 26-13 30 0C26 13 8 13 0 0Z' fill='%23f0f9ff'/></g> <path d='M110 70c8-6 18-6 24 2' stroke='%23fde68a' stroke-width='2'/> <circle cx='100' cy='230' r='2.5' fill='%23fcd34d'/><circle cx='20' cy='120' r='2' fill='%23f9a8d4'/><circle cx='240' cy='110' r='2' fill='%23a7f3d0'/> </g></svg>");
+  background-size: 260px 260px;
+  opacity: 0.55;
+}
+/* Ba đốm màu loang trôi rất chậm phía sau — tạo chiều sâu, khung trắng nổi lên trên */
+html body::after {
+  content: "";
+  position: fixed;
+  inset: -20vmax;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 25%, rgb(52 211 153 / 0.18), transparent 32vmax),
+    radial-gradient(circle at 80% 15%, rgb(244 114 182 / 0.13), transparent 30vmax),
+    radial-gradient(circle at 65% 85%, rgb(56 189 248 / 0.15), transparent 34vmax);
+  animation: cu-drift 28s ease-in-out infinite alternate;
+  will-change: transform;
+}
+@keyframes cu-drift {
+  from { transform: translate3d(-2vmax, -1vmax, 0) rotate(0deg); }
+  to { transform: translate3d(2vmax, 2vmax, 0) rotate(6deg); }
+}
+
+/* Khung bấm được: nhấc lên khi rê chuột, lún nhẹ khi bấm */
+a.card:hover,
+button.card:hover,
+.card.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lift);
+}
+a.card:active,
+button.card:active {
+  transform: translateY(-1px) scale(0.99);
+}
+
+/* Nút: nhún lên khi rê, lún khi bấm, có vệt sáng lướt qua nút chính */
+.btn:not(:disabled):hover { transform: translateY(-2px); }
+.btn:not(:disabled):active { transform: translateY(0) scale(0.96); transition-duration: 0.1s; }
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.45) 50%, transparent 70%);
+  transform: translateX(-120%);
+  pointer-events: none;
+}
+.btn-primary:not(:disabled):hover::after {
+  transform: translateX(120%);
+  transition: transform 0.8s var(--ease-spring);
+}
+.btn-primary:not(:disabled):hover { box-shadow: 0 16px 30px -8px rgb(16 185 129 / 0.6); }
+/* Nút "Bắt đầu học" thở nhẹ để mời bấm */
+.btn-breathe { animation: cu-breathe 3.2s ease-in-out infinite; }
+.btn-breathe:hover { animation-play-state: paused; }
+@keyframes cu-breathe {
+  0%, 100% { box-shadow: 0 10px 24px -6px rgb(16 185 129 / 0.5), 0 0 0 0 rgb(16 185 129 / 0.35); }
+  50% { box-shadow: 0 14px 30px -6px rgb(16 185 129 / 0.6), 0 0 0 12px rgb(16 185 129 / 0); }
+}
+
+/* Chuyển trang: cả trang trồi lên, từng khối con nối đuôi nhau (so le 55 ms) */
+.page-enter { animation: cu-page 0.5s var(--ease-spring) both; }
+.page-enter > div > * { animation: cu-rise 0.7s var(--ease-spring) both; }
+.page-enter > div > *:nth-child(1) { animation-delay: 55ms; }
+.page-enter > div > *:nth-child(2) { animation-delay: 110ms; }
+.page-enter > div > *:nth-child(3) { animation-delay: 165ms; }
+.page-enter > div > *:nth-child(4) { animation-delay: 220ms; }
+.page-enter > div > *:nth-child(5) { animation-delay: 275ms; }
+.page-enter > div > *:nth-child(6) { animation-delay: 330ms; }
+.page-enter > div > *:nth-child(7) { animation-delay: 385ms; }
+.page-enter > div > *:nth-child(8) { animation-delay: 440ms; }
+.page-enter > div > *:nth-child(9) { animation-delay: 495ms; }
+.page-enter > div > *:nth-child(10) { animation-delay: 550ms; }
+.page-enter > div > *:nth-child(11) { animation-delay: 605ms; }
+.page-enter > div > *:nth-child(12) { animation-delay: 660ms; }
+@keyframes cu-page {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes cu-rise {
+  from { opacity: 0; transform: translate3d(0, 18px, 0) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Linh vật: nhún nhảy chậm + chớp mắt */
+.mascot-bob { animation: cu-bob 4.5s ease-in-out infinite; transform-origin: 50% 90%; }
+@keyframes cu-bob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  30% { transform: translateY(-5px) rotate(-3deg); }
+  60% { transform: translateY(-2px) rotate(2deg); }
+}
+.mascot-eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cu-blink 5.5s infinite;
+}
+@keyframes cu-blink {
+  0%, 93%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.1); }
+}
+.mascot-wave { display: inline-block; animation: cu-wave 2.4s ease-in-out 0.6s 2; transform-origin: 70% 80%; }
+@keyframes cu-wave {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  10%, 30% { transform: rotate(14deg); }
+  20%, 40% { transform: rotate(-8deg); }
+}
+/* Bảng chọn linh vật bật ra */
+.pop-in { animation: cu-pop 0.4s var(--ease-spring) both; transform-origin: top right; }
+@keyframes cu-pop {
+  from { opacity: 0; transform: scale(0.85) translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Người dùng bật "giảm chuyển động" trong Windows → tắt hết */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

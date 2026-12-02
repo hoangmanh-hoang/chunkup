@@ -1,10 +1,12 @@
-import { useEffect, useState } from 'react';
+import { type ReactNode, useEffect, useRef, useState } from 'react';
 import { browser } from 'wxt/browser';
 import { sessionService, statsService } from '../../src/data/sessionService';
 import { isPwa } from '../../src/services/platform';
-import { Owl } from '../../src/ui/components/Owl';
+import { MASCOT_NAMES, MASCOTS, Mascot } from '../../src/ui/components/Mascot';
+import { useCountUp } from '../../src/ui/hooks/useCountUp';
 import { useHashRoute } from '../../src/ui/hooks/useHashRoute';
 import { vi } from '../../src/ui/strings.vi';
+import { useMascot } from '../../src/ui/useMascot';
 import { BackupBanner } from './BackupBanner';
 import { ChunkDetail } from './pages/ChunkDetail';
 import { DraftReview } from './pages/DraftReview';
@@ -29,13 +31,22 @@ function StatCard({ icon, label, value, tone }: { icon: string; label: string; v
       <span className="text-sm text-muted">
         {icon} {label}
       </span>
-      <span className={`text-4xl font-bold ${tone}`}>{value}</span>
+      <span className={`text-4xl font-bold tabular-nums ${tone}`}>{useCountUp(value)}</span>
     </div>
   );
 }
 
 export function App() {
   const route = useHashRoute();
+  // key = route: mỗi lần đổi trang, khối bọc được tạo mới nên hiệu ứng trồi lên chạy lại
+  return (
+    <div key={route} className="page-enter">
+      {pageFor(route)}
+    </div>
+  );
+}
+
+function pageFor(route: string): ReactNode {
   if (route === '/lab/data') return <LabData />;
   if (route === '/lab/scheduler') return <LabScheduler />;
   if (route === '/settings/voice') return <SettingsVoice />;
@@ -66,8 +77,8 @@ function Home() {
 
   return (
     <div className="mx-auto flex max-w-5xl flex-col gap-6 px-6 py-8">
-      <header className="flex flex-wrap items-center gap-4">
-        <Owl size={60} />
+      <header className="relative z-30 flex flex-wrap items-center gap-4">
+        <MascotPicker />
         <div className="flex-1">
           <h1 className="text-2xl font-bold">{vi.appName}</h1>
           <p className="text-muted">{vi.tagline}</p>
@@ -81,7 +92,7 @@ function Home() {
 
       <BackupBanner />
 
-      <h2 className="text-xl font-semibold">🦉 {vi.greeting(now.getHours())}</h2>
+      <Greeting text={vi.greeting(now.getHours())} />
 
       <section className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <StatCard icon="⏰" label={vi.stats.due} value={stats?.due ?? 0} tone="text-sun" />
@@ -90,7 +101,7 @@ function Home() {
       </section>
 
       <div className="flex flex-col items-center gap-2">
-        <a className="btn btn-primary px-10 py-4 text-lg" href="#/review" data-testid="start">
+        <a className="btn btn-primary btn-breathe px-10 py-4 text-lg" href="#/review" data-testid="start">
           ▶ {vi.startLearning}
           {stats && stats.due + stats.fresh > 0 && (
             <span className="font-normal opacity-90">(≈ {stats.minutes} phút)</span>
@@ -166,6 +177,69 @@ function Home() {
         · v{browser.runtime.getManifest().version}
         {!isPwa() && ` · ID ${browser.runtime.id}`}
       </footer>
+    </div>
+  );
+}
+
+function Greeting({ text }: { text: string }) {
+  const [kind] = useMascot();
+  return (
+    <h2 className="flex items-center gap-2 text-xl font-semibold">
+      <span className="mascot-wave">
+        <Mascot kind={kind} size={30} />
+      </span>
+      {text}
+    </h2>
+  );
+}
+
+/** Bấm vào linh vật ở góc trên để đổi con khác */
+function MascotPicker() {
+  const [kind, choose] = useMascot();
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e: MouseEvent) => {
+      if (!ref.current?.contains(e.target as Node)) setOpen(false);
+    };
+    document.addEventListener('mousedown', close);
+    return () => document.removeEventListener('mousedown', close);
+  }, [open]);
+  return (
+    <div ref={ref} className="relative">
+      <button
+        type="button"
+        className="mascot-bob block rounded-[22%] transition-transform hover:scale-110"
+        title={vi.mascot.change}
+        data-testid="mascot"
+        onClick={() => setOpen((o) => !o)}
+      >
+        <Mascot kind={kind} size={60} />
+      </button>
+      {open && (
+        <div className="card pop-in absolute top-16 left-0 z-20 w-72 !p-4" data-testid="mascot-menu">
+          <p className="mb-3 text-sm font-semibold">{vi.mascot.title}</p>
+          <div className="grid grid-cols-3 gap-3">
+            {MASCOTS.map((k) => (
+              <button
+                key={k}
+                type="button"
+                className={`flex flex-col items-center gap-1 rounded-2xl p-2 text-xs transition hover:-translate-y-1 hover:bg-emerald-50 ${
+                  k === kind ? 'bg-emerald-50 ring-2 ring-primary' : ''
+                }`}
+                onClick={() => {
+                  choose(k);
+                  setOpen(false);
+                }}
+              >
+                <Mascot kind={k} size={52} />
+                {MASCOT_NAMES[k]}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

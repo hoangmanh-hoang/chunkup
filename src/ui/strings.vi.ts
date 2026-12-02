@@ -185,6 +185,10 @@ export const vi = {
     testBtn: 'Thử: nhắc sau 2 phút',
     testSet: 'Đã hẹn thông báo thử sau 2 phút.',
   },
+  mascot: {
+    title: 'Chọn bạn đồng hành',
+    change: 'Bấm để đổi linh vật',
+  },
   tuning: {
     title: '🧠 Lab · Tham số FSRS riêng',
     back: '← Về trang chính',

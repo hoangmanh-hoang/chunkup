@@ -209,6 +209,8 @@ export interface Settings {
   retention: Record<Facet, number>;
   /** Bộ w FSRS-6 tối ưu từ log riêng (GĐ 11a); không có/null = tham số chuẩn */
   fsrsWeights?: number[] | null;
+  /** Linh vật hiển thị trong app; mặc định cú */
+  mascot?: 'owl' | 'fox' | 'cat' | 'panda' | 'penguin' | 'bunny';
   dailyBudgetMin: number;
   newCap: number;
   dayStartsAtHour: number;

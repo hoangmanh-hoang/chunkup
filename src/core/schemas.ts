@@ -190,6 +190,8 @@ export const settingsSchema = z.strictObject({
   retention: z.strictObject({ recognize: probability, cloze: probability, produce: probability }),
   // Bộ w FSRS-6 tối ưu từ log riêng (GĐ 11a); không có = tham số chuẩn
   fsrsWeights: z.array(z.number()).length(21).nullable().optional(),
+  // Linh vật chủ dự án chọn (chỉ là giao diện)
+  mascot: z.enum(['owl', 'fox', 'cat', 'panda', 'penguin', 'bunny']).optional(),
   dailyBudgetMin: z.number().positive(),
   newCap: count,
   dayStartsAtHour: z.number().int().min(0).max(23),

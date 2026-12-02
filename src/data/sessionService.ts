@@ -70,3 +70,9 @@ export const statsService = {
 
 /** Tối ưu tham số FSRS từ log riêng (GĐ 11a) */
 export const tuningService = makeTuning(db);
+
+/** Tuỳ chọn giao diện (linh vật) */
+export const uiPrefsService = {
+  mascot: async () => (await repos.settingsRepo.get()).mascot ?? 'owl',
+  setMascot: (mascot: NonNullable<Settings['mascot']>, now: Date) => repos.settingsRepo.update({ mascot }, now),
+};
