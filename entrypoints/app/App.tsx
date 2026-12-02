@@ -2,6 +2,7 @@ import { type ReactNode, useEffect, useRef, useState } from 'react';
 import { browser } from 'wxt/browser';
 import { sessionService, statsService } from '../../src/data/sessionService';
 import { isPwa } from '../../src/services/platform';
+import { LangSwitch } from '../../src/ui/components/LangSwitch';
 import { MASCOT_NAMES, MASCOTS, Mascot } from '../../src/ui/components/Mascot';
 import { useCountUp } from '../../src/ui/hooks/useCountUp';
 import { useHashRoute } from '../../src/ui/hooks/useHashRoute';
@@ -105,6 +106,7 @@ function Home() {
           <h1 className="text-2xl font-bold tracking-tight">{vi.appName}</h1>
           <p className="text-muted">{vi.tagline}</p>
         </div>
+        <LangSwitch compact />
         <a href="#/stats" className="flex items-center gap-2" data-testid="home-streak" title={vi.statsPage.nav}>
           <span className="chip !bg-amber-50 !text-sun">{vi.statsPage.streak(day?.streak.days ?? 0)}</span>
           <span className="chip !bg-violet-50 !text-grape">{vi.statsPage.xp(day?.xp ?? 0)}</span>

@@ -100,7 +100,7 @@ export function LabTuning() {
             <tbody>
               {res.rows.map((r) => (
                 <tr key={r.label} className="border-t border-line">
-                  <td className="py-1 font-medium">{r.label}</td>
+                  <td className="py-1 font-medium">{vi.tuningRows[r.label] ?? r.label}</td>
                   <td>{fmt(r.train.logLoss)}</td>
                   <td>{fmt(r.test.logLoss)}</td>
                   <td>{fmt(r.test.rmse)}</td>

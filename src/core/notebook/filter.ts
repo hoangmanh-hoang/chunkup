@@ -12,6 +12,8 @@ export interface NotebookItem {
   source: NoteSourceKind;
   /** Hạn ôn sớm nhất trong các thẻ còn sống (ISO) */
   dueAt?: string;
+  /** Nghĩa tiếng Anh của cụm thư viện gốc (chế độ English, khi mục chưa có nghĩa riêng) */
+  libMeaningEn?: string;
 }
 
 export interface NotebookQuery {

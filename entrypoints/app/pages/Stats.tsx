@@ -29,7 +29,7 @@ function Heatmap({ cells }: { cells: Overview['heatmap'] }) {
       className="w-full"
       data-testid="heatmap"
     >
-      <title>lịch nhiệt</title>
+      <title>{vi.chartLabels.heat}</title>
       {cells.map((c, i) => {
         const k = i + firstDow;
         return (
@@ -59,7 +59,7 @@ export function GoalRing({ value, size = 56 }: { value: number; size?: number })
       height={size}
       viewBox={`0 0 ${size} ${size}`}
       role="img"
-      aria-label="mục tiêu ngày"
+      aria-label={vi.chartLabels.goal}
       data-testid="goal-ring"
     >
       <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="#eee" strokeWidth={8} />
@@ -149,7 +149,7 @@ export function Stats() {
                   <div
                     className="absolute top-[-3px] h-[22px] w-0.5 bg-ink"
                     style={{ left: `${r.target * 100}%` }}
-                    title="mục tiêu"
+                    title={vi.chartLabels.goal}
                   />
                 </div>
                 <span className="w-40 text-right">
@@ -171,8 +171,8 @@ export function Stats() {
               },
             ]}
             refLines={[{ y: o.budgetMin, label: `${t.budget} ${o.budgetMin}′` }]}
-            xLabel="ngày"
-            yLabel="phút"
+            xLabel={vi.chartLabels.day}
+            yLabel={vi.chartLabels.minutes}
             formatX={(x) => String(x)}
             formatY={(y) => (y < 10 ? y.toFixed(1) : y.toFixed(0))}
             yMin={0}

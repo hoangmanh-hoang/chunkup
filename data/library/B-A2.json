@@ -7,9 +7,11 @@
   "pos": "verb",
   "ipa": "/lʊk/",
   "meaning_vi": "nhìn",
+  "meaning_en": "to direct your eyes",
   "chunk": "look for something",
   "pattern": "look for + N",
   "meaning_vi_chunk": "tìm (kiếm) cái gì",
+  "meaning_en_chunk": "to try to find something",
   "examples": [
    {
     "en": "I'm looking for my car keys.",
@@ -43,6 +45,7 @@
    {
     "chunk": "find something",
     "meaning_vi": "tìm thấy cái gì",
+    "meaning_en": "to discover something you were looking for",
     "example": {
      "en": "I finally found my wallet under the bed.",
      "vi": "Cuối cùng tôi tìm thấy ví dưới gầm giường."
@@ -77,9 +80,11 @@
   "pos": "verb",
   "ipa": "/lʊk/",
   "meaning_vi": "nhìn",
+  "meaning_en": "to direct your eyes",
   "chunk": "look after someone/something",
   "pattern": "look after + N",
   "meaning_vi_chunk": "trông nom, chăm sóc",
+  "meaning_en_chunk": "to take care of someone or something",
   "examples": [
    {
     "en": "My mother looks after my kids on Fridays.",
@@ -128,9 +133,11 @@
   "pos": "verb",
   "ipa": "/lʊk/",
   "meaning_vi": "nhìn",
+  "meaning_en": "to direct your eyes",
   "chunk": "look at something",
   "pattern": "look at + N",
   "meaning_vi_chunk": "nhìn vào cái gì",
+  "meaning_en_chunk": "to turn your eyes toward something",
   "examples": [
    {
     "en": "Look at the sky — it's so beautiful!",
@@ -164,6 +171,7 @@
    {
     "chunk": "see something",
     "meaning_vi": "nhìn thấy (không chủ ý)",
+    "meaning_en": "to notice something with your eyes, often without trying",
     "example": {
      "en": "I saw a cat in the garden.",
      "vi": "Tôi thấy một con mèo trong vườn."
@@ -197,9 +205,11 @@
   "pos": "verb",
   "ipa": "/lʊk/",
   "meaning_vi": "nhìn",
+  "meaning_en": "to direct your eyes",
   "chunk": "look something up",
   "pattern": "look + N + up / look up + N",
   "meaning_vi_chunk": "tra (từ, thông tin)",
+  "meaning_en_chunk": "to search for information in a book or online",
   "examples": [
    {
     "en": "I always look up new words in a dictionary.",
@@ -256,9 +266,11 @@
   "pos": "verb",
   "ipa": "/weɪt/",
   "meaning_vi": "chờ",
+  "meaning_en": "to stay until something happens",
   "chunk": "wait for someone/something",
   "pattern": "wait for + N (+ to V)",
   "meaning_vi_chunk": "đợi ai / cái gì",
+  "meaning_en_chunk": "to stay somewhere until someone comes or something happens",
   "examples": [
    {
     "en": "I'll wait for you at the station.",
@@ -314,9 +326,11 @@
   "pos": "verb",
   "ipa": "/ˈlɪsən/",
   "meaning_vi": "nghe",
+  "meaning_en": "to pay attention to sounds",
   "chunk": "listen to someone/something",
   "pattern": "listen to + N",
   "meaning_vi_chunk": "nghe ai / cái gì",
+  "meaning_en_chunk": "to give attention to someone or something you hear",
   "examples": [
    {
     "en": "I listen to podcasts on the way to work.",
@@ -372,9 +386,12 @@
   "pos": "verb",
   "ipa": "/ərˈaɪv/",
   "meaning_vi": "đến",
+  "meaning_en": "to reach a place",
   "chunk": "arrive at/in a place",
   "pattern": "arrive at + nơi nhỏ / in + thành phố, nước",
+  "pattern_en": "arrive at + small place / in + city, country",
   "meaning_vi_chunk": "đến (nơi nào)",
+  "meaning_en_chunk": "to get to a place at the end of a journey",
   "examples": [
    {
     "en": "We arrived at the hotel late at night.",
@@ -432,9 +449,11 @@
   "pos": "verb",
   "ipa": "/kɔːl/",
   "meaning_vi": "gọi",
+  "meaning_en": "to phone",
   "chunk": "call someone back",
   "pattern": "call + O + back",
   "meaning_vi_chunk": "gọi lại cho ai",
+  "meaning_en_chunk": "to phone someone again, or return their call",
   "examples": [
    {
     "en": "Can I call you back in five minutes?",
@@ -490,9 +509,11 @@
   "pos": "verb",
   "ipa": "/ɡɪv/",
   "meaning_vi": "cho",
+  "meaning_en": "to hand over",
   "chunk": "give up (something / doing something)",
   "pattern": "give up + N / V-ing",
   "meaning_vi_chunk": "từ bỏ, bỏ cuộc",
+  "meaning_en_chunk": "to stop trying, or stop doing something",
   "examples": [
    {
     "en": "Don't give up! You're almost there.",
@@ -549,9 +570,11 @@
   "pos": "verb",
   "ipa": "/faɪnd/",
   "meaning_vi": "tìm thấy",
+  "meaning_en": "to discover",
   "chunk": "find out (something / that ...)",
   "pattern": "find out + N / that / wh-",
   "meaning_vi_chunk": "tìm ra, phát hiện ra (thông tin)",
+  "meaning_en_chunk": "to learn a fact or piece of information",
   "examples": [
    {
     "en": "I need to find out when the shop opens.",
@@ -608,9 +631,11 @@
   "pos": "verb",
   "ipa": "/tɜːrn/",
   "meaning_vi": "quay, rẽ",
+  "meaning_en": "to move around; to change direction",
   "chunk": "turn on / turn off something",
   "pattern": "turn on/off + N / turn + N + on/off",
   "meaning_vi_chunk": "bật / tắt (thiết bị)",
+  "meaning_en_chunk": "to start or stop a machine or light",
   "examples": [
    {
     "en": "Can you turn on the light?",
@@ -670,9 +695,11 @@
   "pos": "verb",
   "ipa": "/pʊt/",
   "meaning_vi": "đặt",
+  "meaning_en": "to place",
   "chunk": "put on something (clothes)",
   "pattern": "put on + N / put + N + on",
   "meaning_vi_chunk": "mặc, đội, đeo (vào)",
+  "meaning_en_chunk": "to dress yourself in clothes, shoes, etc.",
   "examples": [
    {
     "en": "Put on your coat. It's cold outside.",
@@ -729,9 +756,11 @@
   "pos": "verb",
   "ipa": "/teɪk/",
   "meaning_vi": "lấy",
+  "meaning_en": "to get hold of",
   "chunk": "take off (clothes / a plane)",
   "pattern": "take off + N / take + N + off",
   "meaning_vi_chunk": "cởi (ra); (máy bay) cất cánh",
+  "meaning_en_chunk": "to remove clothes; (of a plane) to leave the ground",
   "examples": [
    {
     "en": "Please take off your shoes at the door.",
@@ -782,9 +811,11 @@
   "pos": "verb",
   "ipa": "/pɪk/",
   "meaning_vi": "nhặt, chọn",
+  "meaning_en": "to choose; to lift",
   "chunk": "pick someone/something up",
   "pattern": "pick up + N / pick + N + up",
   "meaning_vi_chunk": "đón ai; nhặt / lấy cái gì",
+  "meaning_en_chunk": "to collect someone, or lift something from a surface",
   "examples": [
    {
     "en": "I'll pick you up at the airport.",
@@ -841,9 +872,11 @@
   "pos": "verb",
   "ipa": "/ɡet/",
   "meaning_vi": "nhận, được",
+  "meaning_en": "to obtain; to become",
   "chunk": "get up",
   "pattern": "get up",
   "meaning_vi_chunk": "thức dậy, ra khỏi giường",
+  "meaning_en_chunk": "to rise from bed after sleeping",
   "examples": [
    {
     "en": "I usually get up at six thirty.",
@@ -877,6 +910,7 @@
    {
     "chunk": "wake up",
     "meaning_vi": "tỉnh giấc",
+    "meaning_en": "to stop sleeping (you may still be in bed)",
     "example": {
      "en": "I woke up at five but stayed in bed.",
      "vi": "Tôi tỉnh lúc năm giờ nhưng vẫn nằm trên giường."
@@ -902,9 +936,11 @@
   "pos": "verb",
   "ipa": "/weɪk/",
   "meaning_vi": "thức",
+  "meaning_en": "to stop sleeping",
   "chunk": "wake up / wake someone up",
   "pattern": "wake up / wake + O + up",
   "meaning_vi_chunk": "tỉnh giấc; đánh thức ai",
+  "meaning_en_chunk": "to stop sleeping, or make someone stop sleeping",
   "examples": [
    {
     "en": "I often wake up in the middle of the night.",
@@ -960,9 +996,11 @@
   "pos": "verb",
   "ipa": "/ɡroʊ/",
   "meaning_vi": "lớn lên",
+  "meaning_en": "to become bigger",
   "chunk": "grow up",
   "pattern": "grow up",
   "meaning_vi_chunk": "lớn lên, trưởng thành",
+  "meaning_en_chunk": "to change from a child into an adult",
   "examples": [
    {
     "en": "I grew up in a small village.",
@@ -1010,9 +1048,11 @@
   "pos": "verb",
   "ipa": "/ɡoʊ/",
   "meaning_vi": "đi",
+  "meaning_en": "to move or travel",
   "chunk": "go out (for dinner / with friends)",
   "pattern": "go out (+ for N / with sb)",
   "meaning_vi_chunk": "đi chơi, ra ngoài",
+  "meaning_en_chunk": "to leave home to meet friends or have fun",
   "examples": [
    {
     "en": "Let's go out for dinner tonight.",
@@ -1061,9 +1101,11 @@
   "pos": "verb",
   "ipa": "/kʌm/",
   "meaning_vi": "đến",
+  "meaning_en": "to move toward",
   "chunk": "come back (from somewhere)",
   "pattern": "come back (+ from / to N)",
   "meaning_vi_chunk": "quay lại, trở về",
+  "meaning_en_chunk": "to return to a place",
   "examples": [
    {
     "en": "When will you come back from Japan?",
@@ -1120,9 +1162,11 @@
   "pos": "verb",
   "ipa": "/ɡoʊ/",
   "meaning_vi": "đi",
+  "meaning_en": "to move or travel",
   "chunk": "go back (to somewhere)",
   "pattern": "go back (+ to N)",
   "meaning_vi_chunk": "quay về (nơi cũ)",
+  "meaning_en_chunk": "to return to a place you were before",
   "examples": [
    {
     "en": "I want to go back to Da Nang next summer.",
@@ -1171,9 +1215,11 @@
   "pos": "verb",
   "ipa": "/sɪt/",
   "meaning_vi": "ngồi",
+  "meaning_en": "to rest on a seat",
   "chunk": "sit down",
   "pattern": "sit down",
   "meaning_vi_chunk": "ngồi xuống",
+  "meaning_en_chunk": "to move into a sitting position",
   "examples": [
    {
     "en": "Please sit down and make yourself comfortable.",
@@ -1223,9 +1269,11 @@
   "pos": "verb",
   "ipa": "/fɪl/",
   "meaning_vi": "đổ đầy",
+  "meaning_en": "to make full",
   "chunk": "fill in a form",
   "pattern": "fill in + N / fill + N + in",
   "meaning_vi_chunk": "điền (mẫu đơn)",
+  "meaning_en_chunk": "to complete a form by writing information",
   "examples": [
    {
     "en": "Please fill in this form with your details.",
@@ -1283,9 +1331,11 @@
   "pos": "verb",
   "ipa": "/raɪt/",
   "meaning_vi": "viết",
+  "meaning_en": "to put words on paper",
   "chunk": "write something down",
   "pattern": "write down + N / write + N + down",
   "meaning_vi_chunk": "ghi (lại)",
+  "meaning_en_chunk": "to record something on paper so you remember it",
   "examples": [
    {
     "en": "Let me write down your phone number.",
@@ -1342,9 +1392,11 @@
   "pos": "verb",
   "ipa": "/θroʊ/",
   "meaning_vi": "ném",
+  "meaning_en": "to send through the air",
   "chunk": "throw something away",
   "pattern": "throw away + N / throw + N + away",
   "meaning_vi_chunk": "vứt đi",
+  "meaning_en_chunk": "to get rid of something you do not want",
   "examples": [
    {
     "en": "Don't throw away these boxes.",
@@ -1393,9 +1445,11 @@
   "pos": "verb",
   "ipa": "/rʌn/",
   "meaning_vi": "chạy",
+  "meaning_en": "to move fast on foot",
   "chunk": "run out of something",
   "pattern": "run out of + N",
   "meaning_vi_chunk": "hết (cái gì)",
+  "meaning_en_chunk": "to use all of something so none is left",
   "examples": [
    {
     "en": "We've run out of milk. Can you buy some?",
@@ -1451,9 +1505,11 @@
   "pos": "verb",
   "ipa": "/set/",
   "meaning_vi": "đặt",
+  "meaning_en": "to put in place",
   "chunk": "set up something",
   "pattern": "set up + N / set + N + up",
   "meaning_vi_chunk": "thành lập, sắp đặt, cài đặt",
+  "meaning_en_chunk": "to start or arrange something such as a business or device",
   "examples": [
    {
     "en": "They set up a small company in 2020.",
@@ -1503,9 +1559,11 @@
   "pos": "verb",
   "ipa": "/ˈkæri/",
   "meaning_vi": "mang",
+  "meaning_en": "to hold and take somewhere",
   "chunk": "carry on (doing something)",
   "pattern": "carry on + V-ing / with N",
   "meaning_vi_chunk": "tiếp tục (làm gì)",
+  "meaning_en_chunk": "to continue doing something",
   "examples": [
    {
     "en": "Please carry on with your work.",
@@ -1564,9 +1622,11 @@
   "pos": "verb",
   "ipa": "/tʃek/",
   "meaning_vi": "kiểm tra",
+  "meaning_en": "to examine",
   "chunk": "check in (at a hotel / airport)",
   "pattern": "check in (+ at N)",
   "meaning_vi_chunk": "làm thủ tục nhận phòng / lên máy bay",
+  "meaning_en_chunk": "to register at a hotel or airport when you arrive",
   "examples": [
    {
     "en": "We can check in after two o'clock.",
@@ -1615,9 +1675,11 @@
   "pos": "verb",
   "ipa": "/ɡet/",
   "meaning_vi": "nhận, được",
+  "meaning_en": "to obtain; to become",
   "chunk": "get on / get off (a bus, train, plane)",
   "pattern": "get on/off + N",
   "meaning_vi_chunk": "lên / xuống (xe buýt, tàu, máy bay)",
+  "meaning_en_chunk": "to enter or leave a bus, train or plane",
   "examples": [
    {
     "en": "We got on the bus near the market.",
@@ -1676,9 +1738,11 @@
   "pos": "noun",
   "ipa": "/ker/",
   "meaning_vi": "sự chăm sóc",
+  "meaning_en": "attention and protection",
   "chunk": "take care of someone/something",
   "pattern": "take care of + N",
   "meaning_vi_chunk": "chăm sóc; lo liệu",
+  "meaning_en_chunk": "to look after someone or deal with something",
   "examples": [
    {
     "en": "She takes care of her grandmother every weekend.",
@@ -1734,9 +1798,11 @@
   "pos": "verb",
   "ipa": "/æsk/",
   "meaning_vi": "hỏi",
+  "meaning_en": "to put a question; to request",
   "chunk": "ask for something",
   "pattern": "ask (sb) for + N",
   "meaning_vi_chunk": "xin, yêu cầu (cái gì)",
+  "meaning_en_chunk": "to say that you want someone to give you something",
   "examples": [
    {
     "en": "Don't be afraid to ask for help.",
@@ -1793,9 +1859,11 @@
   "pos": "verb",
   "ipa": "/peɪ/",
   "meaning_vi": "trả",
+  "meaning_en": "to give money",
   "chunk": "pay for something",
   "pattern": "pay (money) for + N",
   "meaning_vi_chunk": "trả tiền cho cái gì",
+  "meaning_en_chunk": "to give money in exchange for something",
   "examples": [
    {
     "en": "I'll pay for the coffee this time.",
@@ -1853,9 +1921,11 @@
   "pos": "verb",
   "ipa": "/əˈplaɪ/",
   "meaning_vi": "áp dụng, nộp đơn",
+  "meaning_en": "to make a formal request; to use",
   "chunk": "apply for a job/visa",
   "pattern": "apply for + N",
   "meaning_vi_chunk": "nộp đơn xin (việc, học bổng, thị thực)",
+  "meaning_en_chunk": "to formally request a job, place or document",
   "examples": [
    {
     "en": "She applied for a job at a bank.",
@@ -1912,9 +1982,11 @@
   "pos": "verb",
   "ipa": "/bɪˈlɔːŋ/",
   "meaning_vi": "thuộc về",
+  "meaning_en": "to be owned",
   "chunk": "belong to someone",
   "pattern": "belong to + N",
   "meaning_vi_chunk": "thuộc về ai, là của ai",
+  "meaning_en_chunk": "to be owned by someone",
   "examples": [
    {
     "en": "Who does this umbrella belong to?",
@@ -1971,9 +2043,12 @@
   "pos": "verb",
   "ipa": "/tɔːk/",
   "meaning_vi": "nói chuyện",
+  "meaning_en": "to speak",
   "chunk": "talk to someone about something",
   "pattern": "talk to/with + người + about + vấn đề",
+  "pattern_en": "talk to/with + person + about + topic",
   "meaning_vi_chunk": "nói chuyện với ai về điều gì",
+  "meaning_en_chunk": "to have a conversation with someone on a subject",
   "examples": [
    {
     "en": "I need to talk to you about tomorrow's meeting.",
@@ -2031,9 +2106,11 @@
   "pos": "verb",
   "ipa": "/θɪŋk/",
   "meaning_vi": "nghĩ",
+  "meaning_en": "to use your mind",
   "chunk": "think about/of something",
   "pattern": "think about/of + N / V-ing",
   "meaning_vi_chunk": "nghĩ về; tính đến chuyện",
+  "meaning_en_chunk": "to have something in your mind; to consider",
   "examples": [
    {
     "en": "I'm thinking about moving to a new flat.",
@@ -2091,9 +2168,12 @@
   "pos": "verb",
   "ipa": "/əˈɡriː/",
   "meaning_vi": "đồng ý",
+  "meaning_en": "to have the same opinion",
   "chunk": "agree with someone/something",
   "pattern": "agree with + người / ý kiến",
+  "pattern_en": "agree with + person / opinion",
   "meaning_vi_chunk": "đồng ý với ai / điều gì",
+  "meaning_en_chunk": "to have the same opinion as someone or something",
   "examples": [
    {
     "en": "I agree with you completely.",
@@ -2150,9 +2230,11 @@
   "pos": "verb",
   "ipa": "/ker/",
   "meaning_vi": "quan tâm",
+  "meaning_en": "to feel concern",
   "chunk": "care about someone/something",
   "pattern": "care about + N",
   "meaning_vi_chunk": "quan tâm đến, để ý đến",
+  "meaning_en_chunk": "to think something or someone is important",
   "examples": [
    {
     "en": "He really cares about his students.",
@@ -2202,9 +2284,11 @@
   "pos": "verb",
   "ipa": "/læf/",
   "meaning_vi": "cười",
+  "meaning_en": "to make sounds showing amusement",
   "chunk": "laugh at someone/something",
   "pattern": "laugh at + N",
   "meaning_vi_chunk": "cười (vì / nhạo) ai, cái gì",
+  "meaning_en_chunk": "to laugh because of someone or something, sometimes unkindly",
   "examples": [
    {
     "en": "Everyone laughed at his joke.",
@@ -2259,9 +2343,12 @@
   "pos": "verb",
   "ipa": "/hiːr/",
   "meaning_vi": "nghe",
+  "meaning_en": "to receive sounds",
   "chunk": "hear from someone",
   "pattern": "hear from + người",
+  "pattern_en": "hear from + person",
   "meaning_vi_chunk": "nhận được tin của ai",
+  "meaning_en_chunk": "to get news, a call or a message from someone",
   "examples": [
    {
     "en": "Have you heard from Lan recently?",
@@ -2311,9 +2398,11 @@
   "pos": "verb",
   "ipa": "/ˈwɜːri/",
   "meaning_vi": "lo lắng",
+  "meaning_en": "to feel anxious",
   "chunk": "worry about someone/something",
   "pattern": "worry about + N / V-ing",
   "meaning_vi_chunk": "lo (lắng) về",
+  "meaning_en_chunk": "to keep thinking about problems or bad things that might happen",
   "examples": [
    {
     "en": "Don't worry about me. I'm fine.",
@@ -2369,9 +2458,11 @@
   "pos": "verb",
   "ipa": "/bɪˈliːv/",
   "meaning_vi": "tin",
+  "meaning_en": "to think something is true",
   "chunk": "believe in someone/something",
   "pattern": "believe in + N",
   "meaning_vi_chunk": "tin vào (ai, điều gì); tin là có",
+  "meaning_en_chunk": "to trust someone, or feel sure something exists or is good",
   "examples": [
    {
     "en": "I believe in hard work.",
@@ -2421,9 +2512,11 @@
   "pos": "verb",
   "ipa": "/prɪˈper/",
   "meaning_vi": "chuẩn bị",
+  "meaning_en": "to get ready",
   "chunk": "prepare for something",
   "pattern": "prepare for + N",
   "meaning_vi_chunk": "chuẩn bị cho (sự kiện, kỳ thi)",
+  "meaning_en_chunk": "to get ready for an event or task",
   "examples": [
    {
     "en": "She is preparing for her final exams.",
@@ -2479,9 +2572,11 @@
   "pos": "verb",
   "ipa": "/tɜːrn/",
   "meaning_vi": "quay",
+  "meaning_en": "to move around; to change direction",
   "chunk": "turn down something",
   "pattern": "turn down + N / turn + N + down",
   "meaning_vi_chunk": "vặn nhỏ; từ chối",
+  "meaning_en_chunk": "to reduce the volume; to refuse an offer",
   "examples": [
    {
     "en": "Can you turn down the music? I'm studying.",
@@ -2532,9 +2627,11 @@
   "pos": "verb",
   "ipa": "/breɪk/",
   "meaning_vi": "làm vỡ",
+  "meaning_en": "to damage into pieces",
   "chunk": "break down",
   "pattern": "break down",
   "meaning_vi_chunk": "(máy, xe) hỏng, chết máy",
+  "meaning_en_chunk": "(of a machine or car) to stop working",
   "examples": [
    {
     "en": "Our car broke down on the highway.",
@@ -2590,9 +2687,11 @@
   "pos": "verb",
   "ipa": "/ˈhɜːri/",
   "meaning_vi": "vội",
+  "meaning_en": "to move quickly",
   "chunk": "hurry up",
   "pattern": "hurry up",
   "meaning_vi_chunk": "nhanh lên",
+  "meaning_en_chunk": "to do something more quickly",
   "examples": [
    {
     "en": "Hurry up! The bus is coming.",
@@ -2640,9 +2739,11 @@
   "pos": "verb",
   "ipa": "/hæŋ/",
   "meaning_vi": "treo",
+  "meaning_en": "to attach from above",
   "chunk": "hang up (the phone)",
   "pattern": "hang up",
   "meaning_vi_chunk": "cúp máy (điện thoại)",
+  "meaning_en_chunk": "to end a phone call",
   "examples": [
    {
     "en": "Please don't hang up. I'll transfer your call.",
@@ -2692,9 +2793,11 @@
   "pos": "verb",
   "ipa": "/traɪ/",
   "meaning_vi": "thử",
+  "meaning_en": "to test",
   "chunk": "try on something",
   "pattern": "try on + N / try + N + on",
   "meaning_vi_chunk": "mặc thử",
+  "meaning_en_chunk": "to put on clothes to see if they fit",
   "examples": [
    {
     "en": "Can I try on these jeans?",
@@ -2751,9 +2854,11 @@
   "pos": "verb",
   "ipa": "/driːm/",
   "meaning_vi": "mơ",
+  "meaning_en": "to imagine while asleep",
   "chunk": "dream of/about something",
   "pattern": "dream of/about + N / V-ing",
   "meaning_vi_chunk": "mơ ước (làm) gì",
+  "meaning_en_chunk": "to hope for something you would really like",
   "examples": [
    {
     "en": "She dreams of becoming a singer.",
@@ -2810,9 +2915,11 @@
   "pos": "verb",
   "ipa": "/ɡet/",
   "meaning_vi": "nhận, được",
+  "meaning_en": "to obtain; to become",
   "chunk": "get back (from somewhere / to someone)",
   "pattern": "get back (+ from N / to sb)",
   "meaning_vi_chunk": "về đến; liên hệ lại với ai",
+  "meaning_en_chunk": "to return to a place; to contact someone again later",
   "examples": [
    {
     "en": "What time did you get back last night?",
@@ -2862,9 +2969,11 @@
   "pos": "noun",
   "ipa": "/mɪˈsteɪk/",
   "meaning_vi": "lỗi",
+  "meaning_en": "something done wrong",
   "chunk": "make a mistake",
   "pattern": "make + (a/adj) + mistake(s)",
   "meaning_vi_chunk": "mắc lỗi",
+  "meaning_en_chunk": "to do something wrong without meaning to",
   "examples": [
    {
     "en": "Everyone makes mistakes when they learn something new.",
@@ -2898,6 +3007,7 @@
    {
     "chunk": "do homework",
     "meaning_vi": "làm bài tập",
+    "meaning_en": "to complete school work at home",
     "example": {
      "en": "I do my homework after dinner.",
      "vi": "Tôi làm bài tập sau bữa tối."
@@ -2931,9 +3041,11 @@
   "pos": "noun",
   "ipa": "/frend/",
   "meaning_vi": "bạn",
+  "meaning_en": "a person you like and trust",
   "chunk": "make friends (with someone)",
   "pattern": "make friends (with + N)",
   "meaning_vi_chunk": "kết bạn (với ai)",
+  "meaning_en_chunk": "to start a friendship with someone",
   "examples": [
    {
     "en": "It's easy to make friends at university.",
@@ -2989,9 +3101,11 @@
   "pos": "noun",
   "ipa": "/ˈmʌni/",
   "meaning_vi": "tiền",
+  "meaning_en": "what you use to buy things",
   "chunk": "make money",
   "pattern": "make + money",
   "meaning_vi_chunk": "kiếm tiền",
+  "meaning_en_chunk": "to earn money",
   "examples": [
    {
     "en": "He makes money by selling old books online.",
@@ -3048,9 +3162,11 @@
   "pos": "noun",
   "ipa": "/kɔːl/",
   "meaning_vi": "cuộc gọi",
+  "meaning_en": "the act of phoning",
   "chunk": "make a phone call",
   "pattern": "make + a (phone) call",
   "meaning_vi_chunk": "gọi điện thoại",
+  "meaning_en_chunk": "to phone someone",
   "examples": [
    {
     "en": "Excuse me, I need to make a phone call.",
@@ -3099,9 +3215,11 @@
   "pos": "noun",
   "ipa": "/ˈprɑːˌɡres/",
   "meaning_vi": "tiến bộ",
+  "meaning_en": "movement toward a goal",
   "chunk": "make progress",
   "pattern": "make + (adj) + progress",
   "meaning_vi_chunk": "tiến bộ",
+  "meaning_en_chunk": "to improve or move forward toward a goal",
   "examples": [
    {
     "en": "You're making progress with your English.",
@@ -3157,9 +3275,11 @@
   "pos": "noun",
   "ipa": "/ˈefərt/",
   "meaning_vi": "nỗ lực",
+  "meaning_en": "hard work or trying",
   "chunk": "make an effort (to do something)",
   "pattern": "make an effort + to V",
   "meaning_vi_chunk": "cố gắng, nỗ lực (làm gì)",
+  "meaning_en_chunk": "to try hard to do something",
   "examples": [
    {
     "en": "Please make an effort to arrive on time.",
@@ -3208,9 +3328,12 @@
   "pos": "adjective",
   "ipa": "/ʃʊr/",
   "meaning_vi": "chắc chắn",
+  "meaning_en": "certain",
   "chunk": "make sure (that) ...",
   "pattern": "make sure + (that) mệnh đề / to V",
+  "pattern_en": "make sure + (that) clause / to V",
   "meaning_vi_chunk": "đảm bảo, nhớ kiểm tra cho chắc",
+  "meaning_en_chunk": "to check or act so that something is certain",
   "examples": [
    {
     "en": "Make sure you lock the door.",
@@ -3266,9 +3389,11 @@
   "pos": "noun",
   "ipa": "/breɪk/",
   "meaning_vi": "giờ nghỉ",
+  "meaning_en": "a short rest",
   "chunk": "take a break",
   "pattern": "take + a (short) break",
   "meaning_vi_chunk": "nghỉ giải lao",
+  "meaning_en_chunk": "to stop working for a short rest",
   "examples": [
    {
     "en": "Let's take a break for ten minutes.",
@@ -3324,9 +3449,11 @@
   "pos": "noun",
   "ipa": "/ˈfoʊˌtoʊ/",
   "meaning_vi": "ảnh",
+  "meaning_en": "a picture made with a camera",
   "chunk": "take a photo (of something)",
   "pattern": "take + a photo/picture (+ of N)",
   "meaning_vi_chunk": "chụp ảnh",
+  "meaning_en_chunk": "to use a camera to make a picture",
   "examples": [
    {
     "en": "Can you take a photo of us?",
@@ -3383,9 +3510,11 @@
   "pos": "noun",
   "ipa": "/ˈʃaʊər/",
   "meaning_vi": "vòi sen",
+  "meaning_en": "a device that sprays water to wash",
   "chunk": "take a shower",
   "pattern": "take + a shower / a bath",
   "meaning_vi_chunk": "tắm (vòi sen)",
+  "meaning_en_chunk": "to wash your body under a shower",
   "examples": [
    {
     "en": "I take a shower every morning.",
@@ -3435,9 +3564,11 @@
   "pos": "noun",
   "ipa": "/siːt/",
   "meaning_vi": "chỗ ngồi",
+  "meaning_en": "a place to sit",
   "chunk": "take a seat",
   "pattern": "take a seat",
   "meaning_vi_chunk": "ngồi xuống (lời mời lịch sự)",
+  "meaning_en_chunk": "a polite way to ask someone to sit down",
   "examples": [
    {
     "en": "Please take a seat. The doctor will see you soon.",
@@ -3487,9 +3618,11 @@
   "pos": "noun",
   "ipa": "/ˈtæksi/",
   "meaning_vi": "taxi",
+  "meaning_en": "a car you pay to ride in",
   "chunk": "take a taxi/bus/train",
   "pattern": "take + the bus / a taxi / the train",
   "meaning_vi_chunk": "đi (xe buýt, taxi, tàu)",
+  "meaning_en_chunk": "to travel by taxi, bus or train",
   "examples": [
    {
     "en": "We took a taxi to the airport.",
@@ -3547,9 +3680,11 @@
   "pos": "noun",
   "ipa": "/ɪɡˈzæm/",
   "meaning_vi": "kỳ thi",
+  "meaning_en": "a formal test",
   "chunk": "take an exam",
   "pattern": "take + an exam / a test",
   "meaning_vi_chunk": "đi thi, làm bài kiểm tra",
+  "meaning_en_chunk": "to sit a test of your knowledge or skill",
   "examples": [
    {
     "en": "I'm taking an English exam next week.",
@@ -3606,9 +3741,11 @@
   "pos": "noun",
   "ipa": "/pɑːrt/",
   "meaning_vi": "phần",
+  "meaning_en": "a piece of something",
   "chunk": "take part in something",
   "pattern": "take part in + N / V-ing",
   "meaning_vi_chunk": "tham gia (hoạt động)",
+  "meaning_en_chunk": "to join an activity or event",
   "examples": [
    {
     "en": "Over 200 runners took part in the race.",
@@ -3665,9 +3802,11 @@
   "pos": "noun",
   "ipa": "/pleɪs/",
   "meaning_vi": "nơi",
+  "meaning_en": "an area or position",
   "chunk": "take place",
   "pattern": "S + take place (+ in/at/on)",
   "meaning_vi_chunk": "diễn ra, được tổ chức",
+  "meaning_en_chunk": "to happen, especially as planned",
   "examples": [
    {
     "en": "The meeting will take place on Monday.",
@@ -3723,9 +3862,11 @@
   "pos": "noun",
   "ipa": "/lʊk/",
   "meaning_vi": "cái nhìn",
+  "meaning_en": "the act of looking",
   "chunk": "have a look (at something)",
   "pattern": "have a look (at + N)",
   "meaning_vi_chunk": "xem qua, nhìn thử",
+  "meaning_en_chunk": "to look at something quickly",
   "examples": [
    {
     "en": "Can I have a look at your photos?",
@@ -3776,9 +3917,11 @@
   "pos": "noun",
   "ipa": "/ˈbrekfəst/",
   "meaning_vi": "bữa sáng",
+  "meaning_en": "the first meal of the day",
   "chunk": "have breakfast/lunch/dinner",
   "pattern": "have + breakfast/lunch/dinner",
   "meaning_vi_chunk": "ăn sáng / trưa / tối",
+  "meaning_en_chunk": "to eat breakfast, lunch or dinner",
   "examples": [
    {
     "en": "I have breakfast at seven.",
@@ -3835,9 +3978,11 @@
   "pos": "noun",
   "ipa": "/taɪm/",
   "meaning_vi": "thời gian",
+  "meaning_en": "the passing of hours and days",
   "chunk": "have a good time",
   "pattern": "have + a good/great time (+ V-ing)",
   "meaning_vi_chunk": "chơi vui, có khoảng thời gian vui vẻ",
+  "meaning_en_chunk": "to enjoy yourself",
   "examples": [
    {
     "en": "Have a good time at the party!",
@@ -3894,9 +4039,11 @@
   "pos": "noun",
   "ipa": "/ˈprɑːbləm/",
   "meaning_vi": "vấn đề",
+  "meaning_en": "a difficulty",
   "chunk": "have a problem with something",
   "pattern": "have a problem/trouble with + N",
   "meaning_vi_chunk": "gặp vấn đề với cái gì",
+  "meaning_en_chunk": "to find something difficult or not working",
   "examples": [
    {
     "en": "I have a problem with my laptop.",
@@ -3947,9 +4094,11 @@
   "pos": "noun",
   "ipa": "/ˈhoʊmˌwɜːrk/",
   "meaning_vi": "bài tập về nhà",
+  "meaning_en": "school work done at home",
   "chunk": "do homework",
   "pattern": "do + (my/your) homework",
   "meaning_vi_chunk": "làm bài tập về nhà",
+  "meaning_en_chunk": "to complete work your teacher gives you to do at home",
   "examples": [
    {
     "en": "I do my homework after dinner.",
@@ -4005,9 +4154,11 @@
   "pos": "noun",
   "ipa": "/ˈriːsərtʃ/",
   "meaning_vi": "nghiên cứu",
+  "meaning_en": "careful study to find facts",
   "chunk": "do research (on something)",
   "pattern": "do research (on/into + N)",
   "meaning_vi_chunk": "nghiên cứu, tìm hiểu kỹ",
+  "meaning_en_chunk": "to study a subject carefully to learn new facts",
   "examples": [
    {
     "en": "She is doing research on climate change.",
@@ -4063,9 +4214,11 @@
   "pos": "noun",
   "ipa": "/ˈʃɑːpɪŋ/",
   "meaning_vi": "việc mua sắm",
+  "meaning_en": "buying things in shops",
   "chunk": "do the shopping",
   "pattern": "do the shopping",
   "meaning_vi_chunk": "đi chợ, mua đồ dùng hằng ngày",
+  "meaning_en_chunk": "to buy food and everyday things",
   "examples": [
    {
     "en": "I do the shopping on Saturday mornings.",
@@ -4113,9 +4266,11 @@
   "pos": "noun",
   "ipa": "/dɪʃ/",
   "meaning_vi": "đĩa, món",
+  "meaning_en": "a plate; a type of food",
   "chunk": "do the dishes",
   "pattern": "do the dishes / the housework",
   "meaning_vi_chunk": "rửa bát; làm việc nhà",
+  "meaning_en_chunk": "to wash the plates and cups after a meal",
   "examples": [
    {
     "en": "I'll cook, and you do the dishes.",
@@ -4171,9 +4326,11 @@
   "pos": "noun",
   "ipa": "/ˈeksərˌsaɪz/",
   "meaning_vi": "bài tập, sự tập thể dục",
+  "meaning_en": "physical activity for health",
   "chunk": "do exercise",
   "pattern": "do + (some) exercise",
   "meaning_vi_chunk": "tập thể dục",
+  "meaning_en_chunk": "to move your body to stay fit",
   "examples": [
    {
     "en": "You should do some exercise every day.",
@@ -4223,9 +4380,11 @@
   "pos": "noun",
   "ipa": "/ˈfeɪvər/",
   "meaning_vi": "việc giúp đỡ",
+  "meaning_en": "a kind act",
   "chunk": "do someone a favor",
   "pattern": "do + O + a favor",
   "meaning_vi_chunk": "giúp ai một việc",
+  "meaning_en_chunk": "to help someone with something they ask",
   "examples": [
    {
     "en": "Could you do me a favor?",
@@ -4282,9 +4441,11 @@
   "pos": "noun",
   "ipa": "/dʒɑːb/",
   "meaning_vi": "việc làm",
+  "meaning_en": "paid work",
   "chunk": "get a job",
   "pattern": "get + a job",
   "meaning_vi_chunk": "kiếm được việc làm",
+  "meaning_en_chunk": "to find paid work",
   "examples": [
    {
     "en": "She got a job at a hospital.",
@@ -4333,9 +4494,12 @@
   "pos": "verb",
   "ipa": "/ˈmeri/",
   "meaning_vi": "cưới",
+  "meaning_en": "to become husband and wife",
   "chunk": "get married (to someone)",
   "pattern": "get married (to + người)",
+  "pattern_en": "get married (to + person)",
   "meaning_vi_chunk": "kết hôn, cưới",
+  "meaning_en_chunk": "to become someone's husband or wife",
   "examples": [
    {
     "en": "They got married last spring.",
@@ -4391,9 +4555,11 @@
   "pos": "verb",
   "ipa": "/luːz/",
   "meaning_vi": "mất",
+  "meaning_en": "to no longer have",
   "chunk": "get lost",
   "pattern": "get lost",
   "meaning_vi_chunk": "bị lạc (đường)",
+  "meaning_en_chunk": "to not know where you are or how to get somewhere",
   "examples": [
    {
     "en": "We got lost in the old town.",
@@ -4449,9 +4615,11 @@
   "pos": "adjective",
   "ipa": "/ˈredi/",
   "meaning_vi": "sẵn sàng",
+  "meaning_en": "prepared",
   "chunk": "get ready (for something / to do something)",
   "pattern": "get ready (for + N / to V)",
   "meaning_vi_chunk": "chuẩn bị (sẵn sàng)",
+  "meaning_en_chunk": "to prepare yourself for something",
   "examples": [
    {
     "en": "Get ready! We're leaving in five minutes.",
@@ -4501,9 +4669,11 @@
   "pos": "adjective",
   "ipa": "/ˈbetər/",
   "meaning_vi": "tốt hơn",
+  "meaning_en": "of a higher quality",
   "chunk": "get better / get worse",
   "pattern": "get better/worse",
   "meaning_vi_chunk": "khá lên / tệ đi",
+  "meaning_en_chunk": "to improve; (get worse) to become worse",
   "examples": [
    {
     "en": "I hope you get better soon.",
@@ -4560,9 +4730,11 @@
   "pos": "noun",
   "ipa": "/koʊld/",
   "meaning_vi": "cảm lạnh",
+  "meaning_en": "a common mild illness",
   "chunk": "catch a cold",
   "pattern": "catch + a cold",
   "meaning_vi_chunk": "bị cảm lạnh",
+  "meaning_en_chunk": "to become ill with a cold",
   "examples": [
    {
     "en": "Put on a jacket or you'll catch a cold.",
@@ -4611,9 +4783,11 @@
   "pos": "noun",
   "ipa": "/bʌs/",
   "meaning_vi": "xe buýt",
+  "meaning_en": "a large vehicle for passengers",
   "chunk": "catch the bus/train",
   "pattern": "catch + the bus / a train",
   "meaning_vi_chunk": "bắt kịp (xe buýt, tàu)",
+  "meaning_en_chunk": "to get on a bus or train in time",
   "examples": [
    {
     "en": "I need to catch the bus at 7:15.",
@@ -4665,9 +4839,11 @@
   "pos": "verb",
   "ipa": "/mɪs/",
   "meaning_vi": "lỡ, nhớ",
+  "meaning_en": "to fail to catch or reach",
   "chunk": "miss the bus / miss a deadline",
   "pattern": "miss + the bus / a chance / a deadline",
   "meaning_vi_chunk": "lỡ (chuyến xe, hạn, cơ hội)",
+  "meaning_en_chunk": "to be too late for a bus, deadline or chance",
   "examples": [
    {
     "en": "I missed the bus and was late for work.",
@@ -4701,6 +4877,7 @@
    {
     "chunk": "meet a deadline",
     "meaning_vi": "kịp hạn chót",
+    "meaning_en": "to finish something by the time it must be done",
     "example": {
      "en": "We worked late to meet the deadline.",
      "vi": "Chúng tôi làm muộn để kịp hạn chót."
@@ -4737,9 +4914,11 @@
   "pos": "verb",
   "ipa": "/seɪv/",
   "meaning_vi": "tiết kiệm, cứu",
+  "meaning_en": "to keep for later; to rescue",
   "chunk": "save money",
   "pattern": "save (money) (for N / to V)",
   "meaning_vi_chunk": "tiết kiệm tiền",
+  "meaning_en_chunk": "to keep money instead of spending it",
   "examples": [
    {
     "en": "I'm saving money for a new laptop.",
@@ -4788,9 +4967,11 @@
   "pos": "verb",
   "ipa": "/seɪv/",
   "meaning_vi": "tiết kiệm, cứu",
+  "meaning_en": "to keep for later; to rescue",
   "chunk": "save time",
   "pattern": "save + time",
   "meaning_vi_chunk": "tiết kiệm thời gian",
+  "meaning_en_chunk": "to do something faster so you use less time",
   "examples": [
    {
     "en": "This app saves me a lot of time.",
@@ -4840,9 +5021,11 @@
   "pos": "verb",
   "ipa": "/weɪst/",
   "meaning_vi": "lãng phí",
+  "meaning_en": "to use badly",
   "chunk": "waste time (doing something)",
   "pattern": "waste + time/money (+ V-ing / on N)",
   "meaning_vi_chunk": "lãng phí thời gian (làm gì)",
+  "meaning_en_chunk": "to use time in a way that is not useful",
   "examples": [
    {
     "en": "Don't waste time on social media.",
@@ -4900,9 +5083,11 @@
   "pos": "noun",
   "ipa": "/ˈprɑːməs/",
   "meaning_vi": "lời hứa",
+  "meaning_en": "a statement that you will do something",
   "chunk": "keep a promise / break a promise",
   "pattern": "keep/break + a promise",
   "meaning_vi_chunk": "giữ lời hứa / thất hứa",
+  "meaning_en_chunk": "to do what you promised; (break) to not do it",
   "examples": [
    {
     "en": "He always keeps his promises.",
@@ -4951,9 +5136,11 @@
   "pos": "noun",
   "ipa": "/ruːl/",
   "meaning_vi": "quy định",
+  "meaning_en": "an official instruction",
   "chunk": "break the rules / follow the rules",
   "pattern": "break/follow + the rules",
   "meaning_vi_chunk": "phạm luật / tuân thủ quy định",
+  "meaning_en_chunk": "to not obey the rules; (follow) to obey them",
   "examples": [
    {
     "en": "If you break the rules, you will be punished.",
@@ -5004,9 +5191,11 @@
   "pos": "noun",
   "ipa": "/truːθ/",
   "meaning_vi": "sự thật",
+  "meaning_en": "the real facts",
   "chunk": "tell the truth / tell a lie",
   "pattern": "tell + the truth / a lie",
   "meaning_vi_chunk": "nói thật / nói dối",
+  "meaning_en_chunk": "to say what is true; (tell a lie) to say what is false",
   "examples": [
    {
     "en": "Please tell me the truth.",
@@ -5062,9 +5251,12 @@
   "pos": "noun",
   "ipa": "/ˌɡʊdˈbaɪ/",
   "meaning_vi": "tạm biệt",
+  "meaning_en": "a word said when leaving",
   "chunk": "say goodbye (to someone)",
   "pattern": "say goodbye/hello (to + người)",
+  "pattern_en": "say goodbye/hello (to + person)",
   "meaning_vi_chunk": "chào tạm biệt (ai)",
+  "meaning_en_chunk": "to say goodbye to someone when you leave",
   "examples": [
    {
     "en": "I have to go. Let me say goodbye to everyone.",
@@ -5120,9 +5312,11 @@
   "pos": "noun",
   "ipa": "/kɑːrd/",
   "meaning_vi": "thẻ",
+  "meaning_en": "a small plastic payment card",
   "chunk": "pay by card / pay in cash",
   "pattern": "pay by card / in cash",
   "meaning_vi_chunk": "trả bằng thẻ / tiền mặt",
+  "meaning_en_chunk": "to pay using a bank card, or (in cash) with money",
   "examples": [
    {
     "en": "Can I pay by card?",
@@ -5179,9 +5373,11 @@
   "pos": "noun",
   "ipa": "/ˈhɑːləˌdeɪ/",
   "meaning_vi": "kỳ nghỉ",
+  "meaning_en": "a period away from work or school",
   "chunk": "go on holiday/vacation",
   "pattern": "go on holiday / vacation",
   "meaning_vi_chunk": "đi nghỉ (du lịch)",
+  "meaning_en_chunk": "to travel somewhere for a holiday",
   "examples": [
    {
     "en": "We're going on holiday to Phu Quoc.",
@@ -5239,9 +5435,11 @@
   "pos": "noun",
   "ipa": "/wɔːk/",
   "meaning_vi": "cuộc đi dạo",
+  "meaning_en": "a journey on foot",
   "chunk": "go for a walk",
   "pattern": "go for a walk/run/drink",
   "meaning_vi_chunk": "đi dạo (chạy bộ, đi uống...)",
+  "meaning_en_chunk": "to walk somewhere for pleasure",
   "examples": [
    {
     "en": "Let's go for a walk after dinner.",
@@ -5291,9 +5489,11 @@
   "pos": "adjective",
   "ipa": "/truː/",
   "meaning_vi": "thật",
+  "meaning_en": "real; correct",
   "chunk": "come true",
   "pattern": "S (dream/wish) + come true",
   "meaning_vi_chunk": "trở thành sự thật",
+  "meaning_en_chunk": "(of a hope or dream) to really happen",
   "examples": [
    {
     "en": "I hope all your dreams come true.",
@@ -5342,9 +5542,11 @@
   "pos": "noun",
   "ipa": "/maɪnd/",
   "meaning_vi": "tâm trí",
+  "meaning_en": "the part of you that thinks",
   "chunk": "change your mind",
   "pattern": "change + one's mind",
   "meaning_vi_chunk": "đổi ý",
+  "meaning_en_chunk": "to change a decision or opinion",
   "examples": [
    {
     "en": "I wanted tea, but I changed my mind.",
@@ -5399,9 +5601,11 @@
   "pos": "noun",
   "ipa": "/weɪt/",
   "meaning_vi": "cân nặng",
+  "meaning_en": "how heavy something is",
   "chunk": "lose weight / put on weight",
   "pattern": "lose / put on + weight",
   "meaning_vi_chunk": "giảm cân / tăng cân",
+  "meaning_en_chunk": "to become lighter; (put on weight) to become heavier",
   "examples": [
    {
     "en": "She wants to lose weight before the wedding.",
@@ -5458,9 +5662,12 @@
   "pos": "noun",
   "ipa": "/ˈmiːtɪŋ/",
   "meaning_vi": "cuộc họp",
+  "meaning_en": "a planned gathering to discuss things",
   "chunk": "have a meeting (with someone)",
   "pattern": "have/hold + a meeting (with + người)",
+  "pattern_en": "have/hold + a meeting (with + person)",
   "meaning_vi_chunk": "họp",
+  "meaning_en_chunk": "to meet with people to discuss something",
   "examples": [
    {
     "en": "We have a meeting every Monday morning.",
@@ -5516,9 +5723,11 @@
   "pos": "noun",
   "ipa": "/nɔɪz/",
   "meaning_vi": "tiếng ồn",
+  "meaning_en": "a loud or unpleasant sound",
   "chunk": "make (a) noise",
   "pattern": "make + (a lot of) noise",
   "meaning_vi_chunk": "làm ồn",
+  "meaning_en_chunk": "to make loud sounds",
   "examples": [
    {
     "en": "Please don't make noise after ten.",
@@ -5573,9 +5782,11 @@
   "pos": "noun",
   "ipa": "/ˈmedəsən/",
   "meaning_vi": "thuốc",
+  "meaning_en": "a substance to treat illness",
   "chunk": "take medicine",
   "pattern": "take + medicine / a pill",
   "meaning_vi_chunk": "uống thuốc",
+  "meaning_en_chunk": "to swallow medicine",
   "examples": [
    {
     "en": "Take this medicine three times a day.",
@@ -5632,9 +5843,11 @@
   "pos": "noun",
   "ipa": "/ˈheˌdeɪk/",
   "meaning_vi": "đau đầu",
+  "meaning_en": "a pain in the head",
   "chunk": "have a headache / a fever",
   "pattern": "have + a headache / a fever / a cold",
   "meaning_vi_chunk": "bị đau đầu / sốt / cảm",
+  "meaning_en_chunk": "to feel pain in your head, or have a fever",
   "examples": [
    {
     "en": "I have a headache, so I'll stay home.",
@@ -5691,9 +5904,11 @@
   "pos": "adjective",
   "ipa": "/praʊd/",
   "meaning_vi": "tự hào",
+  "meaning_en": "feeling pleased about an achievement",
   "chunk": "be proud of someone/something",
   "pattern": "be proud of + N / V-ing",
   "meaning_vi_chunk": "tự hào về",
+  "meaning_en_chunk": "to feel pleased about someone or something",
   "examples": [
    {
     "en": "My parents are very proud of me.",
@@ -5748,9 +5963,11 @@
   "pos": "adjective",
   "ipa": "/ˈtaɪərd/",
   "meaning_vi": "mệt",
+  "meaning_en": "needing rest",
   "chunk": "be tired of something/doing something",
   "pattern": "be tired of + N / V-ing",
   "meaning_vi_chunk": "chán ngấy (việc gì)",
+  "meaning_en_chunk": "to be bored or annoyed with something",
   "examples": [
    {
     "en": "I'm tired of waiting for the bus.",
@@ -5805,9 +6022,11 @@
   "pos": "adjective",
   "ipa": "/fʊl/",
   "meaning_vi": "đầy",
+  "meaning_en": "containing as much as possible",
   "chunk": "be full of something",
   "pattern": "be full of + N",
   "meaning_vi_chunk": "đầy (cái gì)",
+  "meaning_en_chunk": "to contain a lot of something",
   "examples": [
    {
     "en": "The street was full of people.",
@@ -5863,9 +6082,11 @@
   "pos": "adjective",
   "ipa": "/ˈfeɪməs/",
   "meaning_vi": "nổi tiếng",
+  "meaning_en": "known by many people",
   "chunk": "be famous for something",
   "pattern": "be famous for + N / V-ing",
   "meaning_vi_chunk": "nổi tiếng về (điều gì)",
+  "meaning_en_chunk": "to be well known because of something",
   "examples": [
    {
     "en": "Hoi An is famous for its lanterns.",
@@ -5922,9 +6143,11 @@
   "pos": "adjective",
   "ipa": "/rɪˈspɑːnsəbl/",
   "meaning_vi": "chịu trách nhiệm",
+  "meaning_en": "having a duty",
   "chunk": "be responsible for something/doing something",
   "pattern": "be responsible for + N / V-ing",
   "meaning_vi_chunk": "chịu trách nhiệm về / phụ trách",
+  "meaning_en_chunk": "to have the job or duty of dealing with something",
   "examples": [
    {
     "en": "She is responsible for training new staff.",
@@ -5980,9 +6203,11 @@
   "pos": "adjective",
   "ipa": "/ˈsɪmələr/",
   "meaning_vi": "giống",
+  "meaning_en": "almost the same",
   "chunk": "be similar to something",
   "pattern": "be similar to + N",
   "meaning_vi_chunk": "giống với",
+  "meaning_en_chunk": "to be almost the same as something",
   "examples": [
    {
     "en": "My phone is similar to yours.",
@@ -6038,9 +6263,11 @@
   "pos": "adjective",
   "ipa": "/ˈdɪfərənt/",
   "meaning_vi": "khác",
+  "meaning_en": "not the same",
   "chunk": "be different from something",
   "pattern": "be different from + N",
   "meaning_vi_chunk": "khác với",
+  "meaning_en_chunk": "to not be the same as something",
   "examples": [
    {
     "en": "Life in the city is very different from life in the country.",
@@ -6096,9 +6323,12 @@
   "pos": "verb",
   "ipa": "/ˈmeri/",
   "meaning_vi": "cưới",
+  "meaning_en": "to become husband and wife",
   "chunk": "be married to someone",
   "pattern": "be married to + người",
+  "pattern_en": "be married to + person",
   "meaning_vi_chunk": "đã kết hôn với ai",
+  "meaning_en_chunk": "to be someone's husband or wife",
   "examples": [
    {
     "en": "She is married to a doctor.",
@@ -6153,9 +6383,12 @@
   "pos": "adjective",
   "ipa": "/ˈæŋɡri/",
   "meaning_vi": "giận",
+  "meaning_en": "feeling strong displeasure",
   "chunk": "be angry with someone / about something",
   "pattern": "be angry with + người / about + việc",
+  "pattern_en": "be angry with + person / about + thing",
   "meaning_vi_chunk": "giận ai / tức về việc gì",
+  "meaning_en_chunk": "to feel strong displeasure toward someone",
   "examples": [
    {
     "en": "My mother was angry with me for coming home late.",
@@ -6211,9 +6444,11 @@
   "pos": "adjective",
   "ipa": "/ɪkˈsaɪtəd/",
   "meaning_vi": "hào hứng",
+  "meaning_en": "very happy and eager",
   "chunk": "be excited about something",
   "pattern": "be excited about + N / V-ing",
   "meaning_vi_chunk": "háo hức về",
+  "meaning_en_chunk": "to feel eager and happy about something",
   "examples": [
    {
     "en": "The kids are excited about the trip.",
@@ -6268,9 +6503,11 @@
   "pos": "adjective",
   "ipa": "/bɔːrd/",
   "meaning_vi": "chán",
+  "meaning_en": "tired of something dull",
   "chunk": "be bored with something",
   "pattern": "be bored with/of + N",
   "meaning_vi_chunk": "chán (cái gì)",
+  "meaning_en_chunk": "to have lost interest in something",
   "examples": [
    {
     "en": "I'm bored with this TV show.",
@@ -6327,9 +6564,11 @@
   "pos": "adjective",
   "ipa": "/fəˈmɪljər/",
   "meaning_vi": "quen thuộc",
+  "meaning_en": "well known; easy to recognise",
   "chunk": "be familiar with something",
   "pattern": "be familiar with + N",
   "meaning_vi_chunk": "quen thuộc với, biết rõ",
+  "meaning_en_chunk": "to know something well",
   "examples": [
    {
     "en": "Are you familiar with this software?",
@@ -6385,9 +6624,11 @@
   "pos": "adjective",
   "ipa": "/sərˈpraɪzd/",
   "meaning_vi": "ngạc nhiên",
+  "meaning_en": "feeling surprise",
   "chunk": "be surprised at/by something",
   "pattern": "be surprised at/by + N",
   "meaning_vi_chunk": "ngạc nhiên về",
+  "meaning_en_chunk": "to feel surprise because of something",
   "examples": [
    {
     "en": "I was surprised at the price.",
@@ -6442,9 +6683,11 @@
   "pos": "adjective",
   "ipa": "/pliːzd/",
   "meaning_vi": "hài lòng",
+  "meaning_en": "happy",
   "chunk": "be pleased with something",
   "pattern": "be pleased with + N / to V",
   "meaning_vi_chunk": "hài lòng với; vui khi",
+  "meaning_en_chunk": "to be happy with something",
   "examples": [
    {
     "en": "The boss is pleased with our work.",
@@ -6493,9 +6736,11 @@
   "pos": "adjective",
   "ipa": "/ˈsætəˌsfaɪd/",
   "meaning_vi": "hài lòng",
+  "meaning_en": "having what you wanted",
   "chunk": "be satisfied with something",
   "pattern": "be satisfied with + N",
   "meaning_vi_chunk": "thoả mãn, hài lòng với",
+  "meaning_en_chunk": "to feel that something is good enough",
   "examples": [
    {
     "en": "Most customers are satisfied with our service.",
@@ -6549,9 +6794,11 @@
   "pos": "adjective",
   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
   "meaning_vi": "thất vọng",
+  "meaning_en": "sad because of unmet hopes",
   "chunk": "be disappointed with/in something",
   "pattern": "be disappointed with/in/by + N",
   "meaning_vi_chunk": "thất vọng về",
+  "meaning_en_chunk": "to feel sad because something was not as good as you hoped",
   "examples": [
    {
     "en": "I was disappointed with the film.",
@@ -6601,9 +6848,11 @@
   "pos": "adjective",
   "ipa": "/ˈnɜːrvəs/",
   "meaning_vi": "lo lắng, hồi hộp",
+  "meaning_en": "worried and anxious",
   "chunk": "be nervous about something",
   "pattern": "be nervous about + N / V-ing",
   "meaning_vi_chunk": "hồi hộp, lo về",
+  "meaning_en_chunk": "to feel worried before something happens",
   "examples": [
    {
     "en": "I'm nervous about the interview tomorrow.",
@@ -6653,9 +6902,11 @@
   "pos": "adjective",
   "ipa": "/bæd/",
   "meaning_vi": "tệ",
+  "meaning_en": "not good",
   "chunk": "be bad at something/doing something",
   "pattern": "be bad at + N / V-ing",
   "meaning_vi_chunk": "kém (làm gì)",
+  "meaning_en_chunk": "to have little skill in doing something",
   "examples": [
    {
     "en": "I'm really bad at remembering birthdays.",
@@ -6711,9 +6962,11 @@
   "pos": "adjective",
   "ipa": "/kloʊs/",
   "meaning_vi": "gần",
+  "meaning_en": "near",
   "chunk": "be close to something/someone",
   "pattern": "be close to + N",
   "meaning_vi_chunk": "gần (nơi nào); thân với (ai)",
+  "meaning_en_chunk": "to be near a place; to have a strong friendship with someone",
   "examples": [
    {
     "en": "Our hotel is close to the beach.",
@@ -6770,9 +7023,11 @@
   "pos": "adverb",
   "ipa": "/fɑːr/",
   "meaning_vi": "xa",
+  "meaning_en": "at a great distance",
   "chunk": "be far from somewhere",
   "pattern": "be far from + N",
   "meaning_vi_chunk": "xa (nơi nào)",
+  "meaning_en_chunk": "to be a long way from a place",
   "examples": [
    {
     "en": "Is the airport far from here?",
@@ -6829,9 +7084,12 @@
   "pos": "adjective",
   "ipa": "/ˈpɑːpjələr/",
   "meaning_vi": "phổ biến",
+  "meaning_en": "liked by many people",
   "chunk": "be popular with/among people",
   "pattern": "be popular with + người",
+  "pattern_en": "be popular with + people",
   "meaning_vi_chunk": "được ưa chuộng bởi",
+  "meaning_en_chunk": "to be liked by a group of people",
   "examples": [
    {
     "en": "This game is popular with teenagers.",
@@ -6881,9 +7139,12 @@
   "pos": "adjective",
   "ipa": "/ʃʊr/",
   "meaning_vi": "chắc chắn",
+  "meaning_en": "certain",
   "chunk": "be sure about/of something",
   "pattern": "be sure about/of + N / (that) mệnh đề",
+  "pattern_en": "be sure about/of + N / (that) clause",
   "meaning_vi_chunk": "chắc chắn về",
+  "meaning_en_chunk": "to feel certain about something",
   "examples": [
    {
     "en": "Are you sure about the time of the meeting?",
@@ -6933,9 +7194,12 @@
   "pos": "adjective",
   "ipa": "/kaɪnd/",
   "meaning_vi": "tốt bụng",
+  "meaning_en": "friendly and caring",
   "chunk": "be kind/nice to someone",
   "pattern": "be kind/nice to + người",
+  "pattern_en": "be kind/nice to + person",
   "meaning_vi_chunk": "tử tế với ai",
+  "meaning_en_chunk": "to treat someone in a caring way",
   "examples": [
    {
     "en": "Always be kind to animals and old people.",
@@ -6992,9 +7256,11 @@
   "pos": "adjective",
   "ipa": "/ˈjuːsfl/",
   "meaning_vi": "hữu ích",
+  "meaning_en": "helpful",
   "chunk": "be useful for something/doing something",
   "pattern": "be useful for + N / V-ing",
   "meaning_vi_chunk": "có ích cho",
+  "meaning_en_chunk": "to help you do something",
   "examples": [
    {
     "en": "This app is useful for learning words.",
@@ -7044,9 +7310,11 @@
   "pos": "adjective",
   "ipa": "/ˈsuːtəbl/",
   "meaning_vi": "phù hợp",
+  "meaning_en": "right for a purpose",
   "chunk": "be suitable for someone/something",
   "pattern": "be suitable for + N",
   "meaning_vi_chunk": "phù hợp với",
+  "meaning_en_chunk": "to be right for someone or a situation",
   "examples": [
    {
     "en": "This film isn't suitable for children.",
@@ -7102,9 +7370,11 @@
   "pos": "adjective",
   "ipa": "/leɪt/",
   "meaning_vi": "muộn",
+  "meaning_en": "after the expected time",
   "chunk": "be late for something",
   "pattern": "be late for + N",
   "meaning_vi_chunk": "đến muộn (cái gì)",
+  "meaning_en_chunk": "to arrive after something has started",
   "examples": [
    {
     "en": "Hurry up, we're late for the train!",
@@ -7160,9 +7430,11 @@
   "pos": "adjective",
   "ipa": "/ˈkreɪzi/",
   "meaning_vi": "điên, mê",
+  "meaning_en": "mad; very keen",
   "chunk": "be crazy about something",
   "pattern": "be crazy about + N",
   "meaning_vi_chunk": "mê tít (cái gì)",
+  "meaning_en_chunk": "to like something very much",
   "examples": [
    {
     "en": "My son is crazy about dinosaurs.",
@@ -7211,9 +7483,11 @@
   "pos": "adjective",
   "ipa": "/ˈsɪrɪəs/",
   "meaning_vi": "nghiêm túc",
+  "meaning_en": "not joking",
   "chunk": "be serious about something",
   "pattern": "be serious about + N / V-ing",
   "meaning_vi_chunk": "nghiêm túc về / quyết tâm",
+  "meaning_en_chunk": "to really mean to do something",
   "examples": [
    {
     "en": "If you're serious about learning English, practice every day.",
@@ -7262,9 +7536,11 @@
   "pos": "adjective",
   "ipa": "/ˈʌpˌset/",
   "meaning_vi": "buồn bực",
+  "meaning_en": "unhappy and worried",
   "chunk": "be upset about something",
   "pattern": "be upset about/with + N",
   "meaning_vi_chunk": "buồn, bực bội về",
+  "meaning_en_chunk": "to feel unhappy or annoyed about something",
   "examples": [
    {
     "en": "She is upset about losing her phone.",
@@ -7313,9 +7589,11 @@
   "pos": "adjective",
   "ipa": "/kiːn/",
   "meaning_vi": "say mê",
+  "meaning_en": "eager",
   "chunk": "be keen on something/doing something",
   "pattern": "be keen on + N / V-ing",
   "meaning_vi_chunk": "thích, ham (làm gì)",
+  "meaning_en_chunk": "to like something or want to do it",
   "examples": [
    {
     "en": "I'm not very keen on horror films.",
@@ -7371,9 +7649,11 @@
   "pos": "adjective",
   "ipa": "/əˈwer/",
   "meaning_vi": "nhận thức",
+  "meaning_en": "knowing",
   "chunk": "be aware of something",
   "pattern": "be aware of + N / that",
   "meaning_vi_chunk": "biết, nhận thức được",
+  "meaning_en_chunk": "to know that something exists or is happening",
   "examples": [
    {
     "en": "Are you aware of the new rules?",
@@ -7429,9 +7709,11 @@
   "pos": "adjective",
   "ipa": "/ˈdʒeləs/",
   "meaning_vi": "ghen tị",
+  "meaning_en": "wanting what others have",
   "chunk": "be jealous of someone/something",
   "pattern": "be jealous of + N",
   "meaning_vi_chunk": "ghen tị với",
+  "meaning_en_chunk": "to feel unhappy because someone has what you want",
   "examples": [
    {
     "en": "He is jealous of his brother's success.",
@@ -7478,9 +7760,11 @@
   "pos": "adjective",
   "ipa": "/ʃɑːkt/",
   "meaning_vi": "sốc",
+  "meaning_en": "very surprised and upset",
   "chunk": "be shocked by/at something",
   "pattern": "be shocked by/at + N",
   "meaning_vi_chunk": "bị sốc vì",
+  "meaning_en_chunk": "to be very surprised and upset by something",
   "examples": [
    {
     "en": "We were shocked by the news.",
@@ -7528,9 +7812,11 @@
   "pos": "adjective",
   "ipa": "/skerd/",
   "meaning_vi": "sợ",
+  "meaning_en": "frightened",
   "chunk": "be scared of something",
   "pattern": "be scared of + N / V-ing",
   "meaning_vi_chunk": "sợ (cái gì)",
+  "meaning_en_chunk": "to feel afraid of something",
   "examples": [
    {
     "en": "My daughter is scared of spiders.",
@@ -7578,9 +7864,12 @@
   "pos": "noun",
   "ipa": "/ˈriːzən/",
   "meaning_vi": "lý do",
+  "meaning_en": "a cause or explanation",
   "chunk": "the reason for something",
   "pattern": "the reason for + N / why + mệnh đề",
+  "pattern_en": "the reason for + N / why + clause",
   "meaning_vi_chunk": "lý do của",
+  "meaning_en_chunk": "the explanation of why something happened",
   "examples": [
    {
     "en": "What is the reason for the delay?",
@@ -7637,9 +7926,11 @@
   "pos": "noun",
   "ipa": "/ˈɪnˌkriːs/",
   "meaning_vi": "sự tăng",
+  "meaning_en": "a rise",
   "chunk": "an increase in something",
   "pattern": "an increase/decrease in + N",
   "meaning_vi_chunk": "sự tăng / giảm (về cái gì)",
+  "meaning_en_chunk": "a rise or growth in an amount; (a decrease in) a fall",
   "examples": [
    {
     "en": "There has been an increase in prices this year.",
@@ -7698,9 +7989,11 @@
   "pos": "noun",
   "ipa": "/səˈluːʃən/",
   "meaning_vi": "giải pháp",
+  "meaning_en": "an answer to a problem",
   "chunk": "a solution to a problem",
   "pattern": "a solution/answer to + N",
   "meaning_vi_chunk": "giải pháp cho",
+  "meaning_en_chunk": "a way to solve a problem",
   "examples": [
    {
     "en": "We need to find a solution to this problem.",
@@ -7757,9 +8050,11 @@
   "pos": "noun",
   "ipa": "/ɪɡˈzæmpl/",
   "meaning_vi": "ví dụ",
+  "meaning_en": "something that shows a general idea",
   "chunk": "an example of something",
   "pattern": "an example of + N",
   "meaning_vi_chunk": "một ví dụ về",
+  "meaning_en_chunk": "one thing that shows what a group or idea is like",
   "examples": [
    {
     "en": "Can you give me an example of this word?",
@@ -7808,9 +8103,11 @@
   "pos": "noun",
   "ipa": "/kɑːz/",
   "meaning_vi": "nguyên nhân",
+  "meaning_en": "what makes something happen",
   "chunk": "the cause of something",
   "pattern": "the cause of + N",
   "meaning_vi_chunk": "nguyên nhân của",
+  "meaning_en_chunk": "the thing that makes something happen",
   "examples": [
    {
     "en": "Police are looking for the cause of the fire.",
@@ -7860,9 +8157,11 @@
   "pos": "noun",
   "ipa": "/ædˈvaɪs/",
   "meaning_vi": "lời khuyên",
+  "meaning_en": "an opinion about what to do",
   "chunk": "advice on/about something",
   "pattern": "(some) advice on/about + N",
   "meaning_vi_chunk": "lời khuyên về",
+  "meaning_en_chunk": "suggestions about what to do in a situation",
   "examples": [
    {
     "en": "Can you give me some advice on buying a laptop?",
@@ -7920,9 +8219,11 @@
   "pos": "noun",
   "ipa": "/læk/",
   "meaning_vi": "sự thiếu",
+  "meaning_en": "the state of not having enough",
   "chunk": "a lack of something",
   "pattern": "a lack of + N",
   "meaning_vi_chunk": "sự thiếu (cái gì)",
+  "meaning_en_chunk": "not having enough of something",
   "examples": [
    {
     "en": "A lack of sleep makes me tired all day.",
@@ -7972,9 +8273,11 @@
   "pos": "noun",
   "ipa": "/kiː/",
   "meaning_vi": "chìa khoá",
+  "meaning_en": "a tool that opens a lock",
   "chunk": "the key to something",
   "pattern": "the key to + N / V-ing",
   "meaning_vi_chunk": "bí quyết / chìa khoá để",
+  "meaning_en_chunk": "the most important thing for achieving something",
   "examples": [
    {
     "en": "Practice is the key to success.",
@@ -8030,9 +8333,11 @@
   "pos": "noun",
   "ipa": "/ˈækˌses/",
   "meaning_vi": "sự tiếp cận",
+  "meaning_en": "the right or way to enter or use",
   "chunk": "access to something",
   "pattern": "(have) access to + N",
   "meaning_vi_chunk": "quyền / khả năng tiếp cận, sử dụng",
+  "meaning_en_chunk": "the chance or right to use or reach something",
   "examples": [
    {
     "en": "Do you have access to the shared folder?",
@@ -8088,9 +8393,11 @@
   "pos": "noun",
   "ipa": "/tʃæns/",
   "meaning_vi": "cơ hội",
+  "meaning_en": "an opportunity",
   "chunk": "a chance to do something",
   "pattern": "a chance to V / of V-ing",
   "meaning_vi_chunk": "cơ hội (để làm gì)",
+  "meaning_en_chunk": "an opportunity to do something",
   "examples": [
    {
     "en": "I didn't have a chance to say goodbye.",
@@ -8148,9 +8455,11 @@
   "pos": "noun",
   "ipa": "/weɪ/",
   "meaning_vi": "cách",
+  "meaning_en": "a method",
   "chunk": "a way to do something",
   "pattern": "a way to V / of V-ing",
   "meaning_vi_chunk": "cách (để làm gì)",
+  "meaning_en_chunk": "a method of doing something",
   "examples": [
    {
     "en": "Walking is a good way to relax.",
@@ -8200,9 +8509,12 @@
   "pos": "noun",
   "ipa": "/əˈpɪnjən/",
   "meaning_vi": "ý kiến",
+  "meaning_en": "what someone thinks",
   "chunk": "in my opinion",
   "pattern": "in my/your opinion, + mệnh đề",
+  "pattern_en": "in my/your opinion, + clause",
   "meaning_vi_chunk": "theo ý tôi",
+  "meaning_en_chunk": "used to give your own view",
   "examples": [
    {
     "en": "In my opinion, the film was too long.",
@@ -8259,9 +8571,11 @@
   "pos": "noun",
   "ipa": "/ˈɪntrəst/",
   "meaning_vi": "sự quan tâm",
+  "meaning_en": "wanting to know more",
   "chunk": "(have) an interest in something",
   "pattern": "have/show an interest in + N",
   "meaning_vi_chunk": "sự quan tâm đến",
+  "meaning_en_chunk": "a feeling of wanting to know about something",
   "examples": [
    {
     "en": "She has a strong interest in art.",
@@ -8317,9 +8631,12 @@
   "pos": "noun",
   "ipa": "/trɪp/",
   "meaning_vi": "chuyến đi",
+  "meaning_en": "a journey",
   "chunk": "a trip to somewhere",
   "pattern": "a trip/visit to + nơi",
+  "pattern_en": "a trip/visit to + place",
   "meaning_vi_chunk": "chuyến đi (đến nơi nào)",
+  "meaning_en_chunk": "a journey to a place and back",
   "examples": [
    {
     "en": "We're planning a trip to Hue.",
@@ -8375,9 +8692,11 @@
   "pos": "noun",
   "ipa": "/ˈmembər/",
   "meaning_vi": "thành viên",
+  "meaning_en": "a person who belongs to a group",
   "chunk": "a member of something",
   "pattern": "a member of + N",
   "meaning_vi_chunk": "thành viên của",
+  "meaning_en_chunk": "a person who belongs to a group or club",
   "examples": [
    {
     "en": "She is a member of the school choir.",

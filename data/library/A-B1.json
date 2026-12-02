@@ -7,9 +7,11 @@
   "pos": "verb",
   "ipa": "/əˈvɔɪd/",
   "meaning_vi": "tránh",
+  "meaning_en": "to keep away from",
   "chunk": "avoid doing something",
   "pattern": "avoid + V-ing",
   "meaning_vi_chunk": "tránh làm gì",
+  "meaning_en_chunk": "to try not to do something",
   "examples": [
    {
     "en": "I try to avoid eating fast food.",
@@ -65,9 +67,11 @@
   "pos": "verb",
   "ipa": "/səˈdʒest/",
   "meaning_vi": "đề nghị, gợi ý",
+  "meaning_en": "to put forward an idea",
   "chunk": "suggest doing something",
   "pattern": "suggest + V-ing",
   "meaning_vi_chunk": "gợi ý làm gì",
+  "meaning_en_chunk": "to propose doing something",
   "examples": [
    {
     "en": "I suggest taking a taxi.",
@@ -124,9 +128,11 @@
   "pos": "verb",
   "ipa": "/ɪkˈspekt/",
   "meaning_vi": "mong đợi",
+  "meaning_en": "to think something will happen",
   "chunk": "expect someone to do something",
   "pattern": "expect + O + to V",
   "meaning_vi_chunk": "mong / yêu cầu ai làm gì",
+  "meaning_en_chunk": "to believe someone should or will do something",
   "examples": [
    {
     "en": "My parents expect me to get good grades.",
@@ -177,9 +183,11 @@
   "pos": "verb",
   "ipa": "/ˈmænədʒ/",
   "meaning_vi": "xoay xở",
+  "meaning_en": "to control; to handle",
   "chunk": "manage to do something",
   "pattern": "manage + to V",
   "meaning_vi_chunk": "xoay xở / cố làm được gì",
+  "meaning_en_chunk": "to succeed in doing something difficult",
   "examples": [
    {
     "en": "I finally managed to open the jar.",
@@ -236,9 +244,11 @@
   "pos": "verb",
   "ipa": "/rəˈfjuːz/",
   "meaning_vi": "từ chối",
+  "meaning_en": "to say no",
   "chunk": "refuse to do something",
   "pattern": "refuse + to V",
   "meaning_vi_chunk": "từ chối làm gì",
+  "meaning_en_chunk": "to say clearly that you will not do something",
   "examples": [
    {
     "en": "He refused to answer the question.",
@@ -294,9 +304,11 @@
   "pos": "verb",
   "ipa": "/əˈfɔːrd/",
   "meaning_vi": "có đủ khả năng",
+  "meaning_en": "to have enough money or time",
   "chunk": "afford to do something",
   "pattern": "afford + to V",
   "meaning_vi_chunk": "có đủ tiền / khả năng làm gì",
+  "meaning_en_chunk": "to have enough money or ability to do something",
   "examples": [
    {
     "en": "We can't afford to buy a new car.",
@@ -347,9 +359,11 @@
   "pos": "verb",
   "ipa": "/prɪˈtend/",
   "meaning_vi": "giả vờ",
+  "meaning_en": "to act as if",
   "chunk": "pretend to do something",
   "pattern": "pretend + to V",
   "meaning_vi_chunk": "giả vờ làm gì / là gì",
+  "meaning_en_chunk": "to act as if you are doing something when you are not",
   "examples": [
    {
     "en": "He pretended to be asleep.",
@@ -399,9 +413,11 @@
   "pos": "verb",
   "ipa": "/dɪˈzɜːrv/",
   "meaning_vi": "xứng đáng",
+  "meaning_en": "to have earned",
   "chunk": "deserve to do something",
   "pattern": "deserve + to V",
   "meaning_vi_chunk": "xứng đáng được gì",
+  "meaning_en_chunk": "to have earned something because of your actions",
   "examples": [
    {
     "en": "You really deserve to win this time.",
@@ -451,9 +467,11 @@
   "pos": "verb",
   "ipa": "/tend/",
   "meaning_vi": "có xu hướng",
+  "meaning_en": "to usually behave in a way",
   "chunk": "tend to do something",
   "pattern": "tend + to V",
   "meaning_vi_chunk": "có xu hướng / hay (làm gì)",
+  "meaning_en_chunk": "to usually or often do something",
   "examples": [
    {
     "en": "I tend to get up late on weekends.",
@@ -502,9 +520,11 @@
   "pos": "verb",
   "ipa": "/feɪl/",
   "meaning_vi": "thất bại",
+  "meaning_en": "to be unsuccessful",
   "chunk": "fail to do something",
   "pattern": "fail + to V",
   "meaning_vi_chunk": "không làm được (điều cần làm)",
+  "meaning_en_chunk": "to not do something you should or tried to do",
   "examples": [
    {
     "en": "He failed to arrive on time.",
@@ -554,9 +574,11 @@
   "pos": "verb",
   "ipa": "/kənˈsɪdər/",
   "meaning_vi": "cân nhắc",
+  "meaning_en": "to think carefully about",
   "chunk": "consider doing something",
   "pattern": "consider + V-ing",
   "meaning_vi_chunk": "cân nhắc (làm gì)",
+  "meaning_en_chunk": "to think about doing something before deciding",
   "examples": [
    {
     "en": "I'm considering moving to Da Nang.",
@@ -612,9 +634,11 @@
   "pos": "verb",
   "ipa": "/ədˈmɪt/",
   "meaning_vi": "thừa nhận",
+  "meaning_en": "to confess",
   "chunk": "admit doing something",
   "pattern": "admit + V-ing",
   "meaning_vi_chunk": "thừa nhận (đã làm gì)",
+  "meaning_en_chunk": "to agree that you did something, often something wrong",
   "examples": [
    {
     "en": "He admitted breaking the window.",
@@ -665,9 +689,11 @@
   "pos": "verb",
   "ipa": "/dɪˈnaɪ/",
   "meaning_vi": "phủ nhận",
+  "meaning_en": "to say something is not true",
   "chunk": "deny doing something",
   "pattern": "deny + V-ing",
   "meaning_vi_chunk": "phủ nhận (đã làm gì)",
+  "meaning_en_chunk": "to say that you did not do something",
   "examples": [
    {
     "en": "He denied taking the money.",
@@ -723,9 +749,11 @@
   "pos": "verb",
   "ipa": "/ˌɪˈmædʒən/",
   "meaning_vi": "tưởng tượng",
+  "meaning_en": "to form a picture in your mind",
   "chunk": "imagine doing something",
   "pattern": "imagine + V-ing",
   "meaning_vi_chunk": "tưởng tượng (làm gì)",
+  "meaning_en_chunk": "to think about what doing something would be like",
   "examples": [
    {
     "en": "Can you imagine living on the moon?",
@@ -774,9 +802,11 @@
   "pos": "verb",
   "ipa": "/ˈpræktəs/",
   "meaning_vi": "luyện tập",
+  "meaning_en": "to do repeatedly to improve",
   "chunk": "practice doing something",
   "pattern": "practice + V-ing",
   "meaning_vi_chunk": "luyện (làm gì)",
+  "meaning_en_chunk": "to do something again and again to get better at it",
   "examples": [
    {
     "en": "I practice speaking English every day.",
@@ -833,9 +863,11 @@
   "pos": "verb",
   "ipa": "/ˌrekəˈmend/",
   "meaning_vi": "giới thiệu, khuyên",
+  "meaning_en": "to advise",
   "chunk": "recommend doing something",
   "pattern": "recommend + V-ing",
   "meaning_vi_chunk": "khuyên nên (làm gì)",
+  "meaning_en_chunk": "to advise that doing something is a good idea",
   "examples": [
    {
     "en": "I recommend booking your tickets early.",
@@ -891,9 +923,11 @@
   "pos": "verb",
   "ipa": "/help/",
   "meaning_vi": "giúp",
+  "meaning_en": "to assist",
   "chunk": "can't help doing something",
   "pattern": "can't help + V-ing",
   "meaning_vi_chunk": "không nhịn được (làm gì)",
+  "meaning_en_chunk": "to be unable to stop yourself from doing something",
   "examples": [
    {
     "en": "I can't help laughing at his jokes.",
@@ -949,9 +983,11 @@
   "pos": "noun",
   "ipa": "/pɔɪnt/",
   "meaning_vi": "ý, điểm",
+  "meaning_en": "a purpose or reason",
   "chunk": "there is no point in doing something",
   "pattern": "There is no point (in) + V-ing",
   "meaning_vi_chunk": "làm gì cũng vô ích",
+  "meaning_en_chunk": "doing something would be useless",
   "examples": [
    {
     "en": "There's no point in waiting. The shop is closed.",
@@ -1009,9 +1045,11 @@
   "pos": "adverb",
   "ipa": "/ˈræðər/",
   "meaning_vi": "thà, hơn",
+  "meaning_en": "preferably",
   "chunk": "would rather do something (than ...)",
   "pattern": "would rather + V (+ than + V)",
   "meaning_vi_chunk": "thà ... còn hơn; thích ... hơn",
+  "meaning_en_chunk": "to prefer to do one thing more than another",
   "examples": [
    {
     "en": "I'd rather stay home tonight.",
@@ -1067,9 +1105,11 @@
   "pos": "adverb",
   "ipa": "/ˈbetər/",
   "meaning_vi": "tốt hơn",
+  "meaning_en": "more suitable",
   "chunk": "had better do something",
   "pattern": "had better (not) + V",
   "meaning_vi_chunk": "tốt hơn là nên (làm gì)",
+  "meaning_en_chunk": "should do something, or there may be a problem",
   "examples": [
    {
     "en": "You'd better take an umbrella.",
@@ -1127,9 +1167,11 @@
   "pos": "verb",
   "ipa": "/səˈpoʊz/",
   "meaning_vi": "cho là",
+  "meaning_en": "to think something is likely",
   "chunk": "be supposed to do something",
   "pattern": "be supposed to + V",
   "meaning_vi_chunk": "lẽ ra phải / được cho là phải (làm gì)",
+  "meaning_en_chunk": "to be expected or required to do something",
   "examples": [
    {
     "en": "You're supposed to wear a helmet.",
@@ -1185,9 +1227,11 @@
   "pos": "adverb",
   "ipa": "/əˈbaʊt/",
   "meaning_vi": "sắp",
+  "meaning_en": "nearly",
   "chunk": "be about to do something",
   "pattern": "be about to + V",
   "meaning_vi_chunk": "sắp (làm gì) ngay",
+  "meaning_en_chunk": "to be going to do something very soon",
   "examples": [
    {
     "en": "Hurry up! The film is about to start.",
@@ -1236,9 +1280,11 @@
   "pos": "adjective",
   "ipa": "/ˈlaɪkli/",
   "meaning_vi": "có khả năng",
+  "meaning_en": "probable",
   "chunk": "be likely to do something",
   "pattern": "be (un)likely + to V",
   "meaning_vi_chunk": "có khả năng / có lẽ sẽ",
+  "meaning_en_chunk": "to be probably going to do or happen",
   "examples": [
    {
     "en": "It's likely to rain this afternoon.",
@@ -1288,9 +1334,11 @@
   "pos": "verb",
   "ipa": "/juːs/",
   "meaning_vi": "dùng",
+  "meaning_en": "to employ for a purpose",
   "chunk": "get used to doing something",
   "pattern": "get used to + V-ing / N",
   "meaning_vi_chunk": "dần quen với (việc gì)",
+  "meaning_en_chunk": "to slowly become comfortable with something new",
   "examples": [
    {
     "en": "I'm getting used to working from home.",
@@ -1324,6 +1372,7 @@
    {
     "chunk": "used to do something",
     "meaning_vi": "đã từng (thường) làm gì",
+    "meaning_en": "to have done something regularly in the past, but not now",
     "example": {
      "en": "I used to drive to work.",
      "vi": "Tôi từng lái xe đi làm."
@@ -1358,9 +1407,11 @@
   "pos": "verb",
   "ipa": "/enˈkɜːrɪdʒ/",
   "meaning_vi": "khuyến khích",
+  "meaning_en": "to give support and confidence",
   "chunk": "encourage someone to do something",
   "pattern": "encourage + O + to V",
   "meaning_vi_chunk": "khuyến khích ai làm gì",
+  "meaning_en_chunk": "to give someone the confidence to do something",
   "examples": [
    {
     "en": "My teacher encouraged me to join the contest.",
@@ -1409,9 +1460,11 @@
   "pos": "verb",
   "ipa": "/pərˈsweɪd/",
   "meaning_vi": "thuyết phục",
+  "meaning_en": "to convince",
   "chunk": "persuade someone to do something",
   "pattern": "persuade + O + to V",
   "meaning_vi_chunk": "thuyết phục ai làm gì",
+  "meaning_en_chunk": "to make someone agree to do something by giving reasons",
   "examples": [
    {
     "en": "I persuaded my friend to come with me.",
@@ -1460,9 +1513,11 @@
   "pos": "verb",
   "ipa": "/wɔːrn/",
   "meaning_vi": "cảnh báo",
+  "meaning_en": "to tell of a danger",
   "chunk": "warn someone to do something",
   "pattern": "warn + O + to V",
   "meaning_vi_chunk": "dặn / cảnh báo ai (đừng) làm gì",
+  "meaning_en_chunk": "to tell someone to do or not do something because of a risk",
   "examples": [
    {
     "en": "The guide warned us not to swim there.",
@@ -1512,9 +1567,11 @@
   "pos": "verb",
   "ipa": "/fɔːrs/",
   "meaning_vi": "ép buộc",
+  "meaning_en": "to make someone do something",
   "chunk": "force someone to do something",
   "pattern": "force + O + to V",
   "meaning_vi_chunk": "buộc ai phải làm gì",
+  "meaning_en_chunk": "to make someone do something they do not want to do",
   "examples": [
    {
     "en": "The rain forced us to stay inside.",
@@ -1563,9 +1620,11 @@
   "pos": "verb",
   "ipa": "/ˌɪnˈvaɪt/",
   "meaning_vi": "mời",
+  "meaning_en": "to ask someone to come",
   "chunk": "invite someone to do something",
   "pattern": "invite + O + to V",
   "meaning_vi_chunk": "mời ai làm gì",
+  "meaning_en_chunk": "to ask someone politely to do or join something",
   "examples": [
    {
     "en": "They invited us to stay for dinner.",
@@ -1616,9 +1675,11 @@
   "pos": "verb",
   "ipa": "/ædˈvaɪz/",
   "meaning_vi": "khuyên",
+  "meaning_en": "to give an opinion about what to do",
   "chunk": "advise someone to do something",
   "pattern": "advise + O + to V",
   "meaning_vi_chunk": "khuyên ai làm gì",
+  "meaning_en_chunk": "to tell someone what you think they should do",
   "examples": [
    {
     "en": "The doctor advised me to rest for a week.",
@@ -1675,9 +1736,11 @@
   "pos": "verb",
   "ipa": "/tiːtʃ/",
   "meaning_vi": "dạy",
+  "meaning_en": "to give lessons",
   "chunk": "teach someone to do something",
   "pattern": "teach + O + to V",
   "meaning_vi_chunk": "dạy ai (cách) làm gì",
+  "meaning_en_chunk": "to help someone learn how to do something",
   "examples": [
    {
     "en": "My father taught me to swim.",
@@ -1728,9 +1791,11 @@
   "pos": "verb",
   "ipa": "/stɑːp/",
   "meaning_vi": "dừng",
+  "meaning_en": "to end an action",
   "chunk": "stop someone from doing something",
   "pattern": "stop/keep + O + from + V-ing",
   "meaning_vi_chunk": "ngăn ai làm gì",
+  "meaning_en_chunk": "to prevent someone from doing something",
   "examples": [
    {
     "en": "The rain stopped us from going out.",
@@ -1788,9 +1853,11 @@
   "pos": "verb",
   "ipa": "/rɪˈmaɪnd/",
   "meaning_vi": "nhắc",
+  "meaning_en": "to help someone remember",
   "chunk": "remind someone of someone/something",
   "pattern": "remind + O + of + N",
   "meaning_vi_chunk": "làm ai nhớ đến / gợi nhớ",
+  "meaning_en_chunk": "to make someone think of a similar person or thing",
   "examples": [
    {
     "en": "This song reminds me of my school days.",
@@ -1824,6 +1891,7 @@
    {
     "chunk": "remind someone to do something",
     "meaning_vi": "nhắc ai làm gì",
+    "meaning_en": "to tell someone not to forget to do something",
     "example": {
      "en": "Please remind me to buy milk.",
      "vi": "Nhắc tôi mua sữa nhé."
@@ -1849,9 +1917,11 @@
   "pos": "noun",
   "ipa": "/taɪm/",
   "meaning_vi": "thời gian",
+  "meaning_en": "the passing of hours and days",
   "chunk": "it's time to do something",
   "pattern": "It's time (for sb) + to V",
   "meaning_vi_chunk": "đã đến lúc làm gì",
+  "meaning_en_chunk": "the moment has come to do something",
   "examples": [
    {
     "en": "It's time to go home.",
@@ -1901,9 +1971,11 @@
   "pos": "adverb",
   "ipa": "/ˈoʊnli/",
   "meaning_vi": "chỉ",
+  "meaning_en": "just; nothing more",
   "chunk": "not only ... but also ...",
   "pattern": "not only A but also B",
   "meaning_vi_chunk": "không những ... mà còn ...",
+  "meaning_en_chunk": "used to add a second, often stronger, point",
   "examples": [
    {
     "en": "She is not only smart but also very kind.",
@@ -1953,9 +2025,11 @@
   "pos": "adverb",
   "ipa": "/ˈiːðər/",
   "meaning_vi": "hoặc",
+  "meaning_en": "one of two",
   "chunk": "either ... or ...",
   "pattern": "either A or B",
   "meaning_vi_chunk": "hoặc ... hoặc ...",
+  "meaning_en_chunk": "used to give a choice between two things",
   "examples": [
    {
     "en": "You can either call me or send an email.",
@@ -2005,9 +2079,11 @@
   "pos": "adverb",
   "ipa": "/ˈniːðər/",
   "meaning_vi": "không ... cũng không",
+  "meaning_en": "not one or the other",
   "chunk": "neither ... nor ...",
   "pattern": "neither A nor B",
   "meaning_vi_chunk": "không ... mà cũng không ...",
+  "meaning_en_chunk": "not this one and not that one",
   "examples": [
    {
     "en": "Neither my brother nor my sister can swim.",
@@ -2063,9 +2139,12 @@
   "pos": "adverb",
   "ipa": "/suːn/",
   "meaning_vi": "sớm",
+  "meaning_en": "in a short time",
   "chunk": "as soon as ...",
   "pattern": "as soon as + mệnh đề (hiện tại cho tương lai)",
+  "pattern_en": "as soon as + clause (present tense for the future)",
   "meaning_vi_chunk": "ngay khi",
+  "meaning_en_chunk": "immediately when something happens",
   "examples": [
    {
     "en": "Call me as soon as you arrive.",
@@ -2121,9 +2200,11 @@
   "pos": "noun",
   "ipa": "/ˈɔːrdər/",
   "meaning_vi": "thứ tự, mệnh lệnh",
+  "meaning_en": "an arrangement; a command",
   "chunk": "in order to do something",
   "pattern": "in order to + V / so as to + V",
   "meaning_vi_chunk": "để (làm gì)",
+  "meaning_en_chunk": "for the purpose of doing something",
   "examples": [
    {
     "en": "I got up early in order to catch the train.",
@@ -2181,9 +2262,11 @@
   "pos": "adverb",
   "ipa": "/soʊ/",
   "meaning_vi": "vì vậy",
+  "meaning_en": "therefore",
   "chunk": "so that ...",
   "pattern": "so that + S + can/will + V",
   "meaning_vi_chunk": "để mà (ai đó có thể ...)",
+  "meaning_en_chunk": "with the purpose that something can happen",
   "examples": [
    {
     "en": "Speak slowly so that everyone can understand.",
@@ -2233,9 +2316,12 @@
   "pos": "adverb",
   "ipa": "/ðoʊ/",
   "meaning_vi": "mặc dù",
+  "meaning_en": "however",
   "chunk": "even though / although ...",
   "pattern": "even though / although + mệnh đề",
+  "pattern_en": "even though / although + clause",
   "meaning_vi_chunk": "mặc dù",
+  "meaning_en_chunk": "despite the fact that",
   "examples": [
    {
     "en": "Even though it was raining, we went out.",
@@ -2293,9 +2379,11 @@
   "pos": "adverb",
   "ipa": "/ˌɪnˈsted/",
   "meaning_vi": "thay vào đó",
+  "meaning_en": "in place of something",
   "chunk": "instead of doing something",
   "pattern": "instead of + V-ing / N",
   "meaning_vi_chunk": "thay vì (làm gì)",
+  "meaning_en_chunk": "doing one thing in place of another",
   "examples": [
    {
     "en": "Let's walk instead of taking a taxi.",
@@ -2351,9 +2439,11 @@
   "pos": "adverb",
   "ipa": "/wel/",
   "meaning_vi": "tốt",
+  "meaning_en": "in a good way",
   "chunk": "as well as",
   "pattern": "A as well as B",
   "meaning_vi_chunk": "cũng như, cùng với",
+  "meaning_en_chunk": "and also; in addition to",
   "examples": [
    {
     "en": "She speaks French as well as English.",
@@ -2402,9 +2492,12 @@
   "headword": "unless",
   "pos": "phrase",
   "meaning_vi": "trừ khi",
+  "meaning_en": "except if",
   "chunk": "unless ...",
   "pattern": "unless + mệnh đề (= if ... not)",
+  "pattern_en": "unless + clause (= if ... not)",
   "meaning_vi_chunk": "trừ khi, nếu không",
+  "meaning_en_chunk": "if not; except when",
   "examples": [
    {
     "en": "You won't pass unless you study harder.",
@@ -2460,9 +2553,12 @@
   "pos": "adjective",
   "ipa": "/lɔːŋ/",
   "meaning_vi": "dài, lâu",
+  "meaning_en": "lasting a great time",
   "chunk": "as long as ...",
   "pattern": "as long as + mệnh đề",
+  "pattern_en": "as long as + clause",
   "meaning_vi_chunk": "miễn là",
+  "meaning_en_chunk": "only if; on condition that",
   "examples": [
    {
     "en": "You can borrow my bike as long as you're careful.",
@@ -2510,9 +2606,12 @@
   "pos": "adverb",
   "ipa": "/mɔːr/",
   "meaning_vi": "hơn",
+  "meaning_en": "a greater amount",
   "chunk": "the more ..., the more ...",
   "pattern": "The + so sánh hơn ..., the + so sánh hơn ...",
+  "pattern_en": "The + comparative ..., the + comparative ...",
   "meaning_vi_chunk": "càng ... càng ...",
+  "meaning_en_chunk": "when one thing increases, another increases too",
   "examples": [
    {
     "en": "The more you practice, the more you improve.",

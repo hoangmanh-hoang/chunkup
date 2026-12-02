@@ -10,6 +10,7 @@ import type { LookupRequest, LookupResult } from '../src/core/lookup';
 import { DEFAULT_PREFS, type LookupPrefs, PREFS_KEY } from '../src/services/lookup';
 import { ask, type LookupReply, type SaveReply, type ToContent } from '../src/services/messages';
 import { browserTts } from '../src/services/tts';
+import { currentLang, initLangAsync, LANG_KEY } from '../src/ui/lang';
 import { Bubble } from '../src/ui/lookup/Bubble';
 import { type Anchor, selectionContext } from '../src/ui/lookup/selection';
 import { vi } from '../src/ui/strings.vi';
@@ -97,6 +98,11 @@ function Overlay({ onLaunch }: { onLaunch: () => void }) {
 }
 
 async function mountUi(ctx: ContentScriptContext, onLaunch: () => void) {
+  // Ngôn ngữ giao diện nằm ở storage.local (localStorage ở đây là của trang web); đổi ở app thì bong bóng đổi theo
+  await initLangAsync();
+  browser.storage.onChanged.addListener((ch, area) => {
+    if (area === 'local' && LANG_KEY in ch) void initLangAsync();
+  });
   const ui: ShadowRootContentScriptUi<Root> = await createShadowRootUi(ctx, {
     name: 'chunkup-lookup',
     position: 'inline',
@@ -150,7 +156,7 @@ export default defineContentScript({
       const id = ++seq;
       const base = { kind: 'bubble' as const, req: ctxSel.req, anchor: ctxSel.anchor };
       setView(base); // hiện khung ngay, điền dần khi có kết quả
-      const r: LookupReply = await ask({ type: 'LOOKUP', req: ctxSel.req });
+      const r: LookupReply = await ask({ type: 'LOOKUP', req: { ...ctxSel.req, lang: currentLang() } });
       if (id !== seq) return; // đã tra chữ khác
       setView(r.ok ? { ...base, result: r.value } : { ...base, error: r.error });
     }

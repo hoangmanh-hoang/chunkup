@@ -1,5 +1,8 @@
 import { useRef, useState } from 'react';
 import { Owl } from '../../src/ui/components/Owl';
+import { vi } from '../../src/ui/strings.vi';
+
+const m = vi.micSetup;
 
 // Trang xin quyền micro một lần (popup/side panel thường không hiện được hộp thoại xin quyền).
 // Sau khi cấp ở đây, side panel dùng lại quyền của extension để ghi âm khi nhại theo (GĐ 9).
@@ -48,35 +51,27 @@ export function App() {
   return (
     <main className="mx-auto flex min-h-screen max-w-lg flex-col items-center justify-center gap-5 p-6 text-center">
       <Owl size={72} />
-      <h1 className="text-2xl font-bold">Cấp quyền micro cho ChunkUp</h1>
-      <p className="text-muted">
-        Micro dùng để <b>nhại theo</b>: app ghi âm câu bạn nói và so với giọng mẫu. Âm thanh chỉ xử lý trên máy bạn.
-      </p>
+      <h1 className="text-2xl font-bold">{m.title}</h1>
+      <p className="text-muted">{m.intro}</p>
 
       <button type="button" className="btn btn-primary px-8 py-4 text-lg" onClick={ask} disabled={state === 'asking'}>
-        🎙 {state === 'granted' ? 'Thử lại micro' : 'Cấp quyền micro'}
+        🎙 {state === 'granted' ? m.retry : m.ask}
       </button>
 
       {state === 'granted' && (
         <div className="card w-full">
-          <p className="mb-3 font-semibold text-primary">✓ Đã cấp quyền. Nói thử vài từ để xem thanh mức âm:</p>
+          <p className="mb-3 font-semibold text-primary">{m.granted}</p>
           <div className="h-4 w-full overflow-hidden rounded-full bg-gray-100">
             <div
               className="h-full rounded-full bg-primary transition-[width] duration-75"
               style={{ width: `${level * 100}%` }}
             />
           </div>
-          <p className="mt-3 text-sm text-muted">Xong rồi thì có thể đóng tab này.</p>
+          <p className="mt-3 text-sm text-muted">{m.close}</p>
         </div>
       )}
-      {state === 'denied' && (
-        <p className="text-coral">
-          Micro đang bị chặn. Bấm biểu tượng 🔒 trên thanh địa chỉ → cho phép Micro → tải lại trang.
-        </p>
-      )}
-      {state === 'error' && (
-        <p className="text-coral">Không mở được micro (máy chưa có micro hoặc đang bị app khác dùng).</p>
-      )}
+      {state === 'denied' && <p className="text-coral">{m.denied}</p>}
+      {state === 'error' && <p className="text-coral">{m.error}</p>}
     </main>
   );
 }

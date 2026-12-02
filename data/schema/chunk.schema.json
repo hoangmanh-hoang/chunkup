@@ -28,9 +28,12 @@
     "pos": { "enum": ["verb", "noun", "adjective", "adverb", "preposition", "phrase"] },
     "ipa": { "type": "string", "pattern": "^/.+/$", "description": "Chỉ cho headword 1 từ. Nên điền tự động từ CMUdict." },
     "meaning_vi": { "type": "string", "minLength": 1, "description": "Nghĩa tiếng Việt của headword" },
+    "meaning_en": { "type": "string", "minLength": 1, "description": "Định nghĩa tiếng Anh tự viết (chế độ English)" },
     "chunk": { "type": "string", "minLength": 2, "description": "Tầng 2 — dạng gốc của cụm, dùng someone/something" },
     "pattern": { "type": "string", "minLength": 2, "description": "Tầng 3 — khung câu, ví dụ: allow + O + to V" },
     "meaning_vi_chunk": { "type": "string", "minLength": 1 },
+    "meaning_en_chunk": { "type": "string", "minLength": 1 },
+    "pattern_en": { "type": "string", "minLength": 1 },
     "examples": {
       "type": "array",
       "minItems": 3,
@@ -99,6 +102,7 @@
       "properties": {
         "chunk": { "type": "string" },
         "meaning_vi": { "type": "string" },
+        "meaning_en": { "type": "string" },
         "example": { "$ref": "#/$defs/example" },
         "note_vi": { "type": "string" }
       }

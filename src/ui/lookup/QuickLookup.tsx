@@ -4,6 +4,7 @@ import { useMemo, useRef, useState } from 'react';
 import { isLookupable, type LookupRequest, type LookupResult, sentenceAround } from '../../core/lookup';
 import { ask, type LookupReply, type SaveReply } from '../../services/messages';
 import { browserTts } from '../../services/tts';
+import { currentLang } from '../lang';
 import { vi } from '../strings.vi';
 import { Bubble } from './Bubble';
 import './bubble.css';
@@ -31,7 +32,7 @@ export function QuickLookup() {
     setReq(r);
     setResult(undefined);
     setError(undefined);
-    const reply: LookupReply = await ask({ type: 'LOOKUP', req: r });
+    const reply: LookupReply = await ask({ type: 'LOOKUP', req: { ...r, lang: currentLang() } });
     if (reply.ok) setResult(reply.value);
     else setError(reply.error);
   }

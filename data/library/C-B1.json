@@ -7,9 +7,12 @@
   "pos": "noun",
   "ipa": "/ˈiːmeɪl/",
   "meaning_vi": "thư điện tử",
+  "meaning_en": "an electronic message",
   "chunk": "send an email (to someone)",
   "pattern": "send + (sb) + an email / send an email to + người",
+  "pattern_en": "send + (sb) + an email / send an email to + person",
   "meaning_vi_chunk": "gửi email",
+  "meaning_en_chunk": "to send an electronic message to someone",
   "examples": [
    {
     "en": "I'll send you an email with the details.",
@@ -65,9 +68,11 @@
   "pos": "verb",
   "ipa": "/rɪˈplaɪ/",
   "meaning_vi": "trả lời",
+  "meaning_en": "to answer",
   "chunk": "reply to an email/someone",
   "pattern": "reply to + N",
   "meaning_vi_chunk": "trả lời (thư, tin nhắn)",
+  "meaning_en_chunk": "to answer a message or a person",
   "examples": [
    {
     "en": "Please reply to this email by Friday.",
@@ -122,9 +127,11 @@
   "pos": "verb",
   "ipa": "/əˈtend/",
   "meaning_vi": "tham dự",
+  "meaning_en": "to be present at",
   "chunk": "attend a meeting",
   "pattern": "attend + a meeting / a class / a conference",
   "meaning_vi_chunk": "tham dự (cuộc họp, lớp học)",
+  "meaning_en_chunk": "to go to a meeting or class",
   "examples": [
    {
     "en": "All managers must attend the meeting.",
@@ -181,9 +188,11 @@
   "pos": "noun",
   "ipa": "/ˌprezənˈteɪʃən/",
   "meaning_vi": "bài thuyết trình",
+  "meaning_en": "a talk to an audience",
   "chunk": "give a presentation (on something)",
   "pattern": "give/make + a presentation (on/about + N)",
   "meaning_vi_chunk": "thuyết trình",
+  "meaning_en_chunk": "to give a talk about a subject to a group",
   "examples": [
    {
     "en": "I have to give a presentation on Monday.",
@@ -233,9 +242,12 @@
   "pos": "noun",
   "ipa": "/əˈpɔɪntmənt/",
   "meaning_vi": "cuộc hẹn",
+  "meaning_en": "an arranged time to meet",
   "chunk": "make an appointment (with someone)",
   "pattern": "make/book + an appointment (with + người)",
+  "pattern_en": "make/book + an appointment (with + person)",
   "meaning_vi_chunk": "đặt lịch hẹn",
+  "meaning_en_chunk": "to arrange a time to see someone",
   "examples": [
    {
     "en": "I need to make an appointment with the dentist.",
@@ -293,9 +305,11 @@
   "pos": "adverb",
   "ipa": "/ˈoʊvərˌtaɪm/",
   "meaning_vi": "ngoài giờ",
+  "meaning_en": "beyond normal working hours",
   "chunk": "work overtime",
   "pattern": "work overtime / work late",
   "meaning_vi_chunk": "làm thêm giờ",
+  "meaning_en_chunk": "to work more hours than usual",
   "examples": [
    {
     "en": "We had to work overtime to finish the order.",
@@ -343,9 +357,11 @@
   "pos": "adjective",
   "ipa": "/sɪk/",
   "meaning_vi": "ốm",
+  "meaning_en": "ill",
   "chunk": "call in sick",
   "pattern": "call in sick",
   "meaning_vi_chunk": "gọi báo nghỉ ốm",
+  "meaning_en_chunk": "to phone work to say you are too ill to come",
   "examples": [
    {
     "en": "He called in sick this morning.",
@@ -393,9 +409,11 @@
   "pos": "noun",
   "ipa": "/hoʊm/",
   "meaning_vi": "nhà",
+  "meaning_en": "the place where you live",
   "chunk": "work from home",
   "pattern": "work from home / remotely",
   "meaning_vi_chunk": "làm việc ở nhà",
+  "meaning_en_chunk": "to do your job at home instead of at the office",
   "examples": [
    {
     "en": "I work from home on Wednesdays.",
@@ -451,9 +469,11 @@
   "pos": "noun",
   "ipa": "/ˈkɑːnˌtrækt/",
   "meaning_vi": "hợp đồng",
+  "meaning_en": "a formal written agreement",
   "chunk": "sign a contract",
   "pattern": "sign + a contract / a form",
   "meaning_vi_chunk": "ký hợp đồng",
+  "meaning_en_chunk": "to write your name on a formal agreement",
   "examples": [
    {
     "en": "Please read it carefully before you sign the contract.",
@@ -502,9 +522,12 @@
   "pos": "verb",
   "ipa": "/prəˈmoʊt/",
   "meaning_vi": "thăng chức",
+  "meaning_en": "to move to a higher job",
   "chunk": "get promoted",
   "pattern": "get promoted (to + vị trí)",
+  "pattern_en": "get promoted (to + position)",
   "meaning_vi_chunk": "được thăng chức",
+  "meaning_en_chunk": "to be given a higher position at work",
   "examples": [
    {
     "en": "She got promoted to manager last year.",
@@ -553,9 +576,11 @@
   "pos": "noun",
   "ipa": "/ˈbɪznəs/",
   "meaning_vi": "việc kinh doanh",
+  "meaning_en": "a company; buying and selling",
   "chunk": "run a business",
   "pattern": "run + a business / a shop / a company",
   "meaning_vi_chunk": "điều hành (việc kinh doanh)",
+  "meaning_en_chunk": "to manage a company",
   "examples": [
    {
     "en": "My aunt runs a small business from home.",
@@ -605,9 +630,11 @@
   "pos": "noun",
   "ipa": "/tʃɑːrdʒ/",
   "meaning_vi": "phụ trách",
+  "meaning_en": "control or responsibility",
   "chunk": "be in charge of something",
   "pattern": "be in charge of + N / V-ing",
   "meaning_vi_chunk": "phụ trách, chịu trách nhiệm",
+  "meaning_en_chunk": "to have control of and responsibility for something",
   "examples": [
    {
     "en": "Who is in charge of this project?",
@@ -663,9 +690,11 @@
   "pos": "noun",
   "ipa": "/noʊt/",
   "meaning_vi": "ghi chú",
+  "meaning_en": "a short written record",
   "chunk": "take notes",
   "pattern": "take/make + notes",
   "meaning_vi_chunk": "ghi chép",
+  "meaning_en_chunk": "to write down the main points of something",
   "examples": [
    {
     "en": "I always take notes during meetings.",
@@ -722,9 +751,11 @@
   "pos": "noun",
   "ipa": "/hænd/",
   "meaning_vi": "tay",
+  "meaning_en": "the part of the body at the end of the arm",
   "chunk": "hand in something",
   "pattern": "hand in + N / hand + N + in",
   "meaning_vi_chunk": "nộp (bài, đơn)",
+  "meaning_en_chunk": "to give work or a document to a teacher or official",
   "examples": [
    {
     "en": "Please hand in your homework on Monday.",
@@ -782,9 +813,11 @@
   "pos": "verb",
   "ipa": "/ˈkæri/",
   "meaning_vi": "mang",
+  "meaning_en": "to hold and take somewhere",
   "chunk": "carry out (research/a plan)",
   "pattern": "carry out + N / carry + N + out",
   "meaning_vi_chunk": "thực hiện, tiến hành",
+  "meaning_en_chunk": "to do or complete a task, plan or study",
   "examples": [
    {
     "en": "The team carried out a survey of 500 people.",
@@ -835,9 +868,11 @@
   "pos": "noun",
   "ipa": "/kənˈkluːʒən/",
   "meaning_vi": "kết luận",
+  "meaning_en": "a final decision or judgement",
   "chunk": "draw a conclusion (from something)",
   "pattern": "draw/reach + a conclusion (from + N)",
   "meaning_vi_chunk": "rút ra kết luận",
+  "meaning_en_chunk": "to decide what is true from the facts",
   "examples": [
    {
     "en": "Don't draw conclusions too quickly.",
@@ -893,9 +928,11 @@
   "pos": "verb",
   "ipa": "/ˈfoʊkəs/",
   "meaning_vi": "tập trung",
+  "meaning_en": "to give attention to",
   "chunk": "focus on something",
   "pattern": "focus on + N / V-ing",
   "meaning_vi_chunk": "tập trung vào",
+  "meaning_en_chunk": "to give all your attention to something",
   "examples": [
    {
     "en": "Let's focus on the main problem.",
@@ -952,9 +989,12 @@
   "pos": "noun",
   "ipa": "/əˈkɔːrd/",
   "meaning_vi": "sự phù hợp",
+  "meaning_en": "agreement",
   "chunk": "according to someone/something",
   "pattern": "according to + nguồn",
+  "pattern_en": "according to + source",
   "meaning_vi_chunk": "theo (nguồn tin, ai đó)",
+  "meaning_en_chunk": "as said or shown by someone or something",
   "examples": [
    {
     "en": "According to the weather forecast, it will rain.",
@@ -1009,9 +1049,11 @@
   "pos": "noun",
   "ipa": "/hænd/",
   "meaning_vi": "tay",
+  "meaning_en": "the part of the body at the end of the arm",
   "chunk": "on the other hand",
   "pattern": "On the one hand ..., on the other hand ...",
   "meaning_vi_chunk": "mặt khác",
+  "meaning_en_chunk": "used to give an opposite point",
   "examples": [
    {
     "en": "The city is exciting. On the other hand, it's very expensive.",
@@ -1060,9 +1102,12 @@
   "pos": "noun",
   "ipa": "/rɪˈzʌlt/",
   "meaning_vi": "kết quả",
+  "meaning_en": "an outcome",
   "chunk": "as a result (of something)",
   "pattern": "As a result, + mệnh đề / as a result of + N",
+  "pattern_en": "As a result, + clause / as a result of + N",
   "meaning_vi_chunk": "kết quả là, do đó",
+  "meaning_en_chunk": "because of this",
   "examples": [
    {
     "en": "It rained all week. As a result, the match was cancelled.",
@@ -1111,9 +1156,12 @@
   "pos": "noun",
   "ipa": "/əˈdɪʃən/",
   "meaning_vi": "sự thêm vào",
+  "meaning_en": "the act of adding",
   "chunk": "in addition (to something)",
   "pattern": "In addition, + mệnh đề / in addition to + N",
+  "pattern_en": "In addition, + clause / in addition to + N",
   "meaning_vi_chunk": "ngoài ra, thêm vào đó",
+  "meaning_en_chunk": "also; and more",
   "examples": [
    {
     "en": "The hotel has a pool. In addition, breakfast is free.",
@@ -1162,9 +1210,12 @@
   "pos": "noun",
   "ipa": "/ɪɡˈzæmpl/",
   "meaning_vi": "ví dụ",
+  "meaning_en": "something that shows a general idea",
   "chunk": "for example / for instance",
   "pattern": "for example / for instance, + ví dụ",
+  "pattern_en": "for example / for instance, + example",
   "meaning_vi_chunk": "ví dụ (như)",
+  "meaning_en_chunk": "used before giving a specific case",
   "examples": [
    {
     "en": "Many fruits, for example mango and papaya, grow here.",
@@ -1214,9 +1265,11 @@
   "pos": "noun",
   "ipa": "/fækt/",
   "meaning_vi": "sự thật",
+  "meaning_en": "something that is true",
   "chunk": "in fact",
   "pattern": "in fact / actually",
   "meaning_vi_chunk": "thật ra, trên thực tế",
+  "meaning_en_chunk": "used to add something true or surprising",
   "examples": [
    {
     "en": "I thought it was hard. In fact, it was easy.",
@@ -1265,9 +1318,11 @@
   "pos": "noun",
   "ipa": "/ˈerənd/",
   "meaning_vi": "việc vặt",
+  "meaning_en": "a short trip to do a task",
   "chunk": "run errands",
   "pattern": "run (an) errand(s)",
   "meaning_vi_chunk": "chạy việc vặt",
+  "meaning_en_chunk": "to make short trips to buy or do things",
   "examples": [
    {
     "en": "I have to run some errands this morning.",
@@ -1316,9 +1371,11 @@
   "pos": "noun",
   "ipa": "/ˈlɔːndri/",
   "meaning_vi": "đồ giặt",
+  "meaning_en": "clothes that need washing",
   "chunk": "do the laundry",
   "pattern": "do the laundry / the washing",
   "meaning_vi_chunk": "giặt đồ",
+  "meaning_en_chunk": "to wash clothes",
   "examples": [
    {
     "en": "I do the laundry every Sunday.",
@@ -1373,9 +1430,11 @@
   "pos": "noun",
   "ipa": "/bɪl/",
   "meaning_vi": "hoá đơn",
+  "meaning_en": "a statement of money owed",
   "chunk": "pay the bills",
   "pattern": "pay + the bill(s) / the rent",
   "meaning_vi_chunk": "trả hoá đơn / tiền nhà",
+  "meaning_en_chunk": "to pay money for rent, electricity, etc.",
   "examples": [
    {
     "en": "I pay the bills online every month.",
@@ -1432,9 +1491,11 @@
   "pos": "verb",
   "ipa": "/bʊk/",
   "meaning_vi": "đặt",
+  "meaning_en": "to reserve",
   "chunk": "book a table/room",
   "pattern": "book + a table / a room / a ticket",
   "meaning_vi_chunk": "đặt bàn / phòng / vé",
+  "meaning_en_chunk": "to arrange in advance to have a table, room or ticket",
   "examples": [
    {
     "en": "I'd like to book a table for four.",
@@ -1493,9 +1554,11 @@
   "pos": "noun",
   "ipa": "/ˈtræfɪk/",
   "meaning_vi": "giao thông",
+  "meaning_en": "vehicles on the road",
   "chunk": "get stuck in traffic",
   "pattern": "get/be stuck in traffic",
   "meaning_vi_chunk": "bị kẹt xe",
+  "meaning_en_chunk": "to be unable to move because of too many vehicles",
   "examples": [
    {
     "en": "Sorry I'm late, I got stuck in traffic.",
@@ -1544,9 +1607,12 @@
   "pos": "noun",
   "ipa": "/lɪft/",
   "meaning_vi": "việc cho đi nhờ",
+  "meaning_en": "a free ride in a car",
   "chunk": "give someone a lift/ride",
   "pattern": "give + O + a lift/ride (to + nơi)",
+  "pattern_en": "give + O + a lift/ride (to + place)",
   "meaning_vi_chunk": "cho ai đi nhờ xe",
+  "meaning_en_chunk": "to drive someone somewhere",
   "examples": [
    {
     "en": "Can you give me a lift to the station?",
@@ -1596,9 +1662,11 @@
   "pos": "noun",
   "ipa": "/deɪ/",
   "meaning_vi": "ngày",
+  "meaning_en": "a period of 24 hours",
   "chunk": "have/take a day off",
   "pattern": "have/take + a day off",
   "meaning_vi_chunk": "nghỉ một ngày (không làm)",
+  "meaning_en_chunk": "to not go to work for a day",
   "examples": [
    {
     "en": "I'm taking a day off tomorrow.",
@@ -1649,9 +1717,12 @@
   "pos": "verb",
   "ipa": "/kætʃ/",
   "meaning_vi": "bắt",
+  "meaning_en": "to take hold of",
   "chunk": "catch up with someone",
   "pattern": "catch up (with + người / on + việc)",
+  "pattern_en": "catch up (with + person / on + thing)",
   "meaning_vi_chunk": "gặp lại hàn huyên; bắt kịp",
+  "meaning_en_chunk": "to meet someone and share news; to reach someone ahead",
   "examples": [
    {
     "en": "Let's meet for coffee and catch up.",
@@ -1701,9 +1772,12 @@
   "pos": "noun",
   "ipa": "/tʌtʃ/",
   "meaning_vi": "sự liên lạc",
+  "meaning_en": "contact",
   "chunk": "keep in touch (with someone)",
   "pattern": "keep/stay in touch (with + người)",
+  "pattern_en": "keep/stay in touch (with + person)",
   "meaning_vi_chunk": "giữ liên lạc",
+  "meaning_en_chunk": "to keep contacting someone",
   "examples": [
    {
     "en": "Let's keep in touch after the course ends!",
@@ -1761,9 +1835,11 @@
   "pos": "noun",
   "ipa": "/laɪn/",
   "meaning_vi": "hàng",
+  "meaning_en": "a row of people",
   "chunk": "wait in line",
   "pattern": "wait/stand in line (for + N)",
   "meaning_vi_chunk": "xếp hàng (chờ)",
+  "meaning_en_chunk": "to stand in a row waiting for your turn",
   "examples": [
    {
     "en": "We waited in line for an hour.",
@@ -1814,9 +1890,11 @@
   "pos": "noun",
   "ipa": "/tɜːrn/",
   "meaning_vi": "lượt",
+  "meaning_en": "the time when it is your chance",
   "chunk": "take turns (doing something)",
   "pattern": "take turns + V-ing / to V",
   "meaning_vi_chunk": "thay phiên nhau",
+  "meaning_en_chunk": "to do something one after another",
   "examples": [
    {
     "en": "We take turns cooking dinner.",
@@ -1865,9 +1943,11 @@
   "pos": "noun",
   "ipa": "/bed/",
   "meaning_vi": "giường",
+  "meaning_en": "a piece of furniture for sleeping",
   "chunk": "go to bed (early/late)",
   "pattern": "go to bed + early/late",
   "meaning_vi_chunk": "đi ngủ",
+  "meaning_en_chunk": "to lie down in bed to sleep",
   "examples": [
    {
     "en": "I usually go to bed at eleven.",
@@ -1922,9 +2002,11 @@
   "pos": "adjective",
   "ipa": "/əˈsliːp/",
   "meaning_vi": "đang ngủ",
+  "meaning_en": "sleeping",
   "chunk": "fall asleep",
   "pattern": "fall asleep",
   "meaning_vi_chunk": "ngủ thiếp đi",
+  "meaning_en_chunk": "to start sleeping",
   "examples": [
    {
     "en": "I fell asleep on the sofa.",
@@ -1972,9 +2054,11 @@
   "pos": "noun",
   "ipa": "/bed/",
   "meaning_vi": "giường",
+  "meaning_en": "a piece of furniture for sleeping",
   "chunk": "make the bed",
   "pattern": "make + the/your bed",
   "meaning_vi_chunk": "dọn giường",
+  "meaning_en_chunk": "to tidy the sheets and covers on a bed",
   "examples": [
    {
     "en": "I make my bed every morning.",
@@ -2022,9 +2106,12 @@
   "pos": "noun",
   "ipa": "/əˈlɑːrm/",
   "meaning_vi": "báo thức",
+  "meaning_en": "a clock that makes a sound to wake you",
   "chunk": "set the alarm (for a time)",
   "pattern": "set + the/an alarm (for + giờ)",
+  "pattern_en": "set + the/an alarm (for + time)",
   "meaning_vi_chunk": "đặt báo thức",
+  "meaning_en_chunk": "to make an alarm ring at a certain time",
   "examples": [
    {
     "en": "I set the alarm for six thirty.",
@@ -2072,9 +2159,11 @@
   "pos": "verb",
   "ipa": "/tʃɑːrdʒ/",
   "meaning_vi": "sạc, tính phí",
+  "meaning_en": "to fill with electricity; to ask a price",
   "chunk": "charge a phone",
   "pattern": "charge + the phone / the battery",
   "meaning_vi_chunk": "sạc (điện thoại)",
+  "meaning_en_chunk": "to put electricity into a phone battery",
   "examples": [
    {
     "en": "Can I charge my phone here?",
@@ -2125,9 +2214,11 @@
   "pos": "noun",
   "ipa": "/ˈherˌkʌt/",
   "meaning_vi": "việc cắt tóc",
+  "meaning_en": "the act of cutting hair",
   "chunk": "have/get a haircut",
   "pattern": "have/get + a haircut",
   "meaning_vi_chunk": "đi cắt tóc",
+  "meaning_en_chunk": "to have your hair cut",
   "examples": [
    {
     "en": "I need to get a haircut.",
@@ -2183,9 +2274,11 @@
   "pos": "noun",
   "ipa": "/weɪ/",
   "meaning_vi": "đường",
+  "meaning_en": "a route",
   "chunk": "lose your way",
   "pattern": "lose one's way",
   "meaning_vi_chunk": "bị lạc đường",
+  "meaning_en_chunk": "to become lost",
   "examples": [
    {
     "en": "We lost our way in the forest.",
@@ -2234,9 +2327,12 @@
   "pos": "noun",
   "ipa": "/dərˈekʃən/",
   "meaning_vi": "phương hướng",
+  "meaning_en": "instructions on how to get somewhere",
   "chunk": "ask for directions",
   "pattern": "ask (sb) for directions (to + nơi)",
+  "pattern_en": "ask (sb) for directions (to + place)",
   "meaning_vi_chunk": "hỏi đường",
+  "meaning_en_chunk": "to ask someone how to get to a place",
   "examples": [
    {
     "en": "Let's ask for directions at the hotel.",
@@ -2292,9 +2388,11 @@
   "pos": "noun",
   "ipa": "/ˈmʌni/",
   "meaning_vi": "tiền",
+  "meaning_en": "what you use to buy things",
   "chunk": "change money",
   "pattern": "change/exchange + money",
   "meaning_vi_chunk": "đổi tiền",
+  "meaning_en_chunk": "to exchange money for another currency",
   "examples": [
    {
     "en": "Where can I change money near here?",
@@ -2343,9 +2441,11 @@
   "pos": "noun",
   "ipa": "/ˈsaɪtˈsiːɪŋ/",
   "meaning_vi": "việc tham quan",
+  "meaning_en": "visiting interesting places",
   "chunk": "go sightseeing",
   "pattern": "go sightseeing",
   "meaning_vi_chunk": "đi tham quan",
+  "meaning_en_chunk": "to visit famous places as a tourist",
   "examples": [
    {
     "en": "We went sightseeing in Hanoi.",

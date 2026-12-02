@@ -1,9 +1,11 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { chunkMeaning } from '../../../src/core/lang';
 import { countByStatus, filterLibrary, type LibraryItem, type LibraryQuery } from '../../../src/core/library/filter';
 import { LEVEL_ICON } from '../../../src/core/session/summary';
 import type { Level, Pack, Topic } from '../../../src/core/types';
 import { settingsRepo } from '../../../src/data/repositories';
 import { sessionService } from '../../../src/data/sessionService';
+import { currentLang } from '../../../src/ui/lang';
 import { vi } from '../../../src/ui/strings.vi';
 
 const t = vi.library;
@@ -163,7 +165,7 @@ export function Library() {
                     {it.chunk.chunk}
                   </a>
                 </h3>
-                <p className="text-sm text-muted">{it.chunk.meaning_vi_chunk}</p>
+                <p className="text-sm text-muted">{chunkMeaning(it.chunk, currentLang())}</p>
               </div>
               {it.status !== 'learning' && (
                 <button

@@ -11,6 +11,7 @@ const keyOf = (s: string) => s.trim().toLowerCase().replace(/\s+/g, ' ');
 export interface SaveFromWeb {
   chunk: string;
   meaningVi: string;
+  meaningEn?: string;
   sentence: string;
   url: string;
   title: string;
@@ -57,6 +58,7 @@ export const makeLookupLocal = (db: ChunkUpDB) => {
               chunk: chunk.chunk,
               pattern: chunk.pattern,
               meaningVi: chunk.meaning_vi_chunk,
+              ...(chunk.meaning_en_chunk ? { meaningEn: chunk.meaning_en_chunk } : {}),
               level: chunk.level,
             },
           }
@@ -73,6 +75,7 @@ export const makeLookupLocal = (db: ChunkUpDB) => {
         {
           chunk: input.chunk,
           meaningVi: input.meaningVi,
+          ...(input.meaningEn ? { meaningEn: input.meaningEn } : {}),
           sentence: input.sentence,
           ...(input.libraryId ? { libraryId: input.libraryId } : {}),
           source: { url: input.url, title: input.title, sentence: input.sentence },

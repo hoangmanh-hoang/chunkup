@@ -1,5 +1,6 @@
-// Toàn bộ chữ hiển thị trên giao diện (tiếng Việt) gom về một chỗ để dễ sửa, dễ thống nhất.
-export const vi = {
+// Toàn bộ chữ hiển thị trên giao diện gom về một chỗ để dễ sửa, dễ thống nhất.
+// Bản gốc tiếng Việt ở đây; bản tiếng Anh ở strings.en.ts (cùng hình dạng, TypeScript bắt thiếu/thừa khoá).
+const viStrings = {
   appName: 'ChunkUp',
   tagline: 'Học theo cụm · nhớ như in',
   greeting(hour: number): string {
@@ -185,6 +186,46 @@ export const vi = {
     testBtn: 'Thử: nhắc sau 2 phút',
     testSet: 'Đã hẹn thông báo thử sau 2 phút.',
   },
+  variationLabel: {
+    'phủ định': 'phủ định',
+    'quá khứ': 'quá khứ',
+    'tương lai': 'tương lai',
+    'câu hỏi': 'câu hỏi',
+    'bị động': 'bị động',
+    'chủ ngữ khác': 'chủ ngữ khác',
+    'hiện tại hoàn thành': 'hiện tại hoàn thành',
+    'rút gọn': 'rút gọn',
+  } as Record<string, string>,
+  language: {
+    title: 'Ngôn ngữ / Language',
+    intro:
+      'Tiếng Việt: giao diện và nghĩa bằng tiếng Việt. English: mọi chữ trên giao diện, nghĩa của cụm và từ tra đều bằng tiếng Anh, không còn chữ Việt nào.',
+    vi: 'Tiếng Việt',
+    en: 'English',
+  },
+  contextSave: 'Lưu vào ChunkUp: "%s"',
+  micSetup: {
+    title: 'Cấp quyền micro cho ChunkUp',
+    intro: 'Micro dùng để nhại theo: app ghi âm câu bạn nói và so với giọng mẫu. Âm thanh chỉ xử lý trên máy bạn.',
+    ask: 'Cấp quyền micro',
+    retry: 'Thử lại micro',
+    granted: '✓ Đã cấp quyền. Nói thử vài từ để xem thanh mức âm:',
+    close: 'Xong rồi thì có thể đóng tab này.',
+    denied: 'Micro đang bị chặn. Bấm biểu tượng 🔒 trên thanh địa chỉ → cho phép Micro → tải lại trang.',
+    error: 'Không mở được micro (máy chưa có micro hoặc đang bị app khác dùng).',
+  },
+  quickReview: { title: '⚡ Ôn nhanh', intro: 'Phiên ôn 5–10 phút ngay cạnh trang đang đọc.' },
+  dueToday: 'đến hạn hôm nay',
+  chartLabels: { heat: 'lịch nhiệt', goal: 'mục tiêu ngày', day: 'ngày', minutes: 'phút' },
+  tuningRows: {
+    'FSRS-6 mặc định': 'FSRS-6 mặc định',
+    'FSRS-6 tối ưu': 'FSRS-6 tối ưu',
+    'FSRS-7 mặc định': 'FSRS-7 mặc định',
+  } as Record<string, string>,
+  mascotNames: { owl: 'Cú', fox: 'Cáo', cat: 'Mèo', panda: 'Gấu trúc', penguin: 'Chim cánh cụt', bunny: 'Thỏ' },
+  showDataTable: 'Xem bảng số liệu',
+  waveform: 'dạng sóng',
+  youSaid: (s: string) => `bạn: ${s}`,
   home: {
     loading: 'Đang xem hôm nay có gì…',
     plan: (due: number, fresh: number, min: number) =>
@@ -579,3 +620,44 @@ export const vi = {
     realEmpty: 'Chưa có thẻ nào được ôn, nên chưa có dự báo từ dữ liệu thật (sẽ có từ GĐ 4).',
   },
 } as const;
+
+/** Kiểu chung cho mọi ngôn ngữ: giữ hình dạng của bản tiếng Việt nhưng nới chữ cụ thể thành string */
+type Widen<T> = T extends string
+  ? string
+  : T extends (...a: infer A) => infer R
+    ? (...a: A) => Widen<R>
+    : T extends readonly unknown[]
+      ? { readonly [K in keyof T]: Widen<T[K]> }
+      : { readonly [K in keyof T]: Widen<T[K]> };
+export type Strings = Widen<typeof viStrings>;
+export const viText: Strings = viStrings;
+
+let current: Strings = viStrings;
+/** Đổi bộ chữ đang dùng (gọi trước khi vẽ giao diện; xem src/ui/lang.ts) */
+export function setStrings(s: Strings): void {
+  current = s;
+}
+
+/**
+ * `vi` là "cửa sổ" nhìn vào bộ chữ đang dùng, không phải bản tiếng Việt cố định:
+ * nhiều file viết `const t = vi.sync` ngay khi nạp module (trước khi biết ngôn ngữ),
+ * nên mỗi lần truy cập đều đi qua Proxy và tra theo đường dẫn trên bộ chữ hiện tại.
+ * Giữ tên `vi` để không phải sửa ~30 file đang dùng.
+ */
+function view(path: readonly PropertyKey[]): unknown {
+  const resolve = () => path.reduce<unknown>((o, k) => (o as Record<PropertyKey, unknown>)[k], current);
+  return new Proxy(Array.isArray(resolve()) ? [] : {}, {
+    get(_t, k) {
+      const v = (resolve() as Record<PropertyKey, unknown>)[k];
+      return v !== null && typeof v === 'object' ? view([...path, k]) : v;
+    },
+    has: (_t, k) => k in (resolve() as object),
+    ownKeys: () => Reflect.ownKeys(resolve() as object),
+    getOwnPropertyDescriptor: (_t, k) => {
+      const d = Reflect.getOwnPropertyDescriptor(resolve() as object, k);
+      // 'length' của mảng không cấu hình được: Proxy bắt buộc trả đúng như vậy
+      return d ? { ...d, configurable: k !== 'length' } : undefined;
+    },
+  });
+}
+export const vi = view([]) as Strings;

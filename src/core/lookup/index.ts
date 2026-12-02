@@ -25,12 +25,14 @@ export interface LookupRequest {
   /** Vị trí phần bôi đen trong câu */
   selStart: number;
   selEnd: number;
+  /** 'en' = chế độ English: không dịch sang tiếng Việt, chỉ định nghĩa tiếng Anh */
+  lang?: 'vi' | 'en';
 }
 
 export interface LookupResult extends LookupRequest, LookupRemote {
   suggestions: Suggestion[];
   /** Cụm thư viện khớp tốt nhất (nếu có): nghĩa, khung, cấp */
-  library?: { id: string; chunk: string; pattern: string; meaningVi: string; level: string };
+  library?: { id: string; chunk: string; pattern: string; meaningVi: string; meaningEn?: string; level: string };
   /** Các cụm (chữ thường) đã có trong sổ tay — nút Lưu đổi thành "✓ Đã lưu" */
   savedChunks: string[];
   voice: VoiceSettings;

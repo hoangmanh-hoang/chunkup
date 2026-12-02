@@ -1,6 +1,7 @@
 // Bộ linh vật của ChunkUp — tự vẽ bằng SVG, cùng một phong cách (khối tròn, mắt to), không dùng hình của app khác.
 // Mắt có class "mascot-eye" để CSS cho chớp mắt; cả con có thể nhún nhảy bằng class "mascot-bob".
 import type { ReactNode } from 'react';
+import { vi } from '../strings.vi';
 
 export const MASCOTS = ['owl', 'fox', 'cat', 'panda', 'penguin', 'bunny'] as const;
 export type MascotKind = (typeof MASCOTS)[number];
@@ -112,14 +113,8 @@ const FACES: Record<MascotKind, ReactNode> = {
   ),
 };
 
-export const MASCOT_NAMES: Record<MascotKind, string> = {
-  owl: 'Cú',
-  fox: 'Cáo',
-  cat: 'Mèo',
-  panda: 'Gấu trúc',
-  penguin: 'Chim cánh cụt',
-  bunny: 'Thỏ',
-};
+/** Tên linh vật theo ngôn ngữ giao diện (đọc qua proxy nên đổi ngôn ngữ là đổi theo) */
+export const MASCOT_NAMES: Record<MascotKind, string> = vi.mascotNames;
 
 export function Mascot({ kind = 'owl', size = 48, className }: Props) {
   const [a, b] = BG[kind];

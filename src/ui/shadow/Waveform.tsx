@@ -1,3 +1,4 @@
+import { vi } from '../strings.vi';
 /** Dạng sóng từ mảng đỉnh âm lượng 0..1 (vẽ bằng SVG, chồng 2 sóng nếu có `compare`) */
 export function Waveform({
   peaks,
@@ -32,7 +33,7 @@ export function Waveform({
       viewBox={`0 0 ${W} ${height}`}
       className="h-14 w-full"
       role="img"
-      aria-label="dạng sóng"
+      aria-label={vi.waveform}
       data-testid="waveform"
     >
       {compare && bars(compare, 'fill-gray-300')}

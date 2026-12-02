@@ -706,7 +706,7 @@ function Feedback({
           <p className="mb-1 text-muted">{t.variations}</p>
           {variationsToShow(turn.content).map((x) => (
             <p key={x.en}>
-              <span className="chip mr-2">{x.label}</span>
+              <span className="chip mr-2">{vi.variationLabel[x.label] ?? x.label}</span>
               <button type="button" className="mr-1" onClick={() => void speak(x.en)} aria-label={t.listen}>
                 🔊
               </button>

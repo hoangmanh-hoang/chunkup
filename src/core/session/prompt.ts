@@ -1,6 +1,7 @@
 // Dựng câu hỏi cho 3 loại thẻ (docs/03 mục 2.1, docs/07 mục 3.2) và chấm câu trả lời. Hàm thuần.
 import { findMatch, parsePattern, tokenToWord } from '../chunks/match';
 import { gradeCloze, gradeProduce, type Verdict } from '../grading';
+import { chunkMeaning, chunkPattern, type Lang, noteMeaning } from '../lang';
 import type { Example, Facet, LibraryChunk, Note, Topic, Variation } from '../types';
 
 /** Nội dung học của một mục — gộp từ note và (nếu có) cụm thư viện gốc */
@@ -40,13 +41,17 @@ export function derivePatterns(chunk: string): string[] {
   }
 }
 
-export function contentFromLibrary(c: LibraryChunk): StudyContent {
+/** Chế độ English: bỏ câu dịch tiếng Việt (giữ khoá `vi` rỗng để kiểu dữ liệu không đổi) */
+const stripVi = <T extends { vi: string }>(x: T, lang: Lang): T => (lang === 'en' ? { ...x, vi: '' } : x);
+
+/** `meaningVi` = nghĩa hiển thị theo ngôn ngữ đang học (tên giữ nguyên để không phải đổi khắp nơi) */
+export function contentFromLibrary(c: LibraryChunk, lang: Lang = 'vi'): StudyContent {
   return {
     chunk: c.chunk,
-    meaningVi: c.meaning_vi_chunk,
-    pattern: c.pattern,
-    examples: c.examples.map((e) => ({ ...e, origin: 'library' })),
-    variations: c.variations,
+    meaningVi: chunkMeaning(c, lang),
+    pattern: chunkPattern(c, lang),
+    examples: c.examples.map((e) => stripVi({ ...e, origin: 'library' as const }, lang)),
+    variations: c.variations.map((v) => stripVi(v, lang)),
     match: c.match,
     topics: c.topics,
     level: c.level,
@@ -54,10 +59,10 @@ export function contentFromLibrary(c: LibraryChunk): StudyContent {
 }
 
 /** Note sổ tay (có thể kèm cụm thư viện gốc): câu của người dùng đứng trước câu thư viện */
-export function contentFromNote(note: Note, lib?: LibraryChunk): StudyContent {
-  const base = lib ? contentFromLibrary(lib) : undefined;
+export function contentFromNote(note: Note, lib?: LibraryChunk, lang: Lang = 'vi'): StudyContent {
+  const base = lib ? contentFromLibrary(lib, lang) : undefined;
   const seen = new Set<string>();
-  const examples = [...note.examples, ...(base?.examples ?? [])].filter((e) => {
+  const examples = [...note.examples.map((e) => stripVi(e, lang)), ...(base?.examples ?? [])].filter((e) => {
     const k = e.en.trim().toLowerCase();
     if (seen.has(k)) return false;
     seen.add(k);
@@ -65,7 +70,7 @@ export function contentFromNote(note: Note, lib?: LibraryChunk): StudyContent {
   });
   return {
     chunk: note.chunk,
-    meaningVi: note.meaningVi || base?.meaningVi || '',
+    meaningVi: noteMeaning(note, lib, lang),
     pattern: note.pattern ?? base?.pattern,
     examples,
     variations: base?.variations ?? [],
@@ -199,7 +204,8 @@ export function buildPrompt({ facet, content, lastExampleIdx, distractorPool, rn
     return {
       facet: 'produce',
       exampleIdx,
-      vi: ex?.vi ?? content.meaningVi,
+      // Không có câu dịch (chế độ English, hoặc câu tự lưu chưa dịch) thì đề bài là nghĩa của cụm
+      vi: ex?.vi || content.meaningVi,
       pattern: content.pattern,
       chunk: content.chunk,
       models: content.examples.map((e) => e.en),

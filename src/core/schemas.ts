@@ -47,9 +47,14 @@ export const libraryChunkSchema = z.strictObject({
     .regex(/^\/.+\/$/)
     .optional(),
   meaning_vi: z.string().min(1),
+  // Định nghĩa tiếng Anh tự viết cho chế độ English (tools/dien_nghia_en.py)
+  meaning_en: z.string().min(1).optional(),
   chunk: z.string().min(2),
   pattern: z.string().min(2),
   meaning_vi_chunk: z.string().min(1),
+  meaning_en_chunk: z.string().min(1).optional(),
+  /** Khung câu bản tiếng Anh, chỉ có khi `pattern` chứa ghi chú tiếng Việt */
+  pattern_en: z.string().min(1).optional(),
   examples: z.array(libraryExampleSchema).min(3),
   variations: z
     .array(
@@ -74,6 +79,7 @@ export const libraryChunkSchema = z.strictObject({
       z.strictObject({
         chunk: z.string(),
         meaning_vi: z.string(),
+        meaning_en: z.string().optional(),
         example: libraryExampleSchema,
         note_vi: z.string().optional(),
       }),
@@ -113,6 +119,8 @@ export const noteSchema = z
     chunk: z.string().min(1),
     pattern: z.string().optional(),
     meaningVi: z.string(),
+    // Nghĩa tiếng Anh (lưu khi đang ở chế độ English); không có thì dùng của thư viện
+    meaningEn: z.string().optional(),
     examples: z.array(exampleSchema),
     source: z.strictObject({ url: z.string(), title: z.string(), sentence: z.string() }).optional(),
     tags: z.array(z.string()),

@@ -43,7 +43,7 @@ export function App() {
       </header>
 
       <div className="card flex items-center justify-between !p-4">
-        <span className="text-sm text-muted">⏰ {vi.stats.due} hôm nay</span>
+        <span className="text-sm text-muted">⏰ {vi.dueToday}</span>
         <span className="text-2xl font-bold text-sun">0</span>
       </div>
 

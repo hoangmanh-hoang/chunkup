@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { LookupRequest, LookupResult } from '../../core/lookup';
 import type { SaveFromWeb } from '../../data/lookup';
 import type { SaveReply } from '../../services/messages';
+import { isEnglish } from '../lang';
 import { vi } from '../strings.vi';
 
 const t = vi.lookup;
@@ -31,16 +32,24 @@ export function Bubble({ req, result, error, page, onClose, save, speak, openNot
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState('');
 
+  // Chế độ English: không hiện bản dịch tiếng Việt nào; nghĩa = định nghĩa tiếng Anh
+  const en = isEnglish();
+  const libMeaning = (l?: LookupResult['library']) => (l ? (en ? (l.meaningEn ?? '') : l.meaningVi) : '');
+  const translations = en ? [] : (result?.meaningVi ?? []);
+  const sentenceTr = en ? '' : (result?.sentenceVi ?? '');
+  const fallbackMeaning = (r: LookupResult) => (en ? (r.senses[0]?.defEn ?? '') : (r.meaningVi[0] ?? ''));
+
   const suggestions = result?.suggestions ?? [];
   const current = suggestions[pick];
 
   // Có kết quả thì điền sẵn cụm gợi ý đầu tiên + nghĩa (thư viện trước, rồi bản dịch)
+  // biome-ignore lint/correctness/useExhaustiveDependencies: chỉ điền lại khi có kết quả mới
   useEffect(() => {
     if (!result) return;
     const first = result.suggestions[0];
     setPick(0);
     setChunk(first?.chunk ?? result.text);
-    setMeaning(first?.libraryId && result.library ? result.library.meaningVi : (result.meaningVi[0] ?? ''));
+    setMeaning(first?.libraryId && result.library ? libMeaning(result.library) : fallbackMeaning(result));
   }, [result]);
 
   const choose = (i: number) => {
@@ -48,9 +57,9 @@ export function Bubble({ req, result, error, page, onClose, save, speak, openNot
     if (!s) return;
     setPick(i);
     setChunk(s.chunk);
-    if (s.libraryId && result?.library?.id === s.libraryId) setMeaning(result.library.meaningVi);
-    else if (!s.libraryId && result?.library && meaning === result.library.meaningVi)
-      setMeaning(result.meaningVi[0] ?? '');
+    if (s.libraryId && result?.library?.id === s.libraryId) setMeaning(libMeaning(result.library));
+    else if (!s.libraryId && result?.library && meaning === libMeaning(result.library))
+      setMeaning(fallbackMeaning(result));
   };
 
   const isSaved = (c: string) => saved.includes(keyOf(c)) || (result?.savedChunks ?? []).includes(keyOf(c));
@@ -62,7 +71,9 @@ export function Bubble({ req, result, error, page, onClose, save, speak, openNot
     setMsg('');
     const r = await save({
       chunk: c,
-      meaningVi: which === 'chunk' ? meaning.trim() : (result?.sentenceVi ?? ''),
+      ...(en
+        ? { meaningVi: '', meaningEn: which === 'chunk' ? meaning.trim() : '' }
+        : { meaningVi: which === 'chunk' ? meaning.trim() : sentenceTr }),
       sentence: req.sentence,
       url: page.url,
       title: page.title,
@@ -112,14 +123,14 @@ export function Bubble({ req, result, error, page, onClose, save, speak, openNot
       {result && (
         <>
           <div className="cu-section" data-testid="cu-meaning">
-            {result.meaningVi.length > 0 && <div className="cu-vi">{result.meaningVi.join(', ')}</div>}
+            {translations.length > 0 && <div className="cu-vi">{translations.join(', ')}</div>}
             {result.senses.map((s) => (
               <div key={`${s.pos}-${s.defEn}`} className="cu-def">
                 {s.pos && <i>({s.pos}) </i>}
                 {s.defEn}
               </div>
             ))}
-            {result.meaningVi.length === 0 && result.senses.length === 0 && !result.library && (
+            {translations.length === 0 && result.senses.length === 0 && !result.library && (
               <div className="cu-muted">{single ? t.noTranslation : t.noDefinition}</div>
             )}
           </div>
@@ -138,7 +149,7 @@ export function Bubble({ req, result, error, page, onClose, save, speak, openNot
                   🔊
                 </button>
               </div>
-              {result.sentenceVi && <div className="cu-vi-sm">→ {result.sentenceVi}</div>}
+              {sentenceTr && <div className="cu-vi-sm">→ {sentenceTr}</div>}
             </div>
           )}
 

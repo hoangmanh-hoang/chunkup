@@ -10,6 +10,7 @@ import { todayStatus } from '../src/data/stats';
 import { type KV, makeRemoteLookup } from '../src/services/lookup';
 import { readPrefs } from '../src/services/lookupPrefs';
 import { type Reply, SHADOW_PENDING_KEY, type ToBackground, type ToContent } from '../src/services/messages';
+import { initLangAsync, LANG_KEY } from '../src/ui/lang';
 import { vi } from '../src/ui/strings.vi';
 
 // Service worker (chạy nền). Không có DOM, không phát âm thanh được (docs/02, CLAUDE.md "Bẫy đã biết").
@@ -110,12 +111,17 @@ export default defineBackground(() => {
     return true;
   });
 
-  browser.runtime.onInstalled.addListener(() => {
-    browser.contextMenus.create({
-      id: 'chunkup-save',
-      title: 'Lưu vào ChunkUp: "%s"',
-      contexts: ['selection'],
-    });
+  // Chữ của menu chuột phải và thông báo theo ngôn ngữ giao diện; đổi ngôn ngữ thì cập nhật ngay
+  void initLangAsync();
+  browser.runtime.onInstalled.addListener(async () => {
+    await initLangAsync();
+    browser.contextMenus.create({ id: 'chunkup-save', title: vi.contextSave, contexts: ['selection'] });
+  });
+  browser.storage.onChanged.addListener((ch, area) => {
+    if (area !== 'local' || !(LANG_KEY in ch)) return;
+    void initLangAsync().then(() =>
+      browser.contextMenus.update('chunkup-save', { title: vi.contextSave }).catch(() => {}),
+    );
   });
 
   // Chuột phải → lưu thẳng, không mở bong bóng. Hỏi content script câu chứa phần bôi đen;

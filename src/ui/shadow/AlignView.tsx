@@ -1,4 +1,5 @@
 import type { Op } from '../../core/shadow';
+import { vi } from '../strings.vi';
 
 /** Câu mẫu tô màu theo kết quả so khớp (docs/05 mục 6) */
 export function AlignView({ ops }: { ops: readonly Op[] }) {
@@ -18,7 +19,7 @@ export function AlignView({ ops }: { ops: readonly Op[] }) {
               key={k}
               className="mr-1 rounded bg-amber-100 px-1 text-amber-800"
               data-kind="near"
-              title={`bạn: ${o.hyp}`}
+              title={vi.youSaid(o.hyp ?? '')}
             >
               {o.ref} <small>({o.hyp})</small>
             </span>

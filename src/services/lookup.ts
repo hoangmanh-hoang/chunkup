@@ -81,7 +81,8 @@ export interface LookupDeps {
 export function makeRemoteLookup(deps: LookupDeps) {
   return async function remote(req: LookupRequest, now: Date): Promise<LookupRemote & { fromCache: boolean }> {
     const prefs = await deps.prefs();
-    const useAzure = (await deps.translator()) === 'azure' && prefs.azureKey.trim() !== '';
+    // Chế độ English: không gửi chữ đi dịch sang tiếng Việt (khoá cache 'free' không chứa bản dịch)
+    const useAzure = req.lang !== 'en' && (await deps.translator()) === 'azure' && prefs.azureKey.trim() !== '';
     const key = cacheKey(req, useAzure ? 'azure' : 'free');
     const hit = await deps.cache.get<CacheEntry<LookupRemote>>(key);
     if (hit && isFresh(hit, now)) return { ...hit.value, fromCache: true };

@@ -21,8 +21,8 @@ export function App() {
       </header>
 
       <section className="card">
-        <h2 className="mb-1 font-semibold">⚡ Ôn nhanh</h2>
-        <p className="text-sm text-muted">Phiên ôn 5–10 phút ngay cạnh trang đang đọc. {vi.comingIn('GĐ 4')}.</p>
+        <h2 className="mb-1 font-semibold">{vi.quickReview.title}</h2>
+        <p className="text-sm text-muted">{vi.quickReview.intro}</p>
       </section>
 
       <QuickLookup />

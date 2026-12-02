@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { chunkMeaning, chunkPattern, translation, wordMeaning } from '../../../src/core/lang';
 import { contentFromLibrary, locateChunk, type StudyContent } from '../../../src/core/session/prompt';
 import { LEVEL_ICON } from '../../../src/core/session/summary';
 import type { VoiceSettings } from '../../../src/core/types';
@@ -6,6 +7,7 @@ import type { ChunkDetail as Detail } from '../../../src/data/library';
 import { settingsRepo } from '../../../src/data/repositories';
 import { sessionService } from '../../../src/data/sessionService';
 import { browserTts } from '../../../src/services/tts';
+import { currentLang } from '../../../src/ui/lang';
 import { vi } from '../../../src/ui/strings.vi';
 
 const t = vi.chunk;
@@ -85,7 +87,10 @@ export function ChunkDetail({ id }: { id: string }) {
     );
   }
   const c = detail.item.chunk;
-  const content = contentFromLibrary(c);
+  const lang = currentLang();
+  // Chế độ English: câu dịch và ghi chú tiếng Việt bị ẩn (tr trả rỗng)
+  const tr = (s?: string) => translation(s, lang);
+  const content = contentFromLibrary(c, lang);
 
   const panels = [
     // Từ
@@ -98,7 +103,7 @@ export function ChunkDetail({ id }: { id: string }) {
         {t.pos[c.pos] ?? c.pos}
       </p>
       <p>
-        <span className="text-muted">{t.meaning}:</span> {c.meaning_vi}
+        <span className="text-muted">{t.meaning}:</span> {wordMeaning(c, lang)}
       </p>
     </div>,
     // Cụm
@@ -106,12 +111,12 @@ export function ChunkDetail({ id }: { id: string }) {
       <p className="text-xl font-semibold">
         {c.chunk} <SayButtons text={c.chunk} slow={false} speak={speak} />
       </p>
-      <p>{c.meaning_vi_chunk}</p>
+      <p>{chunkMeaning(c, lang)}</p>
       <h3 className="text-sm text-muted">{t.examples}</h3>
       {c.examples.map((e) => (
         <div key={e.en} className="rounded-2xl bg-cream p-3">
           <Marked sentence={e.en} content={content} /> <SayButtons text={e.chunked ?? e.en} slow speak={speak} />
-          <div className="text-sm text-muted">{e.vi}</div>
+          {tr(e.vi) && <div className="text-sm text-muted">{tr(e.vi)}</div>}
         </div>
       ))}
     </div>,
@@ -119,12 +124,12 @@ export function ChunkDetail({ id }: { id: string }) {
     <div key="frame" className="flex flex-col gap-3">
       <p>
         <span className="text-muted">{t.pattern}:</span>{' '}
-        <code className="rounded bg-gray-100 px-2 py-1 text-base">{c.pattern}</code>
+        <code className="rounded bg-gray-100 px-2 py-1 text-base">{chunkPattern(c, lang)}</code>
       </p>
       <p>
         <span className="text-muted">{t.kind}:</span> {t.type[c.type] ?? c.type}
       </p>
-      {c.notes_vi && (
+      {tr(c.notes_vi) && (
         <p className="rounded-2xl bg-cream p-3">
           <span className="text-muted">{t.notes}:</span> {c.notes_vi}
         </p>
@@ -134,9 +139,9 @@ export function ChunkDetail({ id }: { id: string }) {
     <div key="var" className="flex flex-col gap-2">
       {c.variations.map((v) => (
         <div key={v.en} className="rounded-2xl bg-cream p-3">
-          <span className="chip mr-2">{v.label}</span>
+          <span className="chip mr-2">{vi.variationLabel[v.label] ?? v.label}</span>
           {v.en} <SayButtons text={v.en} slow speak={speak} />
-          <div className="text-sm text-muted">{v.vi}</div>
+          {tr(v.vi) && <div className="text-sm text-muted">{tr(v.vi)}</div>}
         </div>
       ))}
     </div>,
@@ -146,13 +151,14 @@ export function ChunkDetail({ id }: { id: string }) {
       {(c.contrast ?? []).map((x) => (
         <div key={x.chunk} className="rounded-2xl bg-cream p-3">
           <p className="font-semibold">
-            {x.chunk} <span className="font-normal text-muted">— {x.meaning_vi}</span>
+            {x.chunk}{' '}
+            <span className="font-normal text-muted">— {lang === 'en' ? (x.meaning_en ?? '') : x.meaning_vi}</span>
           </p>
           <p>
             {x.example.en} <SayButtons text={x.example.en} slow speak={speak} />
           </p>
-          <p className="text-sm text-muted">{x.example.vi}</p>
-          {x.note_vi && <p className="mt-1 text-sm">💡 {x.note_vi}</p>}
+          {tr(x.example.vi) && <p className="text-sm text-muted">{tr(x.example.vi)}</p>}
+          {tr(x.note_vi) && <p className="mt-1 text-sm">💡 {x.note_vi}</p>}
         </div>
       ))}
     </div>,
@@ -169,7 +175,7 @@ export function ChunkDetail({ id }: { id: string }) {
             <span className="chip mr-2 !bg-primary/10 !text-primary-dark">{t.right}</span>
             {x.right} <SayButtons text={x.right} slow speak={speak} />
           </p>
-          {x.note_vi && <p className="mt-1 text-sm">💡 {x.note_vi}</p>}
+          {tr(x.note_vi) && <p className="mt-1 text-sm">💡 {x.note_vi}</p>}
         </div>
       ))}
       {(c.common_errors ?? []).length > 0 && <p className="text-xs text-muted">{t.wrongNotRead}</p>}
@@ -180,7 +186,7 @@ export function ChunkDetail({ id }: { id: string }) {
       {detail.ownExamples.map((e) => (
         <div key={e.en} className="rounded-2xl bg-cream p-3">
           {e.en} <SayButtons text={e.en} slow speak={speak} />
-          {e.vi && <div className="text-sm text-muted">{e.vi}</div>}
+          {tr(e.vi) && <div className="text-sm text-muted">{tr(e.vi)}</div>}
         </div>
       ))}
     </div>,
@@ -197,7 +203,7 @@ export function ChunkDetail({ id }: { id: string }) {
         </span>
         <div className="flex-1">
           <h1 className="text-2xl font-bold">{c.chunk}</h1>
-          <p className="text-muted">{c.meaning_vi_chunk}</p>
+          <p className="text-muted">{chunkMeaning(c, lang)}</p>
         </div>
         <span className="chip !bg-sky/15 !text-sky-700">{c.level}</span>
         <span className="chip">{vi.library.statusName[detail.item.status]}</span>

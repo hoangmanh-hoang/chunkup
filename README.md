@@ -75,6 +75,9 @@ Chi tiết ở [docs/09-ban-dien-thoai.md](docs/09-ban-dien-thoai.md). Tóm tắ
 - **Điện thoại:** mở file `chunkup-sync-pc.json` để lấy dữ liệu máy tính; học xong bấm **Gửi file đồng bộ** → lưu vào OneDrive › ChunkUp.
 - App gộp lượt ôn của cả hai máy rồi tính lại lịch, nên ôn xen kẽ hai nơi không mất lượt nào.
 
+### Chế độ ngôn ngữ (VI / EN)
+Bấm **VI | EN** ở góc trên trang chủ (hoặc Cài đặt › Dữ liệu › Ngôn ngữ). Chế độ **EN** không còn chữ Việt nào: giao diện, nghĩa của cụm và từ chính (định nghĩa tiếng Anh tự viết cho cả 306 cụm), khung câu, đáp án trắc nghiệm, bong bóng tra từ (dùng định nghĩa từ điển tiếng Anh, không gọi dịch Azure); câu dịch và ghi chú tiếng Việt bị ẩn. Sổ tay lưu nghĩa riêng cho mỗi chế độ. Chuyển lại VI là mọi thứ như cũ, tiến độ học giữ nguyên.
+
 ### ⚠️ Giữ dữ liệu an toàn
 - **Gỡ extension = mất dữ liệu** (dữ liệu nằm trong trình duyệt). Hãy vào Cài đặt › Dữ liệu → chọn thư mục để app **tự sao lưu mỗi tuần**, hoặc bấm **Xuất file JSON**.
 - Dữ liệu không gửi đi đâu, trừ khi bạn bật tra nghĩa qua Azure Translator (gửi đoạn chữ cần dịch sang Microsoft).

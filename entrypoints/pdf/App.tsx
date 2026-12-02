@@ -5,6 +5,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import type { LookupRequest, LookupResult } from '../../src/core/lookup';
 import { ask, type LookupReply, type SaveReply } from '../../src/services/messages';
 import { browserTts } from '../../src/services/tts';
+import { currentLang } from '../../src/ui/lang';
 import { Bubble } from '../../src/ui/lookup/Bubble';
 import { type Anchor, selectionContext } from '../../src/ui/lookup/selection';
 import { vi } from '../../src/ui/strings.vi';
@@ -125,7 +126,7 @@ export function App() {
     const id = ++seq.current;
     const base = { ...ctx, page: Number(pageEl?.dataset.page ?? 0) };
     setOpen(base);
-    const r: LookupReply = await ask({ type: 'LOOKUP', req: ctx.req });
+    const r: LookupReply = await ask({ type: 'LOOKUP', req: { ...ctx.req, lang: currentLang() } });
     if (id === seq.current) setOpen(r.ok ? { ...base, result: r.value } : { ...base, error: r.error });
   }, []);
 

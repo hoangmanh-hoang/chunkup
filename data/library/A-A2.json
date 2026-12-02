@@ -7,9 +7,11 @@
   "pos": "verb",
   "ipa": "/wɑːnt/",
   "meaning_vi": "muốn",
+  "meaning_en": "to wish for something",
   "chunk": "want someone to do something",
   "pattern": "want + O + to V",
   "meaning_vi_chunk": "muốn ai làm gì",
+  "meaning_en_chunk": "to wish that another person would do something",
   "examples": [
    {
     "en": "My mother wants me to call her every Sunday.",
@@ -65,9 +67,11 @@
   "pos": "verb",
   "ipa": "/tel/",
   "meaning_vi": "bảo, nói",
+  "meaning_en": "to say something to someone",
   "chunk": "tell someone to do something",
   "pattern": "tell + O + to V",
   "meaning_vi_chunk": "bảo ai làm gì",
+  "meaning_en_chunk": "to order or advise someone to do something",
   "examples": [
    {
     "en": "The teacher told us to close our books.",
@@ -125,9 +129,11 @@
   "pos": "verb",
   "ipa": "/æsk/",
   "meaning_vi": "hỏi, nhờ",
+  "meaning_en": "to put a question; to request",
   "chunk": "ask someone to do something",
   "pattern": "ask + O + to V",
   "meaning_vi_chunk": "nhờ / yêu cầu ai làm gì",
+  "meaning_en_chunk": "to request that someone do something",
   "examples": [
    {
     "en": "I asked my brother to fix my bike.",
@@ -184,9 +190,11 @@
   "pos": "verb",
   "ipa": "/help/",
   "meaning_vi": "giúp",
+  "meaning_en": "to make something easier for someone",
   "chunk": "help someone (to) do something",
   "pattern": "help + O + (to) V",
   "meaning_vi_chunk": "giúp ai làm gì",
+  "meaning_en_chunk": "to give someone support so they can do something",
   "examples": [
    {
     "en": "Can you help me carry these bags?",
@@ -244,9 +252,12 @@
   "pos": "verb",
   "ipa": "/let/",
   "meaning_vi": "để, cho phép",
+  "meaning_en": "to allow",
   "chunk": "let someone do something",
   "pattern": "let + O + V (nguyên mẫu, không 'to')",
+  "pattern_en": "let + O + V (base form, no 'to')",
   "meaning_vi_chunk": "để ai làm gì",
+  "meaning_en_chunk": "to allow someone to do something",
   "examples": [
    {
     "en": "My parents let me stay up late on Saturdays.",
@@ -303,9 +314,12 @@
   "pos": "verb",
   "ipa": "/meɪk/",
   "meaning_vi": "làm, khiến",
+  "meaning_en": "to cause; to create",
   "chunk": "make someone do something",
   "pattern": "make + O + V (nguyên mẫu)",
+  "pattern_en": "make + O + V (base form)",
   "meaning_vi_chunk": "bắt / khiến ai làm gì",
+  "meaning_en_chunk": "to force or cause someone to do something",
   "examples": [
    {
     "en": "Sad movies always make me cry.",
@@ -361,9 +375,11 @@
   "pos": "verb",
   "ipa": "/traɪ/",
   "meaning_vi": "cố gắng, thử",
+  "meaning_en": "to make an effort",
   "chunk": "try to do something",
   "pattern": "try + to V",
   "meaning_vi_chunk": "cố gắng làm gì",
+  "meaning_en_chunk": "to make an effort to do something",
   "examples": [
    {
     "en": "I'm trying to sleep, so please be quiet.",
@@ -420,9 +436,11 @@
   "pos": "verb",
   "ipa": "/niːd/",
   "meaning_vi": "cần",
+  "meaning_en": "to require",
   "chunk": "need to do something",
   "pattern": "need + to V",
   "meaning_vi_chunk": "cần làm gì",
+  "meaning_en_chunk": "to have to do something because it is necessary",
   "examples": [
    {
     "en": "I need to buy some milk on the way home.",
@@ -478,9 +496,11 @@
   "pos": "verb",
   "ipa": "/stɑːrt/",
   "meaning_vi": "bắt đầu",
+  "meaning_en": "to begin",
   "chunk": "start doing something / start to do something",
   "pattern": "start + V-ing / to V",
   "meaning_vi_chunk": "bắt đầu làm gì",
+  "meaning_en_chunk": "to begin an action or activity",
   "examples": [
    {
     "en": "It started raining as soon as we left.",
@@ -531,9 +551,11 @@
   "pos": "verb",
   "ipa": "/stɑːp/",
   "meaning_vi": "dừng",
+  "meaning_en": "to end an action",
   "chunk": "stop doing something",
   "pattern": "stop + V-ing",
   "meaning_vi_chunk": "ngừng làm gì",
+  "meaning_en_chunk": "to no longer do something you were doing",
   "examples": [
    {
     "en": "Please stop talking during the film.",
@@ -590,9 +612,11 @@
   "pos": "verb",
   "ipa": "/kiːp/",
   "meaning_vi": "giữ, tiếp tục",
+  "meaning_en": "to continue; to hold",
   "chunk": "keep doing something",
   "pattern": "keep (on) + V-ing",
   "meaning_vi_chunk": "cứ tiếp tục làm gì",
+  "meaning_en_chunk": "to continue doing something again and again",
   "examples": [
    {
     "en": "Keep walking until you see a red door.",
@@ -650,9 +674,11 @@
   "pos": "verb",
   "ipa": "/ˈfɪnɪʃ/",
   "meaning_vi": "hoàn thành",
+  "meaning_en": "to complete",
   "chunk": "finish doing something",
   "pattern": "finish + V-ing",
   "meaning_vi_chunk": "làm xong việc gì",
+  "meaning_en_chunk": "to come to the end of doing something",
   "examples": [
    {
     "en": "Have you finished reading the report?",
@@ -708,9 +734,11 @@
   "pos": "verb",
   "ipa": "/ˌenˈdʒɔɪ/",
   "meaning_vi": "thích, tận hưởng",
+  "meaning_en": "to get pleasure from",
   "chunk": "enjoy doing something",
   "pattern": "enjoy + V-ing",
   "meaning_vi_chunk": "thích làm gì",
+  "meaning_en_chunk": "to like doing something and have fun doing it",
   "examples": [
    {
     "en": "I really enjoy cooking for my friends.",
@@ -771,9 +799,11 @@
   "pos": "verb",
   "ipa": "/ˌdɪˈsaɪd/",
   "meaning_vi": "quyết định",
+  "meaning_en": "to make a choice",
   "chunk": "decide to do something",
   "pattern": "decide + to V",
   "meaning_vi_chunk": "quyết định làm gì",
+  "meaning_en_chunk": "to choose to do something after thinking",
   "examples": [
    {
     "en": "We decided to stay home because of the storm.",
@@ -830,9 +860,11 @@
   "pos": "verb",
   "ipa": "/plæn/",
   "meaning_vi": "lên kế hoạch",
+  "meaning_en": "to arrange in advance",
   "chunk": "plan to do something",
   "pattern": "plan + to V",
   "meaning_vi_chunk": "dự định làm gì",
+  "meaning_en_chunk": "to intend to do something in the future",
   "examples": [
    {
     "en": "We're planning to visit Da Lat next month.",
@@ -889,9 +921,11 @@
   "pos": "verb",
   "ipa": "/fərˈɡet/",
   "meaning_vi": "quên",
+  "meaning_en": "to not remember",
   "chunk": "forget to do something",
   "pattern": "forget + to V",
   "meaning_vi_chunk": "quên (không) làm việc cần làm",
+  "meaning_en_chunk": "to not do something because you did not remember it",
   "examples": [
    {
     "en": "I forgot to lock the door this morning.",
@@ -941,9 +975,11 @@
   "pos": "verb",
   "ipa": "/rɪˈmembər/",
   "meaning_vi": "nhớ",
+  "meaning_en": "to keep in mind",
   "chunk": "remember to do something",
   "pattern": "remember + to V",
   "meaning_vi_chunk": "nhớ (phải) làm gì",
+  "meaning_en_chunk": "to not forget to do something you need to do",
   "examples": [
    {
     "en": "Remember to turn off the lights.",
@@ -1000,9 +1036,11 @@
   "pos": "verb",
   "ipa": "/hoʊp/",
   "meaning_vi": "hy vọng",
+  "meaning_en": "to wish and expect",
   "chunk": "hope to do something",
   "pattern": "hope + to V",
   "meaning_vi_chunk": "hy vọng làm được gì",
+  "meaning_en_chunk": "to want to do something and think it is possible",
   "examples": [
    {
     "en": "I hope to see you again soon.",
@@ -1058,9 +1096,11 @@
   "pos": "verb",
   "ipa": "/lɜːrn/",
   "meaning_vi": "học",
+  "meaning_en": "to gain knowledge or a skill",
   "chunk": "learn (how) to do something",
   "pattern": "learn + (how) to V",
   "meaning_vi_chunk": "học (cách) làm gì",
+  "meaning_en_chunk": "to gain the ability to do something",
   "examples": [
    {
     "en": "My son is learning to swim.",
@@ -1117,9 +1157,11 @@
   "pos": "verb",
   "ipa": "/siːm/",
   "meaning_vi": "có vẻ",
+  "meaning_en": "to appear",
   "chunk": "seem to do something",
   "pattern": "S + seem + to V",
   "meaning_vi_chunk": "có vẻ (như) làm gì / là gì",
+  "meaning_en_chunk": "to give the impression of doing or being something",
   "examples": [
    {
     "en": "She seems to know everyone here.",
@@ -1176,9 +1218,11 @@
   "pos": "adjective",
   "ipa": "/ˈeɪbl/",
   "meaning_vi": "có thể",
+  "meaning_en": "having the power or skill",
   "chunk": "be able to do something",
   "pattern": "be able to + V",
   "meaning_vi_chunk": "có khả năng / làm được gì",
+  "meaning_en_chunk": "to have the skill, chance or means to do something",
   "examples": [
    {
     "en": "I'm not able to come to the meeting today.",
@@ -1236,9 +1280,11 @@
   "pos": "verb",
   "ipa": "/hæv/",
   "meaning_vi": "phải",
+  "meaning_en": "to be required",
   "chunk": "have to do something",
   "pattern": "have to + V",
   "meaning_vi_chunk": "phải làm gì (vì bắt buộc)",
+  "meaning_en_chunk": "to be obliged to do something",
   "examples": [
    {
     "en": "I have to get up at five tomorrow.",
@@ -1296,9 +1342,11 @@
   "pos": "verb",
   "ipa": "/juːs/",
   "meaning_vi": "dùng",
+  "meaning_en": "formerly, as a habit",
   "chunk": "used to do something",
   "pattern": "S + used to + V",
   "meaning_vi_chunk": "đã từng (thường) làm gì",
+  "meaning_en_chunk": "to have done something regularly in the past, but not now",
   "examples": [
    {
     "en": "I used to live near the river.",
@@ -1355,9 +1403,11 @@
   "pos": "verb",
   "ipa": "/laɪk/",
   "meaning_vi": "thích",
+  "meaning_en": "to want (polite)",
   "chunk": "would like to do something",
   "pattern": "would like + to V",
   "meaning_vi_chunk": "muốn làm gì (lịch sự)",
+  "meaning_en_chunk": "a polite way to say you want to do something",
   "examples": [
    {
     "en": "I'd like to book a table for two.",
@@ -1416,9 +1466,11 @@
   "pos": "verb",
   "ipa": "/fiːl/",
   "meaning_vi": "cảm thấy",
+  "meaning_en": "to have a feeling",
   "chunk": "feel like doing something",
   "pattern": "feel like + V-ing",
   "meaning_vi_chunk": "muốn / thấy thích làm gì",
+  "meaning_en_chunk": "to want to do something at a particular moment",
   "examples": [
    {
     "en": "I don't feel like cooking tonight.",
@@ -1473,9 +1525,11 @@
   "pos": "verb",
   "ipa": "/spend/",
   "meaning_vi": "tiêu, dành",
+  "meaning_en": "to use time or money",
   "chunk": "spend time doing something",
   "pattern": "spend + time/money + V-ing",
   "meaning_vi_chunk": "dành thời gian/tiền làm gì",
+  "meaning_en_chunk": "to use time doing an activity",
   "examples": [
    {
     "en": "I spend two hours commuting every day.",
@@ -1532,9 +1586,11 @@
   "pos": "adjective",
   "ipa": "/ˌɪmˈpɔːrtənt/",
   "meaning_vi": "quan trọng",
+  "meaning_en": "having great value or effect",
   "chunk": "it is important to do something",
   "pattern": "It is + adj + (for sb) + to V",
   "meaning_vi_chunk": "việc làm gì là (quan trọng/khó/dễ...)",
+  "meaning_en_chunk": "a pattern to say how important, easy or hard an action is",
   "examples": [
    {
     "en": "It is important to drink enough water.",
@@ -1592,9 +1648,11 @@
   "pos": "adverb",
   "ipa": "/tuː/",
   "meaning_vi": "quá",
+  "meaning_en": "more than is acceptable",
   "chunk": "too + adjective + to do something",
   "pattern": "too + adj + (for sb) + to V",
   "meaning_vi_chunk": "quá ... đến nỗi không thể làm gì",
+  "meaning_en_chunk": "so much of a quality that something cannot happen",
   "examples": [
    {
     "en": "This box is too heavy to carry.",
@@ -1652,9 +1710,11 @@
   "pos": "adverb",
   "ipa": "/ɪˈnʌf/",
   "meaning_vi": "đủ",
+  "meaning_en": "as much as is needed",
   "chunk": "adjective + enough to do something",
   "pattern": "adj + enough + to V",
   "meaning_vi_chunk": "đủ ... để làm gì",
+  "meaning_en_chunk": "having a quality to the degree needed to do something",
   "examples": [
    {
     "en": "She is old enough to drive.",
@@ -1712,9 +1772,12 @@
   "pos": "adverb",
   "ipa": "/soʊ/",
   "meaning_vi": "quá, rất",
+  "meaning_en": "to such a degree",
   "chunk": "so + adjective + that ...",
   "pattern": "so + adj/adv + that + mệnh đề",
+  "pattern_en": "so + adj/adv + that + clause",
   "meaning_vi_chunk": "quá ... đến nỗi ...",
+  "meaning_en_chunk": "to such a degree that a result follows",
   "examples": [
    {
     "en": "The film was so boring that I fell asleep.",
@@ -1764,9 +1827,12 @@
   "pos": "verb",
   "ipa": "/ɡɪv/",
   "meaning_vi": "đưa, cho",
+  "meaning_en": "to hand over",
   "chunk": "give someone something",
   "pattern": "give + người + vật / give + vật + to + người",
+  "pattern_en": "give + person + thing / give + thing + to + person",
   "meaning_vi_chunk": "đưa / cho ai cái gì",
+  "meaning_en_chunk": "to hand or offer something to someone",
   "examples": [
    {
     "en": "Can you give me a glass of water?",
@@ -1822,9 +1888,11 @@
   "pos": "verb",
   "ipa": "/ʃoʊ/",
   "meaning_vi": "chỉ, cho xem",
+  "meaning_en": "to let someone see",
   "chunk": "show someone how to do something",
   "pattern": "show + O + how to V",
   "meaning_vi_chunk": "chỉ cho ai cách làm gì",
+  "meaning_en_chunk": "to demonstrate to someone the way to do something",
   "examples": [
    {
     "en": "Can you show me how to use this machine?",
@@ -1880,9 +1948,12 @@
   "pos": "verb",
   "ipa": "/ɪkˈspleɪn/",
   "meaning_vi": "giải thích",
+  "meaning_en": "to make clear",
   "chunk": "explain something to someone",
   "pattern": "explain + vật + to + người",
+  "pattern_en": "explain + thing + to + person",
   "meaning_vi_chunk": "giải thích điều gì cho ai",
+  "meaning_en_chunk": "to make something clear to someone by describing it",
   "examples": [
    {
     "en": "Could you explain the rules to me again?",
@@ -1939,9 +2010,11 @@
   "pos": "verb",
   "ipa": "/θæŋk/",
   "meaning_vi": "cảm ơn",
+  "meaning_en": "to express gratitude",
   "chunk": "thank someone for doing something",
   "pattern": "thank + O + for + V-ing / N",
   "meaning_vi_chunk": "cảm ơn ai vì đã làm gì",
+  "meaning_en_chunk": "to tell someone you are grateful for what they did",
   "examples": [
    {
     "en": "Thank you for helping me with the move.",
@@ -1998,9 +2071,11 @@
   "pos": "adjective",
   "ipa": "/ɡʊd/",
   "meaning_vi": "giỏi, tốt",
+  "meaning_en": "of high quality; skilful",
   "chunk": "be good at doing something",
   "pattern": "be good at + V-ing / N",
   "meaning_vi_chunk": "giỏi làm gì",
+  "meaning_en_chunk": "to have a lot of skill in doing something",
   "examples": [
    {
     "en": "She is really good at drawing.",
@@ -2059,9 +2134,11 @@
   "pos": "adjective",
   "ipa": "/ˈɪntrəst/",
   "meaning_vi": "quan tâm",
+  "meaning_en": "wanting to know more",
   "chunk": "be interested in doing something",
   "pattern": "be interested in + V-ing / N",
   "meaning_vi_chunk": "quan tâm / thích việc gì",
+  "meaning_en_chunk": "to want to know about or do something",
   "examples": [
    {
     "en": "I'm interested in learning Japanese.",
@@ -2119,9 +2196,11 @@
   "pos": "adjective",
   "ipa": "/əˈfreɪd/",
   "meaning_vi": "sợ",
+  "meaning_en": "feeling fear",
   "chunk": "be afraid of doing something",
   "pattern": "be afraid of + V-ing / N",
   "meaning_vi_chunk": "sợ (làm) gì",
+  "meaning_en_chunk": "to feel fear or worry about doing something",
   "examples": [
    {
     "en": "My sister is afraid of flying.",
@@ -2178,9 +2257,11 @@
   "pos": "verb",
   "ipa": "/ɡoʊ/",
   "meaning_vi": "đi",
+  "meaning_en": "to move to a place",
   "chunk": "be going to do something",
   "pattern": "be going to + V",
   "meaning_vi_chunk": "sắp / định làm gì",
+  "meaning_en_chunk": "to intend or plan to do something soon",
   "examples": [
    {
     "en": "I'm going to visit my grandparents this weekend.",
@@ -2237,9 +2318,11 @@
   "pos": "verb",
   "ipa": "/əˈɡriː/",
   "meaning_vi": "đồng ý",
+  "meaning_en": "to have the same opinion",
   "chunk": "agree to do something",
   "pattern": "agree + to V",
   "meaning_vi_chunk": "đồng ý làm gì",
+  "meaning_en_chunk": "to say yes to doing something",
   "examples": [
    {
     "en": "She agreed to help us with the event.",
@@ -2296,9 +2379,11 @@
   "pos": "verb",
   "ipa": "/ˈɔːfər/",
   "meaning_vi": "đề nghị",
+  "meaning_en": "to present for acceptance",
   "chunk": "offer to do something",
   "pattern": "offer + to V",
   "meaning_vi_chunk": "ngỏ ý / đề nghị làm gì (giúp)",
+  "meaning_en_chunk": "to say you are willing to do something for someone",
   "examples": [
    {
     "en": "My neighbor offered to water my plants.",
@@ -2355,9 +2440,11 @@
   "pos": "verb",
   "ipa": "/ˈprɑːməs/",
   "meaning_vi": "hứa",
+  "meaning_en": "to say you will surely do something",
   "chunk": "promise to do something",
   "pattern": "promise + (sb) + to V",
   "meaning_vi_chunk": "hứa làm gì",
+  "meaning_en_chunk": "to tell someone you will definitely do something",
   "examples": [
    {
     "en": "I promise to call you when I arrive.",
@@ -2415,9 +2502,11 @@
   "pos": "verb",
   "ipa": "/maɪnd/",
   "meaning_vi": "phiền",
+  "meaning_en": "to object to",
   "chunk": "mind doing something",
   "pattern": "(not) mind + V-ing; Would you mind + V-ing?",
   "meaning_vi_chunk": "phiền / ngại làm gì",
+  "meaning_en_chunk": "to be bothered or unhappy about doing something",
   "examples": [
    {
     "en": "Would you mind opening the window?",
@@ -2474,9 +2563,12 @@
   "pos": "verb",
   "ipa": "/ɡoʊ/",
   "meaning_vi": "đi",
+  "meaning_en": "to move or travel",
   "chunk": "go doing something (go shopping, go swimming)",
   "pattern": "go + V-ing (hoạt động giải trí)",
+  "pattern_en": "go + V-ing (leisure activities)",
   "meaning_vi_chunk": "đi (làm hoạt động gì)",
+  "meaning_en_chunk": "to take part in an activity such as shopping or swimming",
   "examples": [
    {
     "en": "Let's go shopping after lunch.",
@@ -2532,9 +2624,11 @@
   "pos": "adjective",
   "ipa": "/ˈbɪzi/",
   "meaning_vi": "bận",
+  "meaning_en": "having a lot to do",
   "chunk": "be busy doing something",
   "pattern": "be busy + V-ing / with N",
   "meaning_vi_chunk": "bận làm gì",
+  "meaning_en_chunk": "to be occupied with doing something",
   "examples": [
    {
     "en": "I'm busy preparing for the exam.",
@@ -2590,9 +2684,11 @@
   "headword": "about",
   "pos": "phrase",
   "meaning_vi": "về",
+  "meaning_en": "concerning",
   "chunk": "How about doing something?",
   "pattern": "How about + V-ing / N?",
   "meaning_vi_chunk": "hay là ... nhé? (gợi ý)",
+  "meaning_en_chunk": "a friendly way to suggest doing something",
   "examples": [
    {
     "en": "How about going to the beach this weekend?",
@@ -2649,9 +2745,11 @@
   "headword": "why",
   "pos": "phrase",
   "meaning_vi": "tại sao",
+  "meaning_en": "for what reason",
   "chunk": "Why don't we do something?",
   "pattern": "Why don't we + V?",
   "meaning_vi_chunk": "sao chúng ta không ... nhỉ? (rủ rê)",
+  "meaning_en_chunk": "a friendly way to suggest doing something together",
   "examples": [
    {
     "en": "Why don't we eat out tonight?",
@@ -2709,9 +2807,11 @@
   "pos": "adjective",
   "ipa": "/ˈredi/",
   "meaning_vi": "sẵn sàng",
+  "meaning_en": "prepared",
   "chunk": "be ready to do something",
   "pattern": "be ready + to V / for N",
   "meaning_vi_chunk": "sẵn sàng làm gì",
+  "meaning_en_chunk": "to be prepared and willing to do something",
   "examples": [
    {
     "en": "Are you ready to order?",
@@ -2768,9 +2868,11 @@
   "pos": "adjective",
   "ipa": "/ˈhæpi/",
   "meaning_vi": "vui",
+  "meaning_en": "feeling pleased",
   "chunk": "be happy to do something",
   "pattern": "be happy + to V",
   "meaning_vi_chunk": "sẵn lòng / vui được làm gì",
+  "meaning_en_chunk": "to be glad and willing to do something",
   "examples": [
    {
     "en": "I'd be happy to show you around.",
@@ -2827,9 +2929,11 @@
   "pos": "adjective",
   "ipa": "/ˈwɜːri/",
   "meaning_vi": "lo lắng",
+  "meaning_en": "anxious",
   "chunk": "be worried about something",
   "pattern": "be worried about + N / V-ing",
   "meaning_vi_chunk": "lo lắng về điều gì",
+  "meaning_en_chunk": "to feel anxious about something",
   "examples": [
    {
     "en": "I'm worried about my exam next week.",
@@ -2886,9 +2990,11 @@
   "pos": "adjective",
   "ipa": "/ˈsɑːri/",
   "meaning_vi": "xin lỗi, tiếc",
+  "meaning_en": "feeling regret",
   "chunk": "be sorry for doing something",
   "pattern": "be sorry for/about + V-ing / N",
   "meaning_vi_chunk": "xin lỗi vì đã làm gì",
+  "meaning_en_chunk": "to apologise for something you did",
   "examples": [
    {
     "en": "I'm sorry for being late again.",

@@ -1,4 +1,5 @@
 import { type ReactNode, useId, useMemo, useState } from 'react';
+import { vi } from '../strings.vi';
 
 // Biểu đồ đường SVG tự vẽ (không thêm thư viện). Theo skill dataviz: một trục y, nét 2px,
 // điểm ≥ 8px, lưới mờ, chú giải khi ≥ 2 đường + nhãn ngay cuối đường, đường dọc dò theo chuột,
@@ -217,7 +218,7 @@ export function LineChart(p: LineChartProps) {
       </div>
       {p.note && <div className="text-sm text-muted">{p.note}</div>}
       <details className="text-sm">
-        <summary className="cursor-pointer text-muted">Xem bảng số liệu</summary>
+        <summary className="cursor-pointer text-muted">{vi.showDataTable}</summary>
         <div className="mt-2 max-h-64 overflow-auto">
           <table className="w-full text-right tabular-nums">
             <thead className="text-muted">

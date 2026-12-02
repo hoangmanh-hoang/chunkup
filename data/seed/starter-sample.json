@@ -7,9 +7,11 @@
     "pos": "verb",
     "ipa": "/əˈlaʊ/",
     "meaning_vi": "cho phép",
+    "meaning_en": "to give permission",
     "chunk": "allow someone to do something",
     "pattern": "allow + O + to V",
     "meaning_vi_chunk": "cho phép ai làm gì",
+    "meaning_en_chunk": "to let someone do something",
     "examples": [
       {
         "en": "The manager allows staff to listen to music.",
@@ -48,6 +50,7 @@
       {
         "chunk": "allow for something",
         "meaning_vi": "tính đến, chừa chỗ cho (điều có thể xảy ra)",
+        "meaning_en": "to plan for something that might happen",
         "example": {
           "en": "We should allow for delays when we plan the trip.",
           "vi": "Chúng ta nên tính đến việc bị trễ khi lên kế hoạch chuyến đi."
@@ -87,9 +90,11 @@
     "pos": "noun",
     "ipa": "/əˈdʒʌstmənt/",
     "meaning_vi": "sự điều chỉnh",
+    "meaning_en": "a small change",
     "chunk": "make an adjustment to something",
     "pattern": "S + make + (a/an/some/several) adjustment(s) + to + N",
     "meaning_vi_chunk": "điều chỉnh (cái gì)",
+    "meaning_en_chunk": "to change something slightly so it works better",
     "examples": [
       {
         "en": "The engineer made an adjustment to the system.",
@@ -128,6 +133,7 @@
       {
         "chunk": "adjust to something",
         "meaning_vi": "thích nghi với (hoàn cảnh mới)",
+        "meaning_en": "to get used to a new situation",
         "example": {
           "en": "It took me a month to adjust to the new job.",
           "vi": "Tôi mất một tháng để thích nghi với công việc mới."
@@ -165,9 +171,12 @@
     "pos": "verb",
     "ipa": "/ˈhændl/",
     "meaning_vi": "xử lý, đảm nhận",
+    "meaning_en": "to deal with; to touch with your hands",
     "chunk": "handle something (a task, a complaint, a situation)",
     "pattern": "S + handle + N (việc / vấn đề)",
+    "pattern_en": "S + handle + N (task / problem)",
     "meaning_vi_chunk": "xử lý việc gì, đảm nhận việc gì",
+    "meaning_en_chunk": "to take care of a task, complaint or situation",
     "examples": [
       {
         "en": "He handles administrative tasks for the whole team.",
@@ -206,6 +215,7 @@
       {
         "chunk": "deal with something",
         "meaning_vi": "giải quyết, đối phó với",
+        "meaning_en": "to take action to solve a problem",
         "example": {
           "en": "We need to deal with this problem today.",
           "vi": "Chúng ta cần giải quyết vấn đề này hôm nay."
@@ -237,9 +247,11 @@
     "pos": "verb",
     "ipa": "/rɪˈmaɪnd/",
     "meaning_vi": "nhắc nhở",
+    "meaning_en": "to help someone remember",
     "chunk": "remind someone to do something",
     "pattern": "remind + O + to V",
     "meaning_vi_chunk": "nhắc ai làm gì",
+    "meaning_en_chunk": "to tell someone not to forget to do something",
     "examples": [
       {
         "en": "Please remind me to call the client at three.",
@@ -273,6 +285,7 @@
       {
         "chunk": "remind someone of something",
         "meaning_vi": "gợi cho ai nhớ đến",
+        "meaning_en": "to make someone think of a similar person or thing",
         "example": {
           "en": "This song reminds me of my hometown.",
           "vi": "Bài hát này làm tôi nhớ quê."
@@ -305,9 +318,11 @@
     "pos": "verb",
     "ipa": "/prɪˈvent/",
     "meaning_vi": "ngăn chặn, ngăn cản",
+    "meaning_en": "to stop something from happening",
     "chunk": "prevent someone/something from doing something",
     "pattern": "prevent + O + from + V-ing",
     "meaning_vi_chunk": "ngăn ai/cái gì làm gì",
+    "meaning_en_chunk": "to stop someone or something from doing something",
     "examples": [
       {
         "en": "Heavy rain prevented us from going out.",
@@ -363,9 +378,12 @@
     "pos": "verb",
     "ipa": "/teɪk/",
     "meaning_vi": "mất (thời gian)",
+    "meaning_en": "to need (an amount of time)",
     "chunk": "it takes someone + time + to do something",
     "pattern": "It + take + (O) + khoảng thời gian + to V",
+    "pattern_en": "It + take + (O) + amount of time + to V",
     "meaning_vi_chunk": "ai đó mất bao lâu để làm gì",
+    "meaning_en_chunk": "the amount of time someone needs to do something",
     "examples": [
       {
         "en": "It takes me thirty minutes to get to work.",
@@ -419,9 +437,11 @@
     "headword": "used to",
     "pos": "phrase",
     "meaning_vi": "quen với",
+    "meaning_en": "familiar with",
     "chunk": "be used to doing something",
     "pattern": "S + be/get + used to + V-ing / N",
     "meaning_vi_chunk": "quen với việc gì (get used to = dần quen)",
+    "meaning_en_chunk": "to be familiar with doing something (get used to = slowly become familiar)",
     "examples": [
       {
         "en": "I'm used to working late at night.",
@@ -455,6 +475,7 @@
       {
         "chunk": "used to do something",
         "meaning_vi": "đã từng (thói quen trong quá khứ, nay không còn)",
+        "meaning_en": "to have done something regularly in the past, but not now",
         "example": {
           "en": "I used to play football every weekend.",
           "vi": "Tôi từng chơi bóng đá mỗi cuối tuần."
@@ -489,9 +510,11 @@
     "headword": "look forward to",
     "pos": "phrase",
     "meaning_vi": "mong chờ, trông đợi",
+    "meaning_en": "to wait with pleasure",
     "chunk": "look forward to doing something",
     "pattern": "S + look forward to + V-ing / N",
     "meaning_vi_chunk": "mong được làm gì",
+    "meaning_en_chunk": "to feel happy and excited about something that will happen",
     "examples": [
       {
         "en": "I look forward to hearing from you.",
@@ -548,9 +571,11 @@
     "pos": "adjective",
     "ipa": "/wɜːrθ/",
     "meaning_vi": "đáng (giá trị)",
+    "meaning_en": "having value",
     "chunk": "something is worth doing",
     "pattern": "S / It + be + worth + V-ing / N",
     "meaning_vi_chunk": "đáng để làm gì",
+    "meaning_en_chunk": "good or useful enough to do",
     "examples": [
       {
         "en": "This book is worth reading.",
@@ -584,6 +609,7 @@
       {
         "chunk": "there is no point in doing something",
         "meaning_vi": "làm gì cũng chẳng ích gì",
+        "meaning_en": "doing something would be useless",
         "example": {
           "en": "There is no point in waiting any longer.",
           "vi": "Chờ thêm nữa cũng chẳng ích gì."
@@ -616,9 +642,11 @@
     "pos": "noun",
     "ipa": "/dɪˈsɪʒn/",
     "meaning_vi": "quyết định",
+    "meaning_en": "a choice you make after thinking",
     "chunk": "make a decision (about/on something)",
     "pattern": "S + make + a/the + (adj) + decision + (about/on N | to V)",
     "meaning_vi_chunk": "đưa ra quyết định",
+    "meaning_en_chunk": "to decide something",
     "examples": [
       {
         "en": "We have to make a decision by Friday.",
@@ -652,6 +680,7 @@
       {
         "chunk": "do research / do homework / do a task",
         "meaning_vi": "do = thực hiện một hoạt động; make = tạo ra, đưa ra",
+        "meaning_en": "do = carry out an activity; make = create or produce something",
         "example": {
           "en": "I did some research before I made my decision.",
           "vi": "Tôi đã tìm hiểu trước khi đưa ra quyết định."
@@ -683,9 +712,11 @@
     "pos": "noun",
     "ipa": "/ˈdedlaɪn/",
     "meaning_vi": "hạn chót",
+    "meaning_en": "the latest time to finish something",
     "chunk": "meet a deadline",
     "pattern": "S + meet + the/a + (adj) + deadline",
     "meaning_vi_chunk": "kịp hạn chót",
+    "meaning_en_chunk": "to finish something by the time it must be done",
     "examples": [
       {
         "en": "We worked all weekend to meet the deadline.",
@@ -719,6 +750,7 @@
       {
         "chunk": "miss a deadline",
         "meaning_vi": "trễ hạn",
+        "meaning_en": "to not finish something by the time it must be done",
         "example": {
           "en": "Don't miss the deadline for the application.",
           "vi": "Đừng để trễ hạn nộp hồ sơ."
@@ -751,9 +783,11 @@
     "pos": "noun",
     "ipa": "/əˈtenʃn/",
     "meaning_vi": "sự chú ý",
+    "meaning_en": "careful thought or notice",
     "chunk": "pay attention to something/someone",
     "pattern": "S + pay + (close/more/no) + attention + to + N",
     "meaning_vi_chunk": "chú ý đến",
+    "meaning_en_chunk": "to watch, listen to or think about something carefully",
     "examples": [
       {
         "en": "Please pay attention to the safety instructions.",
@@ -812,9 +846,11 @@
     "pos": "verb",
     "ipa": "/dɪˈpend/",
     "meaning_vi": "phụ thuộc",
+    "meaning_en": "to need; to rely on",
     "chunk": "depend on something/someone",
     "pattern": "S + depend(s) on + N / wh-clause",
     "meaning_vi_chunk": "phụ thuộc vào; tin cậy vào",
+    "meaning_en_chunk": "to need someone or something; to trust someone",
     "examples": [
       {
         "en": "The price depends on the size of the room.",
@@ -874,9 +910,11 @@
     "pos": "verb",
     "ipa": "/diːl/",
     "meaning_vi": "giải quyết, xử lý",
+    "meaning_en": "to handle",
     "chunk": "deal with a problem / an issue / someone",
     "pattern": "S + deal with + N",
     "meaning_vi_chunk": "giải quyết, đối phó với; (sách/bài) đề cập đến",
+    "meaning_en_chunk": "to take action to solve a problem; (of a book) to be about a subject",
     "examples": [
       {
         "en": "I'll deal with the emails after lunch.",
@@ -931,9 +969,12 @@
     "pos": "noun",
     "ipa": "/əˈkaʊnt/",
     "meaning_vi": "sự tính đến (trong cụm này)",
+    "meaning_en": "consideration",
     "chunk": "take something into account",
     "pattern": "S + take + N + into account | take into account + N (dài)",
+    "pattern_en": "S + take + N + into account | take into account + N (long)",
     "meaning_vi_chunk": "tính đến, cân nhắc đến",
+    "meaning_en_chunk": "to think about something when making a decision",
     "examples": [
       {
         "en": "We need to take the cost into account.",
@@ -967,6 +1008,7 @@
       {
         "chunk": "allow for something",
         "meaning_vi": "tính đến (để chừa thời gian/chỗ dự phòng)",
+        "meaning_en": "to plan for something that might happen",
         "example": {
           "en": "Allow for traffic when you plan your trip.",
           "vi": "Hãy tính đến chuyện kẹt xe khi lên kế hoạch đi lại."
@@ -1001,9 +1043,11 @@
     "pos": "noun",
     "ipa": "/roʊl/",
     "meaning_vi": "vai trò",
+    "meaning_en": "a part or function",
     "chunk": "play a key role in something / doing something",
     "pattern": "S + play + a (key/major/important) role + in + N / V-ing",
     "meaning_vi_chunk": "đóng vai trò then chốt trong",
+    "meaning_en_chunk": "to be very important in something",
     "examples": [
       {
         "en": "Data quality plays a key role in model performance.",
@@ -1056,9 +1100,11 @@
     "pos": "adjective",
     "ipa": "/kənˈsɪstənt/",
     "meaning_vi": "nhất quán, phù hợp",
+    "meaning_en": "in agreement; always the same",
     "chunk": "be consistent with something",
     "pattern": "S + be + (fully/broadly) consistent with + N",
     "meaning_vi_chunk": "phù hợp với, khớp với",
+    "meaning_en_chunk": "to agree with or match something",
     "examples": [
       {
         "en": "These results are consistent with previous studies.",
@@ -1092,6 +1138,7 @@
       {
         "chunk": "be consistent in something",
         "meaning_vi": "nhất quán trong (cách làm)",
+        "meaning_en": "to always do something in the same way",
         "example": {
           "en": "Be consistent in the way you name your files.",
           "vi": "Hãy nhất quán trong cách đặt tên tệp."

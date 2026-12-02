@@ -1,6 +1,7 @@
 // Cầu nối giữa phiên ôn tập (giao diện) và DB: nạp hàng đợi hôm nay, ghi kết quả từng lượt ôn.
 // Mọi ghi đều đi qua repositories; logic quyết định nằm ở src/core (thuần, đã test riêng).
 import { DEFAULT_MEDIAN_MS, medianMs } from '../core/grading';
+import { chunkMeaning, type Lang } from '../core/lang';
 import { contrastPairs, orderNewChunks } from '../core/library/roadmap';
 import { buildDailyQueue, type DailyQueue, type QueueCard, studyDay } from '../core/queue';
 import { makeSchedulers, type Rating, type Schedulers } from '../core/scheduler';
@@ -36,7 +37,12 @@ export interface SessionData {
   failsToday: Map<string, number>;
 }
 
-export async function loadSession(db: ChunkUpDB, now: Date, opts: { fuzz?: boolean } = {}): Promise<SessionData> {
+export async function loadSession(
+  db: ChunkUpDB,
+  now: Date,
+  opts: { fuzz?: boolean; lang?: Lang } = {},
+): Promise<SessionData> {
+  const lang = opts.lang ?? 'vi';
   const repos = makeRepos(db);
   const settings = await repos.settingsRepo.get();
   const schedulers = await makeSchedulers(settings, { fuzz: opts.fuzz ?? true });
@@ -53,7 +59,7 @@ export async function loadSession(db: ChunkUpDB, now: Date, opts: { fuzz?: boole
   const contents = new Map<string, StudyContent>();
   for (const n of notes) {
     if (n.status === 'suspended') continue;
-    contents.set(n.id, contentFromNote(n, n.libraryId ? libById.get(n.libraryId) : undefined));
+    contents.set(n.id, contentFromNote(n, n.libraryId ? libById.get(n.libraryId) : undefined, lang));
   }
 
   const msPerReview = Object.fromEntries(
@@ -88,7 +94,7 @@ export async function loadSession(db: ChunkUpDB, now: Date, opts: { fuzz?: boole
     library.filter((c) => !usedLibrary.has(c.id)),
     settings.preferredTopics,
   ).map((c) => ({ libraryId: c.id, topics: c.topics }));
-  for (const c of library) if (!usedLibrary.has(c.id)) contents.set(c.id, contentFromLibrary(c));
+  for (const c of library) if (!usedLibrary.has(c.id)) contents.set(c.id, contentFromLibrary(c, lang));
 
   const queue = buildDailyQueue({
     now,
@@ -110,7 +116,7 @@ export async function loadSession(db: ChunkUpDB, now: Date, opts: { fuzz?: boole
     queue,
     contents,
     lastExample: new Map(cards.map((c) => [c.id, c.lastExampleIdx])),
-    distractorPool: library.map((c) => ({ meaningVi: c.meaning_vi_chunk, topics: c.topics, level: c.level })),
+    distractorPool: library.map((c) => ({ meaningVi: chunkMeaning(c, lang), topics: c.topics, level: c.level })),
     msPerReview,
     memOf: new Map(cards.map((c) => [c.id, c.mem])),
     failsToday,

@@ -50,6 +50,7 @@ export interface Variation {
 export interface Contrast {
   chunk: string;
   meaning_vi: string;
+  meaning_en?: string;
   example: LibraryExample;
   note_vi?: string;
 }
@@ -69,10 +70,14 @@ export interface LibraryChunk {
   pos: Pos;
   ipa?: string;
   meaning_vi: string;
+  /** Định nghĩa tiếng Anh tự viết (chế độ English) */
+  meaning_en?: string;
   // tầng 2–3
   chunk: string;
   pattern: string;
   meaning_vi_chunk: string;
+  meaning_en_chunk?: string;
+  pattern_en?: string;
   // tầng 4
   examples: LibraryExample[];
   variations: Variation[];
@@ -110,6 +115,8 @@ export interface Note {
   chunk: string;
   pattern?: string;
   meaningVi: string;
+  /** Nghĩa tiếng Anh (chế độ English) */
+  meaningEn?: string;
   /** Gồm câu gốc từ web + câu tự viết */
   examples: Example[];
   source?: NoteSource;

@@ -2,6 +2,7 @@
 
 import type { Schedulers } from '../core/scheduler';
 import type { LibraryChunk, Settings } from '../core/types';
+import { getLang } from '../services/langState';
 import { db } from './db';
 import { draftBundle } from './draftBundle';
 import { makeDraftService } from './drafts';
@@ -29,7 +30,7 @@ export const draftService = makeDraftService(db, draftBundle);
 export const NEEDS_FIX_TAG = 'can-sua';
 
 export const sessionService = {
-  load: (now: Date) => loadSession(db, now),
+  load: (now: Date) => loadSession(db, now, { lang: getLang() }),
   introduce: (lib: LibraryChunk, s: Schedulers, now: Date) => introduceLibraryChunk(db, lib, s, now),
   commit: (s: Schedulers, settings: Settings, input: CommitInput, now: Date) =>
     commitReview(db, s, settings, input, now),

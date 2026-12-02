@@ -9,6 +9,8 @@ import { makeRepos } from './repositories';
 export interface NoteInput {
   chunk: string;
   meaningVi: string;
+  /** Nghĩa tiếng Anh (nhập ở chế độ English) */
+  meaningEn?: string;
   /** Câu gốc (dán vào hoặc lấy từ web) */
   sentence?: string;
   /** Gợi ý chọn từ thư viện: note dùng thêm ví dụ, biến thể, mẫu match của cụm đó */
@@ -49,6 +51,7 @@ export const makeNotebook = (db: ChunkUpDB) => {
         ...(lib ? { libraryId: lib.id, pattern: lib.pattern } : {}),
         chunk,
         meaningVi: input.meaningVi.trim() || lib?.meaning_vi_chunk || '',
+        ...(input.meaningEn?.trim() ? { meaningEn: input.meaningEn.trim() } : {}),
         examples,
         ...(input.source ? { source: input.source } : {}),
         tags: input.tags ?? [],
@@ -111,13 +114,14 @@ export const makeNotebook = (db: ChunkUpDB) => {
           topics: l?.topics ?? [],
           source: sourceKind(note),
           dueAt: due.get(note.id),
+          ...(l?.meaning_en_chunk ? { libMeaningEn: l.meaning_en_chunk } : {}),
         };
       });
     },
 
     async update(
       id: string,
-      patch: { chunk?: string; meaningVi?: string; tags?: string[]; examples?: Example[] },
+      patch: { chunk?: string; meaningVi?: string; meaningEn?: string; tags?: string[]; examples?: Example[] },
       now: Date,
     ) {
       if (patch.chunk !== undefined) {

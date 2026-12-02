@@ -11,6 +11,7 @@ import {
 import type { Level } from '../../../src/core/types';
 import { DuplicateNoteError } from '../../../src/data/notebook';
 import { notebookService } from '../../../src/data/sessionService';
+import { isEnglish } from '../../../src/ui/lang';
 import { vi } from '../../../src/ui/strings.vi';
 import { Select } from './Library';
 
@@ -138,7 +139,7 @@ export function Notebook() {
             <li key={it.note.id} className="card flex flex-col gap-1 !p-4" data-testid={`nb-item-${it.note.chunk}`}>
               <div className="flex flex-wrap items-baseline gap-2">
                 <span className="text-lg font-semibold">{it.note.chunk}</span>
-                <span className="text-muted">— {it.note.meaningVi}</span>
+                {shownMeaning(it) && <span className="text-muted">— {shownMeaning(it)}</span>}
                 <span className="ml-auto flex gap-2">
                   <button
                     type="button"
@@ -195,14 +196,25 @@ export function Notebook() {
   );
 }
 
+/** Nghĩa hiển thị: chế độ English không bao giờ lộ nghĩa tiếng Việt */
+function shownMeaning(it: NotebookItem): string {
+  return isEnglish() ? it.note.meaningEn || it.libMeaningEn || '' : it.note.meaningVi;
+}
+/** Ô "nghĩa" ghi vào trường đúng ngôn ngữ đang dùng */
+const meaningPatch = (m: string) => (isEnglish() ? { meaningEn: m.trim() } : { meaningVi: m });
+
 function EditRow({ item, onDone }: { item: NotebookItem; onDone: (msg?: string) => void }) {
   const [chunk, setChunk] = useState(item.note.chunk);
-  const [meaning, setMeaning] = useState(item.note.meaningVi);
+  const [meaning, setMeaning] = useState(isEnglish() ? (item.note.meaningEn ?? '') : item.note.meaningVi);
   const [tags, setTags] = useState(item.note.tags.join(', '));
   const [err, setErr] = useState('');
   async function save() {
     try {
-      await notebookService.update(item.note.id, { chunk, meaningVi: meaning, tags: normalizeTags(tags) }, new Date());
+      await notebookService.update(
+        item.note.id,
+        { chunk, ...meaningPatch(meaning), tags: normalizeTags(tags) },
+        new Date(),
+      );
       onDone();
     } catch (e) {
       setErr(errText(e));
@@ -325,7 +337,7 @@ export function NotebookAdd() {
   async function save() {
     try {
       const note = await notebookService.add(
-        { chunk, meaningVi: meaning, sentence, libraryId, tags: normalizeTags(tags) },
+        { chunk, meaningVi: '', ...meaningPatch(meaning), sentence, libraryId, tags: normalizeTags(tags) },
         new Date(),
       );
       setMsg(t.saved(note.chunk));
