@@ -3,9 +3,11 @@ import type { Issue } from '../../../src/core/backup/integrity';
 import type { BackupStatus } from '../../../src/data/autoBackup';
 import { canPickDir, pickDir } from '../../../src/services/backupDir';
 import { autoBackup, backupService } from '../../../src/services/backupService';
+import { isPwa } from '../../../src/services/platform';
 import { vi } from '../../../src/ui/strings.vi';
 import { LookupPrefsSection } from './LookupPrefs';
 import { ReminderPrefs } from './ReminderPrefs';
+import { SyncSection } from './SyncSection';
 
 const t = vi.dataSettings;
 const when = (iso?: string) => (iso ? new Date(iso).toLocaleString('vi-VN') : '');
@@ -191,9 +193,11 @@ export function SettingsData() {
         )}
       </section>
 
-      <ReminderPrefs />
+      <SyncSection />
 
-      <LookupPrefsSection />
+      {!isPwa() && <ReminderPrefs />}
+
+      {!isPwa() && <LookupPrefsSection />}
 
       {msg && (
         <p className="text-sm" role="status" data-testid="data-status">

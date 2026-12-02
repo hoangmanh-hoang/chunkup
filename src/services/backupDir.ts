@@ -11,11 +11,11 @@ type DirHandle = FileSystemDirectoryHandle & Partial<PermissionHandle>;
 export const canPickDir = (): boolean => typeof window !== 'undefined' && 'showDirectoryPicker' in window;
 
 /** Mở hộp thoại chọn thư mục; trả handle thô để lưu vào IndexedDB */
-export async function pickDir(): Promise<FileSystemDirectoryHandle> {
+export async function pickDir(id = 'chunkup-backup'): Promise<FileSystemDirectoryHandle> {
   const w = window as unknown as {
     showDirectoryPicker(o: { id: string; mode: 'readwrite' }): Promise<FileSystemDirectoryHandle>;
   };
-  return w.showDirectoryPicker({ id: 'chunkup-backup', mode: 'readwrite' });
+  return w.showDirectoryPicker({ id, mode: 'readwrite' });
 }
 
 export function wrapDir(raw: unknown): BackupDir | undefined {
@@ -37,6 +37,13 @@ export function wrapDir(raw: unknown): BackupDir | undefined {
       const w = await file.createWritable();
       await w.write(text);
       await w.close();
+    },
+    async read(name) {
+      try {
+        return await (await (await h.getFileHandle(name)).getFile()).text();
+      } catch {
+        return null;
+      }
     },
     async remove(name) {
       await h.removeEntry(name);

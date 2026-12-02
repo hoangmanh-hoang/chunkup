@@ -129,6 +129,34 @@ export const vi = {
     csvDone: (added: number, skipped: number) => `Đã nhập ${added} cụm${skipped ? `, bỏ ${skipped} cụm đã có` : ''}.`,
     line: (n: number, m: string) => `Dòng ${n}: ${m}`,
   },
+  sync: {
+    title: 'Đồng bộ với điện thoại',
+    titlePhone: 'Đồng bộ với máy tính',
+    intro:
+      'Đồng bộ qua OneDrive, không cần server. Mỗi máy giữ 1 file (chunkup-sync-pc.json, chunkup-sync-phone.json); khi đồng bộ, app gộp lượt ôn của cả hai máy rồi tính lại lịch ôn, nên ôn ở đâu cũng không mất.',
+    pickDir: 'Chọn thư mục OneDrive…',
+    pickHint: 'Nên tạo thư mục OneDrive\\ChunkUp rồi chọn nó.',
+    changeDir: 'Đổi thư mục',
+    folder: (n: string) => `Thư mục đồng bộ: ${n}`,
+    grant: 'Cho phép ghi thư mục',
+    syncNow: '🔄 Đồng bộ ngay',
+    last: (d: string) => `Lần đồng bộ gần nhất: ${d}`,
+    never: 'Chưa đồng bộ lần nào.',
+    done: (n: number, c: number, l: number) =>
+      `Đã gộp từ máy kia: ${n} cụm, ${c} thẻ, ${l} lượt ôn. Đã ghi file của máy này.`,
+    noOther: 'Chưa có file của máy kia trong thư mục; đã ghi file của máy này.',
+    phoneStep1: '1. Gửi dữ liệu của điện thoại lên OneDrive',
+    phoneSend: '📤 Gửi file đồng bộ',
+    phoneSent: (how: string) =>
+      how === 'shared'
+        ? 'Đã mở bảng Chia sẻ: chọn OneDrive › thư mục ChunkUp (ghi đè file cũ).'
+        : 'Đã tải file về; hãy tải nó lên OneDrive › ChunkUp.',
+    phoneStep2: '2. Lấy dữ liệu máy tính về',
+    phonePick: '📥 Mở file chunkup-sync-pc.json',
+    phonePickHint: 'Trong hộp chọn file, chọn OneDrive › ChunkUp › chunkup-sync-pc.json.',
+    wrongFile: 'File này không phải file đồng bộ của máy kia (cần chunkup-sync-pc.json).',
+    error: (e: string) => `Lỗi: ${e}`,
+  },
   pdf: {
     title: 'Đọc PDF',
     pick: 'Mở file PDF…',

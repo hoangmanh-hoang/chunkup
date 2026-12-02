@@ -9,6 +9,8 @@
     "dev:chrome": "wxt",
     "build": "wxt build -b edge",
     "build:chrome": "wxt build",
+    "build:pwa": "vite build --config vite.pwa.config.ts",
+    "preview:pwa": "vite preview --config vite.pwa.config.ts",
     "zip": "wxt zip -b edge",
     "typecheck": "tsc --noEmit",
     "lint": "biome check .",

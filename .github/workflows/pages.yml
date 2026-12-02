@@ -1,0 +1,37 @@
+# Đăng bản điện thoại (PWA) lên GitHub Pages mỗi lần đẩy lên nhánh main (docs/08 GĐ 11d).
+# Bật một lần: Settings → Pages → Source: GitHub Actions.
+name: pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # lockfile sinh trên Windows → dùng install để npm lấy bản native Linux
+      - run: npm install --no-audit --no-fund
+      - run: npm run build:pwa
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .output/pwa
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

@@ -3,7 +3,9 @@ import { checkIntegrity } from '../core/backup/integrity';
 import { makeAutoBackup } from '../data/autoBackup';
 import { backupFileName, exportAll, importAll, mergeAll, replaceAll } from '../data/backup';
 import { db } from '../data/db';
+import { makeSync } from '../data/sync';
 import { wrapDir } from './backupDir';
+import { isPwa } from './platform';
 
 export const autoBackup = makeAutoBackup(db, wrapDir);
 
@@ -55,3 +57,21 @@ export const backupService = {
     return { notes: r.notes, reviewLogs: r.reviewLogs, safety: safetyName };
   },
 };
+
+/** Đồng bộ máy tính ↔ điện thoại qua thư mục OneDrive (GĐ 11d) */
+export const syncService = makeSync(db, isPwa() ? 'phone' : 'pc', wrapDir);
+
+/**
+ * Gửi file đồng bộ đi: điện thoại mở bảng Chia sẻ (chọn OneDrive), máy không chia sẻ được thì tải về.
+ * Trả 'shared' | 'downloaded'.
+ */
+export async function shareOrDownload(name: string, text: string): Promise<'shared' | 'downloaded'> {
+  const file = new File([text], name, { type: 'application/json' });
+  const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean };
+  if (nav.canShare?.({ files: [file] })) {
+    await nav.share({ files: [file], title: name });
+    return 'shared';
+  }
+  downloadText(name, text);
+  return 'downloaded';
+}

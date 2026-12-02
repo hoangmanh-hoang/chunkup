@@ -12,6 +12,8 @@ export interface BackupDir {
   requestPermission(): Promise<PermissionState>;
   list(): Promise<string[]>;
   write(name: string, text: string): Promise<void>;
+  /** Đọc file; không có thì null */
+  read(name: string): Promise<string | null>;
   remove(name: string): Promise<void>;
 }
 
@@ -25,10 +27,10 @@ export type BackupStatus =
   | { kind: 'need-permission'; due: boolean; dirName: string; lastAt?: string }
   | { kind: 'ok'; due: boolean; dirName: string; lastAt?: string };
 
-async function getLocal<T>(db: ChunkUpDB, key: string): Promise<T | undefined> {
+export async function getLocal<T>(db: ChunkUpDB, key: string): Promise<T | undefined> {
   return (await db.settings.get(key))?.value as T | undefined;
 }
-async function setLocal(db: ChunkUpDB, key: string, value: unknown, now: Date): Promise<void> {
+export async function setLocal(db: ChunkUpDB, key: string, value: unknown, now: Date): Promise<void> {
   const at = now.toISOString();
   const row = await db.settings.get(key);
   await db.settings.put({ key, value, createdAt: row?.createdAt ?? at, updatedAt: at });

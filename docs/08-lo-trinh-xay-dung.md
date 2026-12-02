@@ -185,7 +185,7 @@ Từ đây bạn dùng app hằng ngày trong lúc xây tiếp. Từ GĐ 6: vào
 - [ ] **11a** Tối ưu tham số FSRS từ log của bạn; so FSRS-6 với FSRS-7 (docs/03 mục 9)
 - [ ] **11b** Kokoro TTS dựng sẵn âm thanh thư viện + vẽ chồng sóng âm khi nhại (docs/06 mục 4)
 - [ ] **11c** AI (Claude API): tách cụm từ câu, chấm câu tự viết, sinh câu biến đổi
-- [ ] **11d** PWA cho điện thoại + đồng bộ (gộp log rồi chạy lại FSRS, docs/02 mục 7)
+- [x] **11d** PWA cho điện thoại + đồng bộ (gộp log rồi chạy lại FSRS, docs/02 mục 7) — xong: build `npm run build:pwa`, đăng GitHub Pages, đồng bộ qua thư mục OneDrive (xem docs/09)
 - [x] **11e** Trình xem PDF (PDF.js) trong extension để tra từ khi đọc paper — ✔ 2026-12-02: trang `pdf.html` (mở từ side panel hoặc chân trang chủ; chọn file / kéo thả / `?url=` nếu trang cho tải chéo). `pdfjs-dist` 6.5.438 (chủ dự án đồng ý thư viện nặng; chỉ nạp ở trang PDF: 449 KB + worker 1,27 MB, không vào content script). Kiểm trong Chrome: bôi đen "adjustments" trong PDF → câu ghép đúng qua nhiều dòng, gợi ý cụm thư viện, lưu vào sổ tay kèm nguồn "📄 mau.pdf · trang 1". Ảnh `docs/anh/pdf-1-viewer.png`.
 - [x] **11f** Điền IPA tự động từ CMUdict cho toàn thư viện — ✔ 2026-12-02: `python tools/dien_ipa.py [--write]` điền 286 mục (chỉ mục chưa có IPA; đối chiếu 15 IPA viết tay của bản mẫu: khớp, chỉ khác /ə/ ở âm -tion, -sion và dấu nhấn phụ). Nguồn `tools/data/cmudict.dict` (BSD, kèm LICENSE). Sửa tay: email → /ˈiːmeɪl/.
 

@@ -1,6 +1,9 @@
 import { z } from 'zod';
+import { makeSchedulers } from '../core/scheduler';
+import { replayCard } from '../core/scheduler/replay';
 import { cardRowSchema, libraryChunkSchema, noteSchema, reviewLogRowSchema, settingsSchema } from '../core/schemas';
 import type { ChunkUpDB, SettingRow } from './db';
+import { makeRepos } from './repositories';
 
 export const BACKUP_FORMAT = 'chunkup-backup';
 
@@ -162,6 +165,8 @@ export interface MergeResult {
  */
 export async function mergeAll(db: ChunkUpDB, data: unknown): Promise<MergeResult> {
   const t = parseBackup(db, data).tables;
+  // Tạo bộ lập lịch TRƯỚC giao dịch (hàm async ngoài Dexie làm giao dịch tự đóng). Không fuzz để chạy lại ra đúng.
+  const schedulers = await makeSchedulers(await makeRepos(db).settingsRepo.get(), { fuzz: false });
   return db.transaction('rw', [db.library, db.notes, db.cards, db.reviewLogs, db.settings], async () => {
     const newer = <R extends { id: string; updatedAt: string }>(incoming: R[], local: (R | undefined)[]) =>
       incoming.filter((r, i) => {
@@ -177,6 +182,17 @@ export async function mergeAll(db: ChunkUpDB, data: unknown): Promise<MergeResul
     await db.notes.bulkPut(notes);
     await db.cards.bulkPut(cards);
     await db.reviewLogs.bulkAdd(logs);
+
+    // Thẻ được ôn trên cả hai máy: log mới đến từ máy kia + log có sẵn ở máy này → chạy lại FSRS
+    const touched = new Set(logs.map((l) => l.cardId));
+    for (const cardId of touched) {
+      const all = await db.reviewLogs.where('cardId').equals(cardId).toArray();
+      const row = await db.cards.get(cardId);
+      if (!row || all.length === logs.filter((l) => l.cardId === cardId).length) continue; // chỉ một máy ôn → giữ thẻ đã gộp
+      const mem = replayCard(schedulers[row.facet], new Date(row.createdAt), row.id, all);
+      const last = all.reduce((m, l) => Math.max(l.reviewedAt, m), row.updatedAt);
+      await db.cards.put({ ...row, mem, dueAt: mem.dueAt.toISOString(), updatedAt: last });
+    }
 
     const known = t.settings.find((r) => r.key === 'knownLibrary');
     if (known && Array.isArray(known.value)) {

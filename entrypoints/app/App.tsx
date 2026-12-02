@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { browser } from 'wxt/browser';
 import { sessionService, statsService } from '../../src/data/sessionService';
+import { isPwa } from '../../src/services/platform';
 import { Owl } from '../../src/ui/components/Owl';
 import { useHashRoute } from '../../src/ui/hooks/useHashRoute';
 import { vi } from '../../src/ui/strings.vi';
@@ -145,14 +146,19 @@ function Home() {
           🎧 {vi.openLabVoice}
         </a>{' '}
         ·{' '}
-        <a href={browser.runtime.getURL('/pdf.html')} className="underline hover:text-ink" data-testid="open-pdf">
-          {vi.pdf.open}
-        </a>{' '}
-        ·{' '}
+        {!isPwa() && (
+          <>
+            <a href={browser.runtime.getURL('/pdf.html')} className="underline hover:text-ink" data-testid="open-pdf">
+              {vi.pdf.open}
+            </a>{' '}
+            ·{' '}
+          </>
+        )}
         <a href="#/lab/shadow" className="underline hover:text-ink">
           🎙 {vi.shadow.labTitle}
         </a>{' '}
-        · v{browser.runtime.getManifest().version} · ID {browser.runtime.id}
+        · v{browser.runtime.getManifest().version}
+        {!isPwa() && ` · ID ${browser.runtime.id}`}
       </footer>
     </div>
   );

@@ -1,7 +1,8 @@
+import { FakeDir } from '../helpers/fakeDir';
 import 'fake-indexeddb/auto';
 import { afterEach, describe, expect, it } from 'vitest';
 import starter from '../../data/seed/starter-sample.json';
-import { type BackupDir, LAST_KEY, makeAutoBackup } from '../../src/data/autoBackup';
+import { LAST_KEY, makeAutoBackup } from '../../src/data/autoBackup';
 import { backupFileName, backupSchema, exportAll } from '../../src/data/backup';
 import { ChunkUpDB } from '../../src/data/db';
 import { ensureLibrary } from '../../src/data/seed';
@@ -15,27 +16,6 @@ afterEach(async () => {
 });
 
 /** Thư mục giả: lưu file trong Map, quyền đổi được */
-class FakeDir implements BackupDir {
-  name = 'backups';
-  files = new Map<string, string>();
-  perm: PermissionState = 'granted';
-  async permission() {
-    return this.perm;
-  }
-  async requestPermission() {
-    this.perm = 'granted';
-    return this.perm;
-  }
-  async list() {
-    return [...this.files.keys()];
-  }
-  async write(name: string, text: string) {
-    this.files.set(name, text);
-  }
-  async remove(name: string) {
-    this.files.delete(name);
-  }
-}
 
 async function setup() {
   const db = new ChunkUpDB(`auto-${n++}`);
