@@ -185,6 +185,21 @@ export const vi = {
     testBtn: 'Thử: nhắc sau 2 phút',
     testSet: 'Đã hẹn thông báo thử sau 2 phút.',
   },
+  home: {
+    loading: 'Đang xem hôm nay có gì…',
+    plan: (due: number, fresh: number, min: number) =>
+      `Hôm nay có ${due} cụm đến hạn và ${fresh} cụm mới, mất khoảng ${min} phút.`,
+    allDone: 'Xong hết việc hôm nay rồi! Muốn học thêm thì bấm bắt đầu.',
+    goal: 'Mục tiêu hôm nay',
+    doneToday: (n: number) => `${n} lượt hôm nay`,
+    streakTitle: 'Chuỗi ngày học',
+    days: 'ngày',
+    xpToday: 'XP hôm nay',
+    notebookDesc: 'Cụm bạn tự thêm hoặc lưu từ web.',
+    libraryDesc: 'Tìm cụm, nghĩa, câu ví dụ.',
+    statsDesc: 'Lịch ôn, tỉ lệ nhớ, vườn trí nhớ.',
+    open: 'Mở',
+  },
   mascot: {
     title: 'Chọn bạn đồng hành',
     change: 'Bấm để đổi linh vật',

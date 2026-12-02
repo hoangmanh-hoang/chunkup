@@ -27,12 +27,32 @@ import { GoalRing, Stats } from './pages/Stats';
 
 function StatCard({ icon, label, value, tone }: { icon: string; label: string; value: number; tone: string }) {
   return (
-    <div className="card flex flex-col gap-1">
-      <span className="text-sm text-muted">
-        {icon} {label}
-      </span>
-      <span className={`text-4xl font-bold tabular-nums ${tone}`}>{useCountUp(value)}</span>
+    <div className="card flex items-center gap-4 !p-5">
+      <span className="grid size-12 place-items-center rounded-2xl bg-gray-50 text-2xl">{icon}</span>
+      <div className="flex flex-col">
+        <span className="text-sm text-muted">{label}</span>
+        <span className={`text-3xl font-bold tabular-nums ${tone}`}>{useCountUp(value)}</span>
+      </div>
     </div>
+  );
+}
+
+function Tile(p: { href: string; testId: string; icon: string; tint: string; title: string; desc: string }) {
+  return (
+    <a href={p.href} className="card tile group flex flex-col gap-3 !p-5" data-testid={p.testId}>
+      <span
+        className={`grid size-12 place-items-center rounded-2xl text-2xl transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6 ${p.tint}`}
+      >
+        {p.icon}
+      </span>
+      <div>
+        <h2 className="font-semibold">{p.title}</h2>
+        <p className="text-sm text-muted">{p.desc}</p>
+      </div>
+      <span className="text-sm font-medium text-primary transition-transform duration-300 group-hover:translate-x-1">
+        {vi.home.open} →
+      </span>
+    </a>
   );
 }
 
@@ -75,16 +95,17 @@ function Home() {
     browser.runtime.sendMessage({ type: 'RESCHEDULE' }).catch(() => {});
   }, []);
 
+  const h = vi.home;
+  const todo = (stats?.due ?? 0) + (stats?.fresh ?? 0);
   return (
-    <div className="mx-auto flex max-w-5xl flex-col gap-6 px-6 py-8">
+    <div className="mx-auto flex max-w-5xl flex-col gap-5 px-5 py-7">
       <header className="relative z-30 flex flex-wrap items-center gap-4">
         <MascotPicker />
         <div className="flex-1">
-          <h1 className="text-2xl font-bold">{vi.appName}</h1>
+          <h1 className="text-2xl font-bold tracking-tight">{vi.appName}</h1>
           <p className="text-muted">{vi.tagline}</p>
         </div>
         <a href="#/stats" className="flex items-center gap-2" data-testid="home-streak" title={vi.statsPage.nav}>
-          <GoalRing value={day?.goal ?? 0} size={44} />
           <span className="chip !bg-amber-50 !text-sun">{vi.statsPage.streak(day?.streak.days ?? 0)}</span>
           <span className="chip !bg-violet-50 !text-grape">{vi.statsPage.xp(day?.xp ?? 0)}</span>
         </a>
@@ -92,51 +113,78 @@ function Home() {
 
       <BackupBanner />
 
-      <Greeting text={vi.greeting(now.getHours())} />
+      {/* Hàng 1: khung "Hôm nay" (2/3) + chuỗi ngày (1/3) */}
+      <section className="grid grid-cols-1 gap-5 md:grid-cols-3">
+        <div className="card hero-card relative overflow-hidden md:col-span-2 !p-7">
+          <div className="relative flex flex-col gap-5 sm:flex-row sm:items-center">
+            <div className="flex flex-1 flex-col gap-3">
+              <Greeting text={vi.greeting(now.getHours())} />
+              <p className="text-muted" data-testid="home-plan">
+                {stats === null ? h.loading : todo > 0 ? h.plan(stats.due, stats.fresh, stats.minutes) : h.allDone}
+              </p>
+              <div>
+                <a className="btn btn-primary btn-breathe px-8 py-4 text-lg" href="#/review" data-testid="start">
+                  ▶ {vi.startLearning}
+                </a>
+              </div>
+            </div>
+            <a href="#/stats" className="flex flex-col items-center gap-1 self-center" title={h.goal}>
+              <GoalRing value={day?.goal ?? 0} size={112} />
+              <span className="text-xs text-muted">{h.doneToday(day?.doneToday ?? 0)}</span>
+            </a>
+          </div>
+        </div>
 
-      <section className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <a href="#/stats" className="card flex flex-col justify-between gap-3 !p-6" data-testid="home-streak-card">
+          <div className="flex items-center justify-between">
+            <span className="text-sm font-medium text-muted">{h.streakTitle}</span>
+            <span className="flame text-3xl">🔥</span>
+          </div>
+          <div>
+            <span className="text-5xl font-bold tabular-nums text-sun">{useCountUp(day?.streak.days ?? 0)}</span>
+            <span className="ml-2 text-muted">{h.days}</span>
+          </div>
+          <div className="flex items-center justify-between rounded-2xl bg-violet-50 px-3 py-2 text-sm">
+            <span className="text-muted">{h.xpToday}</span>
+            <span className="font-semibold text-grape">+{day?.xpToday ?? 0} XP</span>
+          </div>
+        </a>
+      </section>
+
+      {/* Hàng 2: ba con số */}
+      <section className="grid grid-cols-1 gap-5 sm:grid-cols-3">
         <StatCard icon="⏰" label={vi.stats.due} value={stats?.due ?? 0} tone="text-sun" />
         <StatCard icon="🌱" label={vi.stats.newToday} value={stats?.fresh ?? 0} tone="text-primary" />
         <StatCard icon="🌟" label={vi.stats.mastered} value={stats?.mastered ?? 0} tone="text-grape" />
       </section>
 
-      <div className="flex flex-col items-center gap-2">
-        <a className="btn btn-primary btn-breathe px-10 py-4 text-lg" href="#/review" data-testid="start">
-          ▶ {vi.startLearning}
-          {stats && stats.due + stats.fresh > 0 && (
-            <span className="font-normal opacity-90">(≈ {stats.minutes} phút)</span>
-          )}
-        </a>
-      </div>
-
-      <a href="#/notebook" className="card flex items-center gap-4 !p-5 hover:shadow-glow" data-testid="open-notebook">
-        <span className="text-3xl">📒</span>
-        <div className="flex-1">
-          <h2 className="text-lg font-semibold">{vi.notebook.title}</h2>
-          <p className="text-sm text-muted">{vi.notebook.intro}</p>
-        </div>
-        <span className="text-muted">→</span>
-      </a>
-
-      <a href="#/stats" className="card flex items-center gap-4 !p-5 hover:shadow-glow" data-testid="open-stats">
-        <span className="text-3xl">📊</span>
-        <div className="flex-1">
-          <h2 className="text-lg font-semibold">{vi.statsPage.title}</h2>
-          <p className="text-sm text-muted">
-            {vi.statsPage.levelsTitle} · {vi.statsPage.heatTitle} · {vi.statsPage.storageTitle}
-          </p>
-        </div>
-        <span className="text-muted">→</span>
-      </a>
-
-      <a href="#/library" className="card flex items-center gap-4 !p-5 hover:shadow-glow" data-testid="open-library">
-        <span className="text-3xl">📚</span>
-        <div className="flex-1">
-          <h2 className="text-lg font-semibold">{vi.library.title}</h2>
-          <p className="text-sm text-muted">{vi.library.search}</p>
-        </div>
-        <span className="text-muted">→</span>
-      </a>
+      {/* Hàng 3: lối tắt */}
+      <section className="grid grid-cols-1 gap-5 sm:grid-cols-3">
+        <Tile
+          href="#/notebook"
+          testId="open-notebook"
+          icon="📒"
+          tint="bg-amber-100"
+          title={vi.notebook.title}
+          desc={h.notebookDesc}
+        />
+        <Tile
+          href="#/library"
+          testId="open-library"
+          icon="📚"
+          tint="bg-sky-100"
+          title={vi.library.title}
+          desc={h.libraryDesc}
+        />
+        <Tile
+          href="#/stats"
+          testId="open-stats"
+          icon="📊"
+          tint="bg-violet-100"
+          title={vi.statsPage.title}
+          desc={h.statsDesc}
+        />
+      </section>
 
       <footer className="pb-4 text-center text-xs text-muted" data-testid="footer">
         <a href="#/lab/data" className="underline hover:text-ink">

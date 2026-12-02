@@ -219,6 +219,23 @@ button.card:active {
   to { opacity: 1; transform: none; }
 }
 
+/* Khung "Hôm nay": vệt màu loang ở góc cho nổi bật hơn các khung khác */
+.hero-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 100% 0%, rgb(52 211 153 / 0.16), transparent 55%),
+    radial-gradient(circle at 0% 100%, rgb(56 189 248 / 0.1), transparent 50%);
+}
+/* Lửa chuỗi ngày bập bùng */
+.flame { display: inline-block; animation: cu-flame 1.8s ease-in-out infinite; transform-origin: 50% 90%; }
+@keyframes cu-flame {
+  0%, 100% { transform: scale(1) rotate(-3deg); }
+  50% { transform: scale(1.12) rotate(3deg); }
+}
+
 /* Người dùng bật "giảm chuyển động" trong Windows → tắt hết */
 @media (prefers-reduced-motion: reduce) {
   *,
