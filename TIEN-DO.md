@@ -78,3 +78,4 @@
 - 2026-12-02 — Sửa nút "C" tra từ bị icon DDict che: nút giờ hiện trên đầu vùng bôi đen thay vì cạnh con trỏ.
 - 2026-12-02 — Bong bóng tra từ với đoạn bôi đen dài: tiêu đề tối đa 3 dòng, gợi ý tối đa 2 dòng, chữ tự xuống dòng; bôi gần hết câu thì ẩn phần "Trong câu".
 - 2026-12-02 — Cải tiến chung: side panel ôn nhanh thật (dùng lại màn ôn, nút Bắt đầu học kèm số cụm cần làm); popup hiện đúng số cụm đến hạn (trước đây luôn 0); tách trang ít dùng (lab, duyệt nháp, giọng đọc) và dữ liệu thư viện thành file riêng — bản điện thoại: file chính 1,07 MB → 655 KB.
+- 2026-12-02 — Chủ đề nền cá nhân hoá (nút 🎨 ở trang chủ, hoặc Cài đặt › Dữ liệu): 7 chủ đề tự vẽ SVG (hoa lá, trái tim, trời sao, biển xanh, mùa thu, dấu chân, trơn) + ảnh của bạn (thu về ≤ 2400 px JPEG, thanh làm sáng/làm mờ). Lưu trên máy này (khoá local:, không vào sao lưu/đồng bộ); áp cho mọi trang extension. 1.676 test xanh.

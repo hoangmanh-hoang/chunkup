@@ -94,12 +94,112 @@ html body {
    ========================================================================== */
 /* Nền kem đặt ở html; body trong suốt để hai lớp ::before/::after (z-index âm) không bị nền body che */
 html {
-  background: #fffbf5;
+  background: var(--bg-base);
 }
 html body {
   background: transparent;
   min-height: 100vh;
 }
+/* ==========================================================================
+   Chủ đề nền (cá nhân hoá, kiểu "chủ đề" của app nhắn tin). Mỗi chủ đề chỉ đổi biến CSS;
+   hình đều tự vẽ bằng SVG. Chọn ở trang chủ (nút 🎨) — src/ui/theme.ts gắn data-theme lên <html>.
+   ========================================================================== */
+:root,
+html[data-theme="floral"],
+[data-theme-preview="floral"] {
+  --bg-base: #fffbf5;
+  --bg-pattern: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'> <g fill='none' stroke-linecap='round' stroke-linejoin='round'> <g transform='translate(40 50) rotate(-30)' stroke='%236ee7b7' stroke-width='2'><path d='M0 0C12-20 40-20 48 0C40 20 12 20 0 0Z' fill='%23d1fae5'/><path d='M4 0H44'/></g> <g transform='translate(190 40) rotate(35)' stroke='%23a7f3d0' stroke-width='2'><path d='M0 0C10-16 32-16 38 0C32 16 10 16 0 0Z' fill='%23ecfdf5'/><path d='M4 0H34'/></g> <g transform='translate(150 150)'><g fill='%23fbcfe8' stroke='%23f9a8d4' stroke-width='1.5'><circle cx='0' cy='-12' r='9'/><circle cx='11.4' cy='-3.7' r='9'/><circle cx='7' cy='9.7' r='9'/><circle cx='-7' cy='9.7' r='9'/><circle cx='-11.4' cy='-3.7' r='9'/></g><circle r='5.5' fill='%23fde68a' stroke='%23fcd34d' stroke-width='1.5'/></g> <g transform='translate(60 190)'><g fill='%23ddd6fe' stroke='%23c4b5fd' stroke-width='1.5'><circle cx='0' cy='-8' r='6'/><circle cx='7.6' cy='-2.5' r='6'/><circle cx='4.7' cy='6.5' r='6'/><circle cx='-4.7' cy='6.5' r='6'/><circle cx='-7.6' cy='-2.5' r='6'/></g><circle r='3.5' fill='%23fef3c7'/></g> <g transform='translate(225 200) rotate(-70)' stroke='%23bae6fd' stroke-width='2'><path d='M0 0C8-13 26-13 30 0C26 13 8 13 0 0Z' fill='%23f0f9ff'/></g> <path d='M110 70c8-6 18-6 24 2' stroke='%23fde68a' stroke-width='2'/> <circle cx='100' cy='230' r='2.5' fill='%23fcd34d'/><circle cx='20' cy='120' r='2' fill='%23f9a8d4'/><circle cx='240' cy='110' r='2' fill='%23a7f3d0'/> </g></svg>");
+  --bg-pattern-size: 260px 260px;
+  --bg-pattern-opacity: 0.55;
+  --blob-1: rgb(52 211 153 / 0.18);
+  --blob-2: rgb(244 114 182 / 0.13);
+  --blob-3: rgb(56 189 248 / 0.15);
+}
+html[data-theme="hearts"],
+[data-theme-preview="hearts"] {
+  --bg-base: #fff5f8;
+  --bg-pattern: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'><path transform='translate(30 30) rotate(-15) scale(1.6)' d='M0 4C0-3 9-5 10 2C11-5 20-3 20 4C20 11 10 17 10 17C10 17 0 11 0 4Z' fill='%23fbcfe8' stroke='%23f472b6' stroke-width='1.2'/><path transform='translate(150 40) rotate(20) scale(1.1)' d='M0 4C0-3 9-5 10 2C11-5 20-3 20 4C20 11 10 17 10 17C10 17 0 11 0 4Z' fill='%23fecdd3' stroke='%23fb7185' stroke-width='1.2'/><path transform='translate(100 120) rotate(8) scale(2.0)' d='M0 4C0-3 9-5 10 2C11-5 20-3 20 4C20 11 10 17 10 17C10 17 0 11 0 4Z' fill='%23fce7f3' stroke='%23f9a8d4' stroke-width='1.2'/><path transform='translate(25 160) rotate(-25) scale(1.0)' d='M0 4C0-3 9-5 10 2C11-5 20-3 20 4C20 11 10 17 10 17C10 17 0 11 0 4Z' fill='%23fda4af' stroke='%23f43f5e' stroke-width='1.2'/><path transform='translate(175 150) rotate(-8) scale(1.4)' d='M0 4C0-3 9-5 10 2C11-5 20-3 20 4C20 11 10 17 10 17C10 17 0 11 0 4Z' fill='%23fbcfe8' stroke='%23ec4899' stroke-width='1.2'/><circle cx='80' cy='70' r='2.5' fill='%23f9a8d4'/><circle cx='200' cy='100' r='2' fill='%23fda4af'/><circle cx='60' cy='205' r='2' fill='%23f472b6'/></svg>");
+  --bg-pattern-size: 220px 220px;
+  --bg-pattern-opacity: 0.6;
+  --blob-1: rgb(244 114 182 / 0.2);
+  --blob-2: rgb(251 113 133 / 0.16);
+  --blob-3: rgb(216 180 254 / 0.16);
+}
+html[data-theme="stars"],
+[data-theme-preview="stars"] {
+  --bg-base: #f8f7ff;
+  --bg-pattern: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'><path transform='translate(40 40) scale(1.4)' d='M0-10L2.4-3.2L9.5-3.1L3.8 1.2L5.9 8.1L0 4L-5.9 8.1L-3.8 1.2L-9.5-3.1L-2.4-3.2Z' fill='%23fde68a' stroke='%23a78bfa' stroke-width='0.6' stroke-linejoin='round'/><path transform='translate(180 60) scale(0.9)' d='M0-10L2.4-3.2L9.5-3.1L3.8 1.2L5.9 8.1L0 4L-5.9 8.1L-3.8 1.2L-9.5-3.1L-2.4-3.2Z' fill='%23ddd6fe' stroke='%23a78bfa' stroke-width='0.6' stroke-linejoin='round'/><path transform='translate(120 150) scale(1.8)' d='M0-10L2.4-3.2L9.5-3.1L3.8 1.2L5.9 8.1L0 4L-5.9 8.1L-3.8 1.2L-9.5-3.1L-2.4-3.2Z' fill='%23fef3c7' stroke='%23a78bfa' stroke-width='0.6' stroke-linejoin='round'/><path transform='translate(30 190) scale(1.0)' d='M0-10L2.4-3.2L9.5-3.1L3.8 1.2L5.9 8.1L0 4L-5.9 8.1L-3.8 1.2L-9.5-3.1L-2.4-3.2Z' fill='%23c4b5fd' stroke='%23a78bfa' stroke-width='0.6' stroke-linejoin='round'/><path transform='translate(210 200) scale(1.2)' d='M0-10L2.4-3.2L9.5-3.1L3.8 1.2L5.9 8.1L0 4L-5.9 8.1L-3.8 1.2L-9.5-3.1L-2.4-3.2Z' fill='%23fde68a' stroke='%23a78bfa' stroke-width='0.6' stroke-linejoin='round'/><path d='M190 120a16 16 0 1 0 14 22a13 13 0 1 1-14-22z' fill='%23fef9c3' stroke='%23facc15' stroke-width='1.2'/><circle cx='90' cy='80' r='2' fill='%23c4b5fd'/><circle cx='70' cy='225' r='1.6' fill='%23a78bfa'/><circle cx='150' cy='20' r='1.6' fill='%23facc15'/><circle cx='230' cy='130' r='1.4' fill='%23a78bfa'/></svg>");
+  --bg-pattern-size: 240px 240px;
+  --bg-pattern-opacity: 0.7;
+  --blob-1: rgb(167 139 250 / 0.2);
+  --blob-2: rgb(250 204 21 / 0.14);
+  --blob-3: rgb(129 140 248 / 0.16);
+}
+html[data-theme="ocean"],
+[data-theme-preview="ocean"] {
+  --bg-base: #f3fbff;
+  --bg-pattern: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'><circle cx='40' cy='50' r='14' fill='%23e0f2fe' stroke='%237dd3fc' stroke-width='1.5'/><path d='M33.0 47.2a7.700000000000001 7.700000000000001 0 0 1 4.8999999999999995 -4.8999999999999995' stroke='%23fff' stroke-width='1.6' fill='none' stroke-linecap='round'/><circle cx='70' cy='30' r='6' fill='%23e0f2fe' stroke='%237dd3fc' stroke-width='1.5'/><path d='M67.0 28.8a3.3000000000000003 3.3000000000000003 0 0 1 2.0999999999999996 -2.0999999999999996' stroke='%23fff' stroke-width='1.6' fill='none' stroke-linecap='round'/><circle cx='170' cy='70' r='10' fill='%23e0f2fe' stroke='%237dd3fc' stroke-width='1.5'/><path d='M165.0 68.0a5.5 5.5 0 0 1 3.5 -3.5' stroke='%23fff' stroke-width='1.6' fill='none' stroke-linecap='round'/><circle cx='120' cy='160' r='18' fill='%23e0f2fe' stroke='%237dd3fc' stroke-width='1.5'/><path d='M111.0 156.4a9.9 9.9 0 0 1 6.3 -6.3' stroke='%23fff' stroke-width='1.6' fill='none' stroke-linecap='round'/><circle cx='200' cy='180' r='8' fill='%23e0f2fe' stroke='%237dd3fc' stroke-width='1.5'/><path d='M196.0 178.4a4.4 4.4 0 0 1 2.8 -2.8' stroke='%23fff' stroke-width='1.6' fill='none' stroke-linecap='round'/><circle cx='40' cy='200' r='9' fill='%23e0f2fe' stroke='%237dd3fc' stroke-width='1.5'/><path d='M35.5 198.2a4.95 4.95 0 0 1 3.15 -3.15' stroke='%23fff' stroke-width='1.6' fill='none' stroke-linecap='round'/><path d='M10 120q15-10 30 0t30 0t30 0' fill='none' stroke='%23bae6fd' stroke-width='2' stroke-linecap='round'/><path d='M150 230q15-10 30 0t30 0' fill='none' stroke='%23a5f3fc' stroke-width='2' stroke-linecap='round'/></svg>");
+  --bg-pattern-size: 240px 240px;
+  --bg-pattern-opacity: 0.65;
+  --blob-1: rgb(56 189 248 / 0.2);
+  --blob-2: rgb(45 212 191 / 0.16);
+  --blob-3: rgb(129 140 248 / 0.12);
+}
+html[data-theme="autumn"],
+[data-theme-preview="autumn"] {
+  --bg-base: #fffaf3;
+  --bg-pattern: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'><g transform='translate(30 50) rotate(-20) scale(1.3)'><path d='M0 0C6-14 24-16 34-8C30 6 14 14 0 0Z' fill='%23fed7aa' stroke='%23fb923c' stroke-width='1.4'/><path d='M2-1C12-6 22-8 30-8' stroke='%23fb923c' stroke-width='1.2' fill='none'/></g><g transform='translate(160 40) rotate(30) scale(1)'><path d='M0 0C6-14 24-16 34-8C30 6 14 14 0 0Z' fill='%23fde68a' stroke='%23f59e0b' stroke-width='1.4'/><path d='M2-1C12-6 22-8 30-8' stroke='%23f59e0b' stroke-width='1.2' fill='none'/></g><g transform='translate(110 140) rotate(-60) scale(1.5)'><path d='M0 0C6-14 24-16 34-8C30 6 14 14 0 0Z' fill='%23fecaca' stroke='%23f87171' stroke-width='1.4'/><path d='M2-1C12-6 22-8 30-8' stroke='%23f87171' stroke-width='1.2' fill='none'/></g><g transform='translate(30 190) rotate(15) scale(1)'><path d='M0 0C6-14 24-16 34-8C30 6 14 14 0 0Z' fill='%23fef3c7' stroke='%23fbbf24' stroke-width='1.4'/><path d='M2-1C12-6 22-8 30-8' stroke='%23fbbf24' stroke-width='1.2' fill='none'/></g><g transform='translate(190 170) rotate(70) scale(1.1)'><path d='M0 0C6-14 24-16 34-8C30 6 14 14 0 0Z' fill='%23ffedd5' stroke='%23f97316' stroke-width='1.4'/><path d='M2-1C12-6 22-8 30-8' stroke='%23f97316' stroke-width='1.2' fill='none'/></g><circle cx='90' cy='60' r='2.5' fill='%23fdba74'/><circle cx='220' cy='110' r='2' fill='%23fcd34d'/><circle cx='120' cy='225' r='2' fill='%23fca5a5'/></svg>");
+  --bg-pattern-size: 240px 240px;
+  --bg-pattern-opacity: 0.6;
+  --blob-1: rgb(251 146 60 / 0.18);
+  --blob-2: rgb(250 204 21 / 0.15);
+  --blob-3: rgb(248 113 113 / 0.12);
+}
+html[data-theme="paws"],
+[data-theme-preview="paws"] {
+  --bg-base: #fffcf7;
+  --bg-pattern: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'><g transform='translate(40 40) rotate(-20) scale(1.4)' fill='%23e7e5e4' stroke='%23a8a29e' stroke-width='1.2'><ellipse cx='0' cy='6' rx='8' ry='6.5'/><circle cx='-9' cy='-4' r='3.4'/><circle cx='-3.5' cy='-9.5' r='3.4'/><circle cx='3.5' cy='-9.5' r='3.4'/><circle cx='9' cy='-4' r='3.4'/></g><g transform='translate(90 95) rotate(10) scale(1.1)' fill='%23fde68a' stroke='%23d97706' stroke-width='1.2'><ellipse cx='0' cy='6' rx='8' ry='6.5'/><circle cx='-9' cy='-4' r='3.4'/><circle cx='-3.5' cy='-9.5' r='3.4'/><circle cx='3.5' cy='-9.5' r='3.4'/><circle cx='9' cy='-4' r='3.4'/></g><g transform='translate(170 60) rotate(25) scale(1.3)' fill='%23fed7aa' stroke='%23ea580c' stroke-width='1.2'><ellipse cx='0' cy='6' rx='8' ry='6.5'/><circle cx='-9' cy='-4' r='3.4'/><circle cx='-3.5' cy='-9.5' r='3.4'/><circle cx='3.5' cy='-9.5' r='3.4'/><circle cx='9' cy='-4' r='3.4'/></g><g transform='translate(130 170) rotate(-10) scale(1.6)' fill='%23e7e5e4' stroke='%23a8a29e' stroke-width='1.2'><ellipse cx='0' cy='6' rx='8' ry='6.5'/><circle cx='-9' cy='-4' r='3.4'/><circle cx='-3.5' cy='-9.5' r='3.4'/><circle cx='3.5' cy='-9.5' r='3.4'/><circle cx='9' cy='-4' r='3.4'/></g><g transform='translate(40 190) rotate(30) scale(1.0)' fill='%23fbcfe8' stroke='%23db2777' stroke-width='1.2'><ellipse cx='0' cy='6' rx='8' ry='6.5'/><circle cx='-9' cy='-4' r='3.4'/><circle cx='-3.5' cy='-9.5' r='3.4'/><circle cx='3.5' cy='-9.5' r='3.4'/><circle cx='9' cy='-4' r='3.4'/></g><g transform='translate(210 210) rotate(-30) scale(1.1)' fill='%23fde68a' stroke='%23d97706' stroke-width='1.2'><ellipse cx='0' cy='6' rx='8' ry='6.5'/><circle cx='-9' cy='-4' r='3.4'/><circle cx='-3.5' cy='-9.5' r='3.4'/><circle cx='3.5' cy='-9.5' r='3.4'/><circle cx='9' cy='-4' r='3.4'/></g></svg>");
+  --bg-pattern-size: 240px 240px;
+  --bg-pattern-opacity: 0.5;
+  --blob-1: rgb(251 191 36 / 0.16);
+  --blob-2: rgb(244 114 182 / 0.12);
+  --blob-3: rgb(168 162 158 / 0.14);
+}
+html[data-theme="plain"],
+[data-theme-preview="plain"] {
+  --bg-base: #fbfaf8;
+  --bg-pattern: none;
+  --bg-pattern-size: auto;
+  --bg-pattern-opacity: 0;
+  --blob-1: rgb(52 211 153 / 0.12);
+  --blob-2: rgb(244 114 182 / 0.1);
+  --blob-3: rgb(56 189 248 / 0.12);
+}
+/* Ô xem trước chủ đề trong bảng chọn: dùng chính biến của chủ đề đó */
+.theme-swatch {
+  background:
+    radial-gradient(circle at 25% 30%, var(--blob-1), transparent 60%),
+    radial-gradient(circle at 80% 75%, var(--blob-3), transparent 60%),
+    var(--bg-pattern) 0 0 / 110px 110px,
+    var(--bg-base);
+}
+
+/* Nền ảnh của riêng bạn: ảnh phủ kín, làm mờ + phủ lớp trắng để chữ và khung vẫn dễ đọc */
+html[data-theme="image"] {
+  --bg-base: #f5f5f4;
+}
+html[data-theme="image"] body::before {
+  inset: calc(var(--bg-blur, 0px) * -2);
+  background: var(--bg-image, none) center / cover no-repeat;
+  opacity: 1;
+  filter: blur(var(--bg-blur, 0px));
+}
+html[data-theme="image"] body::after {
+  inset: 0;
+  background: rgb(255 255 255 / var(--bg-dim, 0.35));
+  animation: none;
+}
+
 /* Lớp hoa lá: cố định, nằm dưới mọi thứ, mờ để không giành mắt với nội dung */
 html body::before {
   content: "";
@@ -107,9 +207,9 @@ html body::before {
   inset: 0;
   z-index: -2;
   pointer-events: none;
-  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'> <g fill='none' stroke-linecap='round' stroke-linejoin='round'> <g transform='translate(40 50) rotate(-30)' stroke='%236ee7b7' stroke-width='2'><path d='M0 0C12-20 40-20 48 0C40 20 12 20 0 0Z' fill='%23d1fae5'/><path d='M4 0H44'/></g> <g transform='translate(190 40) rotate(35)' stroke='%23a7f3d0' stroke-width='2'><path d='M0 0C10-16 32-16 38 0C32 16 10 16 0 0Z' fill='%23ecfdf5'/><path d='M4 0H34'/></g> <g transform='translate(150 150)'><g fill='%23fbcfe8' stroke='%23f9a8d4' stroke-width='1.5'><circle cx='0' cy='-12' r='9'/><circle cx='11.4' cy='-3.7' r='9'/><circle cx='7' cy='9.7' r='9'/><circle cx='-7' cy='9.7' r='9'/><circle cx='-11.4' cy='-3.7' r='9'/></g><circle r='5.5' fill='%23fde68a' stroke='%23fcd34d' stroke-width='1.5'/></g> <g transform='translate(60 190)'><g fill='%23ddd6fe' stroke='%23c4b5fd' stroke-width='1.5'><circle cx='0' cy='-8' r='6'/><circle cx='7.6' cy='-2.5' r='6'/><circle cx='4.7' cy='6.5' r='6'/><circle cx='-4.7' cy='6.5' r='6'/><circle cx='-7.6' cy='-2.5' r='6'/></g><circle r='3.5' fill='%23fef3c7'/></g> <g transform='translate(225 200) rotate(-70)' stroke='%23bae6fd' stroke-width='2'><path d='M0 0C8-13 26-13 30 0C26 13 8 13 0 0Z' fill='%23f0f9ff'/></g> <path d='M110 70c8-6 18-6 24 2' stroke='%23fde68a' stroke-width='2'/> <circle cx='100' cy='230' r='2.5' fill='%23fcd34d'/><circle cx='20' cy='120' r='2' fill='%23f9a8d4'/><circle cx='240' cy='110' r='2' fill='%23a7f3d0'/> </g></svg>");
-  background-size: 260px 260px;
-  opacity: 0.55;
+  background-image: var(--bg-pattern);
+  background-size: var(--bg-pattern-size);
+  opacity: var(--bg-pattern-opacity);
 }
 /* Ba đốm màu loang trôi rất chậm phía sau — tạo chiều sâu, khung trắng nổi lên trên */
 html body::after {
@@ -119,9 +219,9 @@ html body::after {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(circle at 20% 25%, rgb(52 211 153 / 0.18), transparent 32vmax),
-    radial-gradient(circle at 80% 15%, rgb(244 114 182 / 0.13), transparent 30vmax),
-    radial-gradient(circle at 65% 85%, rgb(56 189 248 / 0.15), transparent 34vmax);
+    radial-gradient(circle at 20% 25%, var(--blob-1), transparent 32vmax),
+    radial-gradient(circle at 80% 15%, var(--blob-2), transparent 30vmax),
+    radial-gradient(circle at 65% 85%, var(--blob-3), transparent 34vmax);
   animation: cu-drift 28s ease-in-out infinite alternate;
   will-change: transform;
 }

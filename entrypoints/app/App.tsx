@@ -4,6 +4,7 @@ import { sessionService, statsService } from '../../src/data/sessionService';
 import { isPwa } from '../../src/services/platform';
 import { LangSwitch } from '../../src/ui/components/LangSwitch';
 import { MASCOT_NAMES, MASCOTS, Mascot } from '../../src/ui/components/Mascot';
+import { ThemeDialog } from '../../src/ui/components/ThemePicker';
 import { useCountUp } from '../../src/ui/hooks/useCountUp';
 import { useHashRoute } from '../../src/ui/hooks/useHashRoute';
 import { vi } from '../../src/ui/strings.vi';
@@ -98,6 +99,7 @@ function Home() {
     browser.runtime.sendMessage({ type: 'RESCHEDULE' }).catch(() => {});
   }, []);
 
+  const [themeOpen, setThemeOpen] = useState(false);
   const h = vi.home;
   const todo = (stats?.due ?? 0) + (stats?.fresh ?? 0);
   return (
@@ -108,12 +110,23 @@ function Home() {
           <h1 className="text-2xl font-bold tracking-tight">{vi.appName}</h1>
           <p className="text-muted">{vi.tagline}</p>
         </div>
+        <button
+          type="button"
+          className="flex h-9 w-9 items-center justify-center rounded-full bg-white/80 text-lg shadow-sm transition-transform hover:scale-110"
+          title={vi.theme.button}
+          aria-label={vi.theme.button}
+          onClick={() => setThemeOpen(true)}
+          data-testid="open-theme"
+        >
+          🎨
+        </button>
         <LangSwitch compact />
         <a href="#/stats" className="flex items-center gap-2" data-testid="home-streak" title={vi.statsPage.nav}>
           <span className="chip !bg-amber-50 !text-sun">{vi.statsPage.streak(day?.streak.days ?? 0)}</span>
           <span className="chip !bg-violet-50 !text-grape">{vi.statsPage.xp(day?.xp ?? 0)}</span>
         </a>
       </header>
+      {themeOpen && <ThemeDialog onClose={() => setThemeOpen(false)} />}
 
       <BackupBanner />
 

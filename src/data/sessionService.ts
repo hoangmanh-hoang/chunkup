@@ -12,6 +12,7 @@ import { makeRepos } from './repositories';
 import { type CommitInput, commitReview, introduceLibraryChunk, loadSession } from './session';
 import { makeShadowing } from './shadowing';
 import { statsOverview, storageUsage, todayStatus } from './stats';
+import { makeThemeStore } from './theme';
 import { makeTuning } from './tuning';
 
 const repos = makeRepos(db);
@@ -73,6 +74,9 @@ export const statsService = {
 export const tuningService = makeTuning(db);
 
 /** Tuỳ chọn giao diện (linh vật) */
+/** Chủ đề nền + ảnh nền (chỉ trên máy này) */
+export const themeStore = makeThemeStore(db);
+
 export const uiPrefsService = {
   mascot: async () => (await repos.settingsRepo.get()).mascot ?? 'owl',
   setMascot: (mascot: NonNullable<Settings['mascot']>, now: Date) => repos.settingsRepo.update({ mascot }, now),

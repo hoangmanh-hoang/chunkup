@@ -1,5 +1,6 @@
 import { currentLang, type Lang, setLang } from '../lang';
 import { vi } from '../strings.vi';
+import { ThemePicker } from './ThemePicker';
 
 /** Nút gạt VI/EN. Đổi xong thì tải lại trang để mọi chuỗi đã đọc lúc nạp module ăn ngôn ngữ mới */
 export function LangSwitch({ compact = false }: { compact?: boolean }) {
@@ -41,6 +42,15 @@ export function LanguageSection() {
       <div>
         <LangSwitch />
       </div>
+    </section>
+  );
+}
+
+export function ThemeSection() {
+  return (
+    <section className="card flex flex-col gap-3" data-testid="theme-section">
+      <h2 className="text-lg font-semibold">{vi.theme.title}</h2>
+      <ThemePicker />
     </section>
   );
 }

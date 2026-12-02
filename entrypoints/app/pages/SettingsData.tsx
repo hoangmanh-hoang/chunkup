@@ -4,7 +4,7 @@ import type { BackupStatus } from '../../../src/data/autoBackup';
 import { canPickDir, pickDir } from '../../../src/services/backupDir';
 import { autoBackup, backupService } from '../../../src/services/backupService';
 import { isPwa } from '../../../src/services/platform';
-import { LanguageSection } from '../../../src/ui/components/LangSwitch';
+import { LanguageSection, ThemeSection } from '../../../src/ui/components/LangSwitch';
 import { vi } from '../../../src/ui/strings.vi';
 import { LookupPrefsSection } from './LookupPrefs';
 import { ReminderPrefs } from './ReminderPrefs';
@@ -195,6 +195,8 @@ export function SettingsData() {
       </section>
 
       <LanguageSection />
+
+      <ThemeSection />
 
       <SyncSection />
 
