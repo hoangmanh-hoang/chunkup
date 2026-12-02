@@ -207,6 +207,8 @@ export interface VoiceSettings {
 export interface Settings {
   model: 'FSRS-6' | 'FSRS-7';
   retention: Record<Facet, number>;
+  /** Bộ w FSRS-6 tối ưu từ log riêng (GĐ 11a); không có/null = tham số chuẩn */
+  fsrsWeights?: number[] | null;
   dailyBudgetMin: number;
   newCap: number;
   dayStartsAtHour: number;

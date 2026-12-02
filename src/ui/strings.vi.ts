@@ -185,6 +185,37 @@ export const vi = {
     testBtn: 'Thử: nhắc sau 2 phút',
     testSet: 'Đã hẹn thông báo thử sau 2 phút.',
   },
+  tuning: {
+    title: '🧠 Lab · Tham số FSRS riêng',
+    back: '← Về trang chính',
+    link: '🧠 Tham số FSRS',
+    intro:
+      'Dùng lịch sử ôn của bạn để tìm bộ tham số FSRS khớp trí nhớ của bạn hơn, và so FSRS-6 với FSRS-7. 80% thẻ dùng để tối ưu, 20% còn lại để kiểm tra; chỉ nên dùng bộ mới nếu nó dự đoán tốt hơn trên phần kiểm tra.',
+    reviews: (n: number) => `Bạn có ${n} lượt ôn.`,
+    notEnough: (need: number) =>
+      `Nên có ít nhất ${need} lượt ôn thì kết quả mới đáng tin (docs/03 mục 9). Vẫn chạy được để xem thử.`,
+    runMine: '▶ Chạy trên dữ liệu của tôi',
+    runFake: '🧪 Thử với dữ liệu giả',
+    fakeNote: 'Dữ liệu giả: 150 thẻ × 8 lượt, trí nhớ "thật" quên nhanh hơn mặc định. Không ghi gì vào DB.',
+    running: (p: number) => `Đang tối ưu… ${Math.round(p * 100)}%`,
+    model: 'Mô hình',
+    logLoss: 'Log loss',
+    rmse: 'RMSE',
+    trainCol: 'tối ưu',
+    testCol: 'kiểm tra',
+    lower: 'Thấp hơn là tốt hơn. n = số lượt ôn được chấm (cách lần trước ≥ 1 ngày).',
+    tunedBetter: '✓ Bộ tối ưu dự đoán tốt hơn mặc định trên phần kiểm tra.',
+    tunedWorse: '✗ Bộ tối ưu không tốt hơn mặc định trên phần kiểm tra → giữ mặc định.',
+    f7Better:
+      'FSRS-7 dự đoán tốt hơn FSRS-6 trên dữ liệu này. Chưa đổi mô hình tự động: cần thêm dữ liệu thật rồi chốt sau.',
+    f7Worse: 'FSRS-7 chưa tốt hơn FSRS-6 trên dữ liệu này → giữ FSRS-6.',
+    apply: '✓ Dùng bộ tham số tối ưu',
+    reset: '↺ Về tham số chuẩn',
+    current: (custom: boolean) =>
+      custom ? 'Đang dùng: bộ tham số riêng của bạn.' : 'Đang dùng: tham số chuẩn của FSRS-6.',
+    applied: 'Đã lưu. Lịch ôn sẽ tính theo bộ mới từ lượt ôn tiếp theo.',
+    weights: 'Xem bộ w',
+  },
   statsPage: {
     nav: 'Thống kê',
     title: 'Thống kê',

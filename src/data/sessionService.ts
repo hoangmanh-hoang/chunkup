@@ -11,6 +11,7 @@ import { makeRepos } from './repositories';
 import { type CommitInput, commitReview, introduceLibraryChunk, loadSession } from './session';
 import { makeShadowing } from './shadowing';
 import { statsOverview, storageUsage, todayStatus } from './stats';
+import { makeTuning } from './tuning';
 
 const repos = makeRepos(db);
 /** Sổ tay cá nhân (GĐ 7) */
@@ -66,3 +67,6 @@ export const statsService = {
   storage: () => storageUsage(db),
   clearAudio: () => makeShadowing(db).clearAudio(),
 };
+
+/** Tối ưu tham số FSRS từ log riêng (GĐ 11a) */
+export const tuningService = makeTuning(db);

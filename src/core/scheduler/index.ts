@@ -34,13 +34,14 @@ export interface SchedulerOptions {
 }
 
 export async function makeSchedulers(
-  settings: Pick<Settings, 'model' | 'retention'>,
+  settings: Pick<Settings, 'model' | 'retention' | 'fsrsWeights'>,
   options: SchedulerOptions = {},
 ): Promise<Schedulers> {
   if (settings.model !== 'FSRS-6') {
     // FSRS-7 chỉ bật sau khi so trên log thật (docs/03 mục 1.5, GĐ 11a)
     throw new Error(`Chưa hỗ trợ mô hình ${settings.model}`);
   }
+  const weights = options.weights ?? settings.fsrsWeights ?? undefined;
   const make = async (facet: Facet): Promise<SchedulerPort> => {
     const desiredRetention = settings.retention[facet];
     const fsrs = await DefaultScheduler({
@@ -51,7 +52,7 @@ export async function makeSchedulers(
       maximumInterval: 3650,
       desiredRetention,
       learningSteps: options.learningSteps?.[facet] ?? LEARNING_STEPS[facet],
-      ...(options.weights ? { weights: options.weights } : {}),
+      ...(weights ? { weights } : {}),
     });
     return {
       facet,

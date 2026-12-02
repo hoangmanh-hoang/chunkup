@@ -11,6 +11,7 @@ import { DraftReview } from './pages/DraftReview';
 import { LabData } from './pages/LabData';
 import { LabScheduler } from './pages/LabScheduler';
 import { LabShadow } from './pages/LabShadow';
+import { LabTuning } from './pages/LabTuning';
 import { LabVoice } from './pages/LabVoice';
 import { Library } from './pages/Library';
 import { Notebook, NotebookAdd } from './pages/Notebook';
@@ -42,6 +43,7 @@ export function App() {
   if (route === '/review') return <Review />;
   if (route === '/lab/voice') return <LabVoice />;
   if (route === '/lab/shadow') return <LabShadow />;
+  if (route === '/lab/fsrs') return <LabTuning />;
   if (route === '/stats') return <Stats />;
   if (route === '/library') return <Library />;
   if (route === '/notebook') return <Notebook />;
@@ -156,6 +158,10 @@ function Home() {
         )}
         <a href="#/lab/shadow" className="underline hover:text-ink">
           🎙 {vi.shadow.labTitle}
+        </a>{' '}
+        ·{' '}
+        <a href="#/lab/fsrs" className="underline hover:text-ink">
+          {vi.tuning.link}
         </a>{' '}
         · v{browser.runtime.getManifest().version}
         {!isPwa() && ` · ID ${browser.runtime.id}`}

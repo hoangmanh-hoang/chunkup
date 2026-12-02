@@ -190,7 +190,8 @@ export async function mergeAll(db: ChunkUpDB, data: unknown): Promise<MergeResul
       const row = await db.cards.get(cardId);
       if (!row || all.length === logs.filter((l) => l.cardId === cardId).length) continue; // chỉ một máy ôn → giữ thẻ đã gộp
       const mem = replayCard(schedulers[row.facet], new Date(row.createdAt), row.id, all);
-      const last = all.reduce((m, l) => Math.max(l.reviewedAt, m), row.updatedAt);
+      // biome-ignore lint/complexity/useMathMinMax: so sánh chuỗi ISO, Math.max sẽ ra NaN
+      const last = all.reduce((m, l) => (l.reviewedAt > m ? l.reviewedAt : m), row.updatedAt);
       await db.cards.put({ ...row, mem, dueAt: mem.dueAt.toISOString(), updatedAt: last });
     }
 

@@ -182,7 +182,7 @@ Từ đây bạn dùng app hằng ngày trong lúc xây tiếp. Từ GĐ 6: vào
 ---
 
 ## GĐ 11 — Nâng cao (tuỳ chọn, sau ≥ 1 tháng dùng thật)
-- [ ] **11a** Tối ưu tham số FSRS từ log của bạn; so FSRS-6 với FSRS-7 (docs/03 mục 9)
+- [x] **11a** Tối ưu tham số FSRS từ log của bạn; so FSRS-6 với FSRS-7 (docs/03 mục 9) — công cụ xong ở `#/lab/fsrs`; chạy lại trên log thật khi đủ 1.000 lượt ôn
 - [ ] **11b** Kokoro TTS dựng sẵn âm thanh thư viện + vẽ chồng sóng âm khi nhại (docs/06 mục 4)
 - [ ] **11c** AI (Claude API): tách cụm từ câu, chấm câu tự viết, sinh câu biến đổi
 - [x] **11d** PWA cho điện thoại + đồng bộ (gộp log rồi chạy lại FSRS, docs/02 mục 7) — xong: build `npm run build:pwa`, đăng GitHub Pages, đồng bộ qua thư mục OneDrive (xem docs/09)
