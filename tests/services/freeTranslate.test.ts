@@ -92,4 +92,24 @@ describe('Dịch miễn phí (Google, dự phòng MyMemory)', () => {
     const req: LookupRequest = { text: 'go on', sentence: 'go on', selStart: 0, selEnd: 5 };
     expect((await r(req, NOW)).meaningVi).toEqual(['bản dịch']);
   });
+
+  it('kết quả cũ trong cache (chưa có cờ) vẫn hiện nút bật dịch', async () => {
+    const req: LookupRequest = { text: 'enrolling', sentence: 'Enrolling and signing.', selStart: 0, selEnd: 9 };
+    const store = new Map<string, unknown>([
+      [
+        `lk:free:enrolling|Enrolling and signing.`,
+        { at: NOW.toISOString(), value: { senses: [], meaningVi: [], errors: [] } },
+      ],
+    ]);
+    const cache = { get: async <T>(k: string) => store.get(k) as T | undefined, set: async () => {} };
+    const off = makeRemoteLookup({
+      fetch: async () => ok([]),
+      cache,
+      prefs: async () => DEFAULT_PREFS,
+      translator: async () => 'libraryOnly',
+    });
+    const r = await off(req, NOW);
+    expect(r.fromCache).toBe(true);
+    expect(r.translatorOff).toBe(true);
+  });
 });

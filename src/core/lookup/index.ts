@@ -94,7 +94,11 @@ export function sentenceAround(rawBlock: string, rawStart: number, rawEnd: numbe
     selStart = found;
     selEnd = found + text.length;
   }
-  return { text, sentence, selStart, selEnd };
+  // Bôi hụt nửa chữ ("into acc|ount") thì nới ra trọn chữ — tra "acc" vô nghĩa (giống DDict)
+  const inWord = (i: number) => /[\p{L}\p{N}'’-]/u.test(sentence[i] ?? '');
+  while (selStart > 0 && inWord(selStart - 1) && inWord(selStart)) selStart--;
+  while (selEnd < sentence.length && inWord(selEnd) && inWord(selEnd - 1)) selEnd++;
+  return { text: sentence.slice(selStart, selEnd), sentence, selStart, selEnd };
 }
 
 /** Chữ bôi đen có đáng tra không: có chữ cái Latin, không quá dài */

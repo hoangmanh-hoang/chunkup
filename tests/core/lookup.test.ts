@@ -24,6 +24,16 @@ describe('sentenceAround', () => {
     const r = sentenceAround(block, s, block.indexOf('made') + 4);
     expect(r.sentence).toBe('First sentence here. We made some adjustments to the schedule.');
   });
+  it('bôi hụt nửa chữ thì nới ra trọn chữ', () => {
+    const b = 'We have to take the weather into account before we leave.';
+    const s = b.indexOf('take');
+    const r = sentenceAround(b, s + 1, b.indexOf('account') + 3);
+    expect(r.text).toBe('take the weather into account');
+    expect(r.sentence.slice(r.selStart, r.selEnd)).toBe(r.text);
+    // Chữ có nháy đơn giữ nguyên ("don't" không cắt ở "don")
+    const c = "I don't mind.";
+    expect(sentenceAround(c, 2, 5).text).toBe("don't");
+  });
   it('gộp khoảng trắng/xuống dòng mà vẫn đúng vị trí', () => {
     const b = 'He  decided\n to   carry out the plan.';
     const s = b.indexOf('carry');

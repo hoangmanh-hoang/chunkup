@@ -17,7 +17,7 @@ Dữ liệu bản điện thoại nằm trong IndexedDB của trình duyệt đi
 - Trang **🔎 Tra nhanh** (`#/lookup`): dán chữ vào ô → bong bóng giống extension (nghĩa, phát âm, gợi ý cụm, lưu sổ tay). Tra chạy ngay trong trang (`pwa/backend.ts`, cùng code với background của extension).
 - **Android:** sau khi Thêm vào màn hình chính, bôi đen chữ ở app bất kỳ → **Chia sẻ → ChunkUp** (share_target trong `manifest.webmanifest`; `pwa/share.ts` lọc ngoặc kép/link rồi mở `#/lookup`).
 - iPhone không cho web app nhận chia sẻ: sao chép rồi dán.
-- Nghĩa tiếng Việt cho chữ ngoài thư viện cần key Azure (Cài đặt › Dữ liệu), lưu riêng trên máy đó.
+- Nghĩa tiếng Việt cho chữ ngoài thư viện: mặc định dịch miễn phí (Google Dịch, dự phòng MyMemory), không cần key. Muốn dùng Azure thì nhập key ở Cài đặt › Dữ liệu (lưu riêng trên máy đó).
 
 ## Hạn chế
 - Bản điện thoại không có: bong bóng ngay trên trang web khác, trình xem PDF, nhắc học (chỉ extension mới có).

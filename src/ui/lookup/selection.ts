@@ -22,11 +22,20 @@ export function selectionContext(
 ): { req: LookupRequest; anchor: Anchor } | null {
   const sel = window.getSelection();
   if (!sel || sel.rangeCount === 0 || sel.isCollapsed) return null;
-  const range = sel.getRangeAt(0);
+  let range = sel.getRangeAt(0);
+  if (!isLookupable(range.toString())) return null;
+  const elOf = (n: Node) => (n.nodeType === Node.ELEMENT_NODE ? (n as Element) : n.parentElement);
+  // Nhấp ba lần chọn cả đoạn thì vùng chọn kéo tới đầu khối KẾ TIẾP → tổ tiên chung là cả trang,
+  // "câu" thành mớ chữ mục lục. Phần thò sang khối sau chỉ là khoảng trắng thì cắt về khối đầu.
+  const startEl = elOf(range.startContainer);
+  const startBlock = startEl ? blockOf(startEl) : null;
+  if (startBlock && !startBlock.contains(range.endContainer)) {
+    const cut = range.cloneRange();
+    cut.setEnd(startBlock, startBlock.childNodes.length);
+    if (cut.toString().trim() === range.toString().trim()) range = cut;
+  }
   const raw = range.toString();
-  if (!isLookupable(raw)) return null;
-  const node = range.commonAncestorContainer;
-  const el = node.nodeType === Node.ELEMENT_NODE ? (node as Element) : node.parentElement;
+  const el = elOf(range.commonAncestorContainer);
   if (!el || el.closest('input,textarea,[contenteditable=""],[contenteditable="true"]')) return null;
   const block = blockOf(el);
   const pre = document.createRange();

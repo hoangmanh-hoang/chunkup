@@ -128,8 +128,14 @@ export function makeRemoteLookup(deps: LookupDeps) {
     // Chọn Azure mà chưa nhập key thì vẫn dịch bằng nguồn miễn phí, khỏi phải để trống
     const useFree = !useAzure && (choice === 'free' || choice === 'azure');
     const key = cacheKey(req, useAzure ? 'azure' : useFree ? 'google' : 'free');
+    // Cờ "đang tắt dịch" tính lại mỗi lần, KHÔNG lấy từ cache: bản cache cũ (trước khi có cờ) từng làm
+    // mất nút "Bật dịch miễn phí"
+    const off = choice === 'libraryOnly' && req.lang !== 'en' ? { translatorOff: true as const } : {};
     const hit = await deps.cache.get<CacheEntry<LookupRemote>>(key);
-    if (hit && isFresh(hit, now)) return { ...hit.value, fromCache: true };
+    if (hit && isFresh(hit, now)) {
+      const { translatorOff: _old, ...value } = hit.value;
+      return { ...value, ...off, fromCache: true };
+    }
 
     const errors: string[] = [];
     const word = dictionaryWord(req.text);
@@ -158,10 +164,9 @@ export function makeRemoteLookup(deps: LookupDeps) {
       meaningVi: tr?.meaningVi ?? [],
       ...(tr?.sentenceVi ? { sentenceVi: tr.sentenceVi } : {}),
       errors,
-      ...(choice === 'libraryOnly' && req.lang !== 'en' ? { translatorOff: true } : {}),
     };
     // Lỗi mạng thì không cache, để lần sau tra lại
     if (errors.length === 0) await deps.cache.set(key, { at: now.toISOString(), value });
-    return { ...value, fromCache: false };
+    return { ...value, ...off, fromCache: false };
   };
 }

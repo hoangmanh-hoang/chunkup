@@ -12,6 +12,7 @@ import { ask, type LookupReply, type SaveReply, type ToContent } from '../src/se
 import { browserTts } from '../src/services/tts';
 import { currentLang, initLangAsync, LANG_KEY } from '../src/ui/lang';
 import { Bubble } from '../src/ui/lookup/Bubble';
+import { isolateFromPage } from '../src/ui/lookup/isolate';
 import { type Anchor, selectionContext } from '../src/ui/lookup/selection';
 import { vi } from '../src/ui/strings.vi';
 
@@ -97,6 +98,8 @@ function Overlay({ onLaunch }: { onLaunch: () => void }) {
   );
 }
 
+let unisolate: () => void = () => {};
+
 async function mountUi(ctx: ContentScriptContext, onLaunch: () => void) {
   // Ngôn ngữ giao diện nằm ở storage.local (localStorage ở đây là của trang web); đổi ở app thì bong bóng đổi theo
   await initLangAsync();
@@ -108,15 +111,18 @@ async function mountUi(ctx: ContentScriptContext, onLaunch: () => void) {
     position: 'inline',
     anchor: 'html',
     append: 'last',
-    // Gõ trong ô của bong bóng không kích hoạt phím tắt của trang (GitHub, YouTube…)
-    isolateEvents: ['keydown', 'keyup', 'keypress', 'mousedown', 'mouseup', 'click', 'dblclick'],
+    mode: 'open', // isolateFromPage cần thấy phần tử đích trong composedPath()
     onMount(container, _shadow, host) {
       host.style.cssText = 'position:absolute;top:0;left:0;width:0;height:0;z-index:2147483647;';
+      // Chuột/phím trong bong bóng: trang không thấy (khỏi kích hoạt phím tắt của GitHub, YouTube…)
+      // và trang chặn sự kiện ở document (Mochi) cũng không làm nút của ta "chết"
+      unisolate = isolateFromPage(host);
       const root = createRoot(container);
       root.render(<Overlay onLaunch={onLaunch} />);
       return root;
     },
     onRemove(root) {
+      unisolate();
       root?.unmount();
     },
   });
