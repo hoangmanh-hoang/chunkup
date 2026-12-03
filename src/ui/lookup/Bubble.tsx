@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { LookupRequest, LookupResult } from '../../core/lookup';
 import type { SaveFromWeb } from '../../data/lookup';
-import type { SaveReply } from '../../services/messages';
+import { ask, type LookupReply, type SaveReply } from '../../services/messages';
 import { isEnglish } from '../lang';
 import { vi } from '../strings.vi';
 
@@ -24,7 +24,11 @@ export interface BubbleProps {
   shadow?: () => void;
 }
 
-export function Bubble({ req, result, error, page, onClose, save, speak, openNotebook, shadow }: BubbleProps) {
+export function Bubble({ req, result: given, error, page, onClose, save, speak, openNotebook, shadow }: BubbleProps) {
+  // Kết quả tra lại ngay trong bong bóng (sau khi bật dịch miễn phí) thay cho kết quả được truyền vào
+  const [fresh, setFresh] = useState<LookupResult | undefined>();
+  const [enabling, setEnabling] = useState(false);
+  const result = fresh ?? given;
   const [pick, setPick] = useState(0);
   const [chunk, setChunk] = useState(req.text);
   const [meaning, setMeaning] = useState('');
@@ -133,7 +137,24 @@ export function Bubble({ req, result, error, page, onClose, save, speak, openNot
                 {s.defEn}
               </div>
             ))}
-            {translations.length === 0 && result.senses.length === 0 && !result.library && (
+            {!en && translations.length === 0 && result.translatorOff && (
+              <button
+                type="button"
+                className="cu-btn cu-primary"
+                disabled={enabling}
+                data-testid="cu-enable-free"
+                onClick={async () => {
+                  setEnabling(true);
+                  await ask({ type: 'SET_TRANSLATOR', translator: 'free' });
+                  const r: LookupReply = await ask({ type: 'LOOKUP', req: { ...req, lang: 'vi' } });
+                  if (r.ok) setFresh(r.value);
+                  setEnabling(false);
+                }}
+              >
+                {enabling ? t.loading : t.enableFree}
+              </button>
+            )}
+            {translations.length === 0 && result.senses.length === 0 && !result.library && !result.translatorOff && (
               <div className="cu-muted">{single ? t.noTranslation : t.noDefinition}</div>
             )}
           </div>

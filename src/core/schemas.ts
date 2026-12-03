@@ -212,6 +212,6 @@ export const settingsSchema = z.strictObject({
     mode: z.enum(['slow', 'linked']),
   }),
   sounds: z.strictObject({ enabled: z.boolean(), volume: z.number().min(0).max(1) }),
-  translator: z.enum(['azure', 'libraryOnly', 'ai']),
+  translator: z.enum(['free', 'azure', 'libraryOnly', 'ai']),
   preferredTopics: z.array(z.enum(['daily', 'office', 'academic', 'travel', 'general'])),
 });

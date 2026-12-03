@@ -257,7 +257,7 @@ export const enStrings: Strings = {
     shareSteps:
       'Add ChunkUp to your home screen (Chrome ⋮ menu → Add to Home screen). Then in any app: select text → Share → ChunkUp opens this page and looks it up.',
     iosNote: 'iPhone does not let web apps receive shares: copy the text and paste it into the box.',
-    keyHint: 'For translations of any text (not just library chunks), add an Azure key in Settings › Data.',
+    keyHint: 'Vietnamese meanings use free Google Translate; change the source in Settings › Data.',
   },
   home: {
     loading: "Checking today's plan…",
@@ -381,7 +381,8 @@ export const enStrings: Strings = {
     inSentence: 'In the sentence:',
     loading: 'Looking up…',
     noDefinition: 'The dictionary has no entry for this.',
-    noTranslation: 'No definition found. You can type your own meaning below.',
+    noTranslation: 'Could not translate (offline?) — type a meaning below.',
+    enableFree: '🌐 Turn on free Vietnamese translation (Google Translate)',
     suggest: 'Suggested chunks',
     pattern: (p: string) => `Pattern: ${p}`,
     inLibrary: (level: string) => `in the library · ${level}`,
@@ -406,6 +407,7 @@ export const enStrings: Strings = {
     dblClick: 'Show the bubble on double-click',
     translator: 'Vietnamese meaning source',
     translatorName: {
+      free: 'Free Google Translate — no key needed (MyMemory as backup)',
       libraryOnly: 'Library only (nothing is sent anywhere)',
       azure: 'Azure Translator (free F0 tier, 2 million characters/month)',
       ai: 'AI (not available yet)',

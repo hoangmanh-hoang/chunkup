@@ -17,6 +17,8 @@ export interface LookupRemote {
   sentenceVi?: string;
   /** Nguồn nào lỗi (mất mạng, sai key…) — hiện nhỏ trong bong bóng, không chặn việc lưu */
   errors: string[];
+  /** Đang tắt dịch (chọn "Chỉ thư viện") — bong bóng mời bật dịch miễn phí bằng một cú bấm */
+  translatorOff?: boolean;
 }
 
 export interface LookupRequest {

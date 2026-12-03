@@ -258,7 +258,7 @@ const viStrings = {
     shareSteps:
       'Thêm ChunkUp vào màn hình chính (menu ⋮ của Chrome → Thêm vào màn hình chính). Sau đó ở bất kỳ app nào: bôi đen chữ → Chia sẻ → ChunkUp là mở thẳng trang này và tra luôn.',
     iosNote: 'iPhone không cho trang web nhận chia sẻ: sao chép chữ rồi dán vào ô.',
-    keyHint: 'Muốn có nghĩa tiếng Việt cho mọi chữ (không chỉ cụm trong thư viện): nhập key Azure ở Cài đặt › Dữ liệu.',
+    keyHint: 'Nghĩa tiếng Việt dùng Google Dịch miễn phí; đổi nguồn dịch ở Cài đặt › Dữ liệu.',
   },
   home: {
     loading: 'Đang xem hôm nay có gì…',
@@ -381,7 +381,8 @@ const viStrings = {
     inSentence: 'Trong câu:',
     loading: 'Đang tra…',
     noDefinition: 'Từ điển không có mục này.',
-    noTranslation: 'Chưa có nghĩa tiếng Việt: thêm key Azure ở Cài đặt › Dữ liệu, hoặc tự gõ nghĩa bên dưới.',
+    noTranslation: 'Chưa dịch được (mất mạng?) — tự gõ nghĩa bên dưới.',
+    enableFree: '🌐 Bật dịch tiếng Việt miễn phí (Google Dịch)',
     suggest: 'Cụm gợi ý',
     pattern: (p: string) => `Khung: ${p}`,
     inLibrary: (level: string) => `có trong thư viện · ${level}`,
@@ -406,6 +407,7 @@ const viStrings = {
     dblClick: 'Nhấp đúp vào từ thì hiện bong bóng ngay',
     translator: 'Nghĩa tiếng Việt',
     translatorName: {
+      free: 'Google Dịch miễn phí — không cần key (dự phòng MyMemory)',
       libraryOnly: 'Chỉ thư viện (không gửi chữ đi đâu)',
       azure: 'Azure Translator (gói F0 miễn phí 2 triệu ký tự/tháng)',
       ai: 'AI (GĐ 11c, chưa có)',

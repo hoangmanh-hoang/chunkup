@@ -173,7 +173,8 @@ export function suggestChunks(
   }
   if (a !== first || b !== last) add({ chunk: normalizeChunk(text(a, b)), from: 'rule' });
 
-  // 3) Nguyên chữ được chọn
-  add({ chunk: text(first, last).join(' ').toLowerCase(), from: 'selection' });
+  // 3) Nguyên chữ được chọn — chỉ khi là cụm ngắn. Bôi cả đoạn dài thì bản viết thường, mất số và
+  // dấu câu ("as of late the united states…") chỉ gây rối; nơi gọi đã thêm nguyên văn phần bôi đen.
+  if (last - first < 6) add({ chunk: text(first, last).join(' ').toLowerCase(), from: 'selection' });
   return out.slice(0, max);
 }

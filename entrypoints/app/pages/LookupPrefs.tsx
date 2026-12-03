@@ -11,7 +11,7 @@ const t = vi.lookup;
 /** Mục "Tra từ trên web" trong Cài đặt › Dữ liệu (GĐ 8) */
 export function LookupPrefsSection() {
   const [prefs, setPrefs] = useState<LookupPrefs | null>(null);
-  const [translator, setTranslator] = useState<Settings['translator']>('libraryOnly');
+  const [translator, setTranslator] = useState<Settings['translator']>('free');
   const [msg, setMsg] = useState('');
 
   useEffect(() => {
@@ -46,7 +46,7 @@ export function LookupPrefsSection() {
       )}
       <fieldset className="flex flex-col gap-1 text-sm">
         <legend className="mb-1 font-semibold">{t.translator}</legend>
-        {(['libraryOnly', 'azure'] as const).map((k) => (
+        {(['free', 'libraryOnly', 'azure'] as const).map((k) => (
           <label key={k} className="flex items-center gap-2">
             <input type="radio" name="translator" checked={translator === k} onChange={() => setTranslator(k)} />
             {t.translatorName[k]}

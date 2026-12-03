@@ -76,6 +76,9 @@ export default defineBackground(() => {
       case 'RESCHEDULE':
         await refresh();
         return true;
+      case 'SET_TRANSLATOR':
+        await repos.settingsRepo.update({ translator: msg.translator }, new Date());
+        return true;
       case 'TEST_REMINDER':
         await browser.alarms.create('golden-test', { delayInMinutes: 2 });
         return true;

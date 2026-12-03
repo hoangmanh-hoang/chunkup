@@ -228,7 +228,8 @@ export interface Settings {
   recheckBelowR: number | null;
   voice: VoiceSettings;
   sounds: { enabled: boolean; volume: number };
-  translator: 'azure' | 'libraryOnly' | 'ai';
+  /** free = Google Dịch không cần key (như DDict), dự phòng MyMemory */
+  translator: 'free' | 'azure' | 'libraryOnly' | 'ai';
   /** Chủ đề ưu tiên khi chọn cụm mới (docs/04 mục 6); rỗng = không ưu tiên */
   preferredTopics: Topic[];
 }

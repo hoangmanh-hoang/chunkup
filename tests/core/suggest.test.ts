@@ -54,3 +54,12 @@ describe('suggestChunks (docs/05 mục 4)', () => {
     expect(suggestChunks('Hi there.', 2, 3)).toEqual([]);
   });
 });
+
+describe('Bôi đen đoạn dài', () => {
+  it('không gợi ý bản viết thường mất số của cả đoạn', () => {
+    const s = 'As of late 2026, the United States has an estimated population of about 343 million people.';
+    const sel = 'As of late 2026, the United States has an estimated';
+    const out = suggestChunks(s, 0, sel.length);
+    expect(out.some((o) => o.chunk === 'as of late the united states has an estimated')).toBe(false);
+  });
+});

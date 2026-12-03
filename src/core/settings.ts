@@ -30,6 +30,6 @@ export const DEFAULT_SETTINGS: Settings = {
   voice: { name: '', mode: 'slow' },
   sounds: { enabled: true, volume: 0.4 },
   // Chưa có key Azure thì chỉ tra được trong thư viện
-  translator: 'libraryOnly',
+  translator: 'free',
   preferredTopics: [],
 };

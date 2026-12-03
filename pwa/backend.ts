@@ -42,6 +42,9 @@ async function run(msg: ToBackground): Promise<unknown> {
     case 'SAVE_NOTE':
       await ready;
       return local.save(msg.input, new Date());
+    case 'SET_TRANSLATOR':
+      await repos.settingsRepo.update({ translator: msg.translator }, new Date());
+      return true;
     case 'OPEN_APP':
       location.hash = msg.hash || '#/';
       return true;

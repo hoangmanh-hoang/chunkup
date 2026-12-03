@@ -172,24 +172,43 @@ export default defineContentScript({
       setView({ kind: 'none' });
     };
 
-    document.addEventListener(
-      'mouseup',
+    // Nghe ở window (pha capture) — sớm nhất có thể: web app như Mochi chặn sự kiện chuột ở tầng
+    // document/body nên trước đây nút "C" không hiện dù DDict vẫn hiện
+    // Trang gọi preventDefault ở pointerdown thì trình duyệt KHÔNG phát mouseup: khi đó dùng pointerup
+    // (đợi một nhịp, mouseup tới thì mouseup lo — nó có số lần nhấp `detail`)
+    let pendingPointer: ReturnType<typeof setTimeout> | undefined;
+    window.addEventListener(
+      'pointerup',
       (e) => {
-        if (e.button !== 0 || (ui && e.composedPath().includes(ui.shadowHost))) return;
-        // Đợi trình duyệt cập nhật vùng chọn sau cú nhấp
-        setTimeout(() => {
-          const sel = selectionContext();
-          if (!sel) return;
-          if (e.detail === 2 && prefs.dblClick) openBubble(sel);
-          else if (e.detail === 1)
-            // Đặt nút ở TRÊN, đầu vùng bôi đen — không phải cạnh con trỏ: extension tra từ khác (DDict…)
-            // hay hiện icon ngay cạnh con trỏ và che mất nút của ChunkUp
-            ensureUi().then(() => setView({ kind: 'launcher', ...launcherPos(sel.anchor) }));
-        }, 0);
+        if (e.pointerType !== 'mouse' || e.button !== 0) return;
+        clearTimeout(pendingPointer);
+        pendingPointer = setTimeout(() => onMouseUp({ button: 0, detail: 1, path: e.composedPath() }), 80);
       },
       true,
     );
-    document.addEventListener(
+    const onMouseUp = (e: { button: number; detail: number; path: EventTarget[] }) => {
+      if (e.button !== 0 || (ui && e.path.includes(ui.shadowHost))) return;
+      // Đợi trình duyệt cập nhật vùng chọn sau cú nhấp
+      setTimeout(() => {
+        const sel = selectionContext();
+        if (!sel) return;
+        if (e.detail === 2 && prefs.dblClick) openBubble(sel);
+        // detail 0 (sự kiện do trang tự phát), 1 (kéo chọn), ≥3 (nhấp ba lần chọn cả đoạn) → hiện nút
+        else if (e.detail !== 2)
+          // Đặt nút ở TRÊN, đầu vùng bôi đen — không phải cạnh con trỏ: extension tra từ khác (DDict…)
+          // hay hiện icon ngay cạnh con trỏ và che mất nút của ChunkUp
+          ensureUi().then(() => setView({ kind: 'launcher', ...launcherPos(sel.anchor) }));
+      }, 0);
+    };
+    window.addEventListener(
+      'mouseup',
+      (e) => {
+        clearTimeout(pendingPointer);
+        onMouseUp({ button: e.button, detail: e.detail, path: e.composedPath() });
+      },
+      true,
+    );
+    window.addEventListener(
       'mousedown',
       (e) => {
         // Sự kiện từ trong bong bóng đã bị chặn ở Shadow DOM; tới đây là bấm ra ngoài

@@ -10,7 +10,8 @@ export type ToBackground =
   | { type: 'OPEN_APP'; hash: string }
   | { type: 'SHADOW'; sentence: string }
   | { type: 'RESCHEDULE' }
-  | { type: 'TEST_REMINDER' };
+  | { type: 'TEST_REMINDER' }
+  | { type: 'SET_TRANSLATOR'; translator: 'free' | 'azure' | 'libraryOnly' };
 
 export type ToContent = { type: 'LOOKUP_SELECTION' } | { type: 'GET_SELECTION' };
 
