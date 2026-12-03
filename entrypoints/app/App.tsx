@@ -12,6 +12,7 @@ import { useMascot } from '../../src/ui/useMascot';
 import { BackupBanner } from './BackupBanner';
 import { ChunkDetail } from './pages/ChunkDetail';
 import { Library } from './pages/Library';
+import { LookupPage } from './pages/LookupPage';
 import { Notebook, NotebookAdd } from './pages/Notebook';
 import { Review } from './pages/Review';
 import { SettingsData } from './pages/SettingsData';
@@ -81,6 +82,7 @@ function pageFor(route: string): ReactNode {
   if (route === '/lab/fsrs') return <LabTuning />;
   if (route === '/stats') return <Stats />;
   if (route === '/library') return <Library />;
+  if (route === '/lookup') return <LookupPage />;
   if (route === '/notebook') return <Notebook />;
   if (route === '/notebook/add') return <NotebookAdd />;
   if (route === '/review-data') return <DraftReview />;
@@ -176,7 +178,7 @@ function Home() {
       </section>
 
       {/* Hàng 3: lối tắt */}
-      <section className="grid grid-cols-1 gap-5 sm:grid-cols-3">
+      <section className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
         <Tile
           href="#/notebook"
           testId="open-notebook"
@@ -200,6 +202,14 @@ function Home() {
           tint="bg-violet-100"
           title={vi.statsPage.title}
           desc={h.statsDesc}
+        />
+        <Tile
+          href="#/lookup"
+          testId="open-lookup"
+          icon="🔎"
+          tint="bg-emerald-100"
+          title={vi.lookupPage.tile}
+          desc={vi.lookupPage.tileDesc}
         />
       </section>
 

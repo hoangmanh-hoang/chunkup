@@ -249,6 +249,17 @@ const viStrings = {
     error: 'Không mở được ảnh này. Thử ảnh JPG hoặc PNG khác.',
     done: 'Xong',
   },
+  lookupPage: {
+    back: '← Về trang chính',
+    tile: 'Tra nhanh',
+    tileDesc: 'Dán hoặc chia sẻ chữ vào để tra và lưu.',
+    intro: 'Dán một từ, cụm hay cả câu vào ô dưới rồi bấm Tra. Bôi đen một từ trong ô để tra từ đó trong câu.',
+    shareTitle: '📲 Tra từ app khác (Android)',
+    shareSteps:
+      'Thêm ChunkUp vào màn hình chính (menu ⋮ của Chrome → Thêm vào màn hình chính). Sau đó ở bất kỳ app nào: bôi đen chữ → Chia sẻ → ChunkUp là mở thẳng trang này và tra luôn.',
+    iosNote: 'iPhone không cho trang web nhận chia sẻ: sao chép chữ rồi dán vào ô.',
+    keyHint: 'Muốn có nghĩa tiếng Việt cho mọi chữ (không chỉ cụm trong thư viện): nhập key Azure ở Cài đặt › Dữ liệu.',
+  },
   home: {
     loading: 'Đang xem hôm nay có gì…',
     plan: (due: number, fresh: number, min: number) =>

@@ -1,5 +1,6 @@
 // Bản điện thoại (PWA, docs/08 GĐ 11d): chạy đúng app như trong extension, thay API extension bằng
 // browser-shim.ts. Dữ liệu nằm trong IndexedDB của trình duyệt điện thoại; đồng bộ với máy tính qua file.
+import './share'; // phải đứng trước app: đổi URL trước khi router đọc hash
 import '../entrypoints/app/main';
 import { db } from '../src/data/db';
 

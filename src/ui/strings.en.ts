@@ -248,6 +248,17 @@ export const enStrings: Strings = {
     error: 'Could not open this image. Try another JPG or PNG.',
     done: 'Done',
   },
+  lookupPage: {
+    back: '← Back to home',
+    tile: 'Quick lookup',
+    tileDesc: 'Paste or share text to look it up and save it.',
+    intro: 'Paste a word, phrase or sentence below and tap Look up. Select a word in the box to look it up in context.',
+    shareTitle: '📲 Look up from other apps (Android)',
+    shareSteps:
+      'Add ChunkUp to your home screen (Chrome ⋮ menu → Add to Home screen). Then in any app: select text → Share → ChunkUp opens this page and looks it up.',
+    iosNote: 'iPhone does not let web apps receive shares: copy the text and paste it into the box.',
+    keyHint: 'For translations of any text (not just library chunks), add an Azure key in Settings › Data.',
+  },
   home: {
     loading: "Checking today's plan…",
     plan: (due: number, fresh: number, min: number) =>

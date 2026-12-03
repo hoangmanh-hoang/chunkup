@@ -3,6 +3,7 @@ import type { Settings } from '../../../src/core/types';
 import { settingsRepo } from '../../../src/data/repositories';
 import type { LookupPrefs } from '../../../src/services/lookup';
 import { clearLookupCache, readPrefs, writePrefs } from '../../../src/services/lookupPrefs';
+import { isPwa } from '../../../src/services/platform';
 import { vi } from '../../../src/ui/strings.vi';
 
 const t = vi.lookup;
@@ -31,15 +32,18 @@ export function LookupPrefsSection() {
     <section className="card flex flex-col gap-3" data-testid="lookup-prefs">
       <h2 className="text-lg font-semibold">{t.prefsTitle}</h2>
       <p className="text-sm text-muted">{t.prefsIntro}</p>
-      <label className="flex items-center gap-2 text-sm">
-        <input
-          type="checkbox"
-          checked={prefs.dblClick}
-          onChange={(e) => setPrefs({ ...prefs, dblClick: e.target.checked })}
-          data-testid="pref-dblclick"
-        />
-        {t.dblClick}
-      </label>
+      {/* Nhấp đúp chỉ có nghĩa với extension (bong bóng trên trang web) */}
+      {!isPwa() && (
+        <label className="flex items-center gap-2 text-sm">
+          <input
+            type="checkbox"
+            checked={prefs.dblClick}
+            onChange={(e) => setPrefs({ ...prefs, dblClick: e.target.checked })}
+            data-testid="pref-dblclick"
+          />
+          {t.dblClick}
+        </label>
+      )}
       <fieldset className="flex flex-col gap-1 text-sm">
         <legend className="mb-1 font-semibold">{t.translator}</legend>
         {(['libraryOnly', 'azure'] as const).map((k) => (

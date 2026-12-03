@@ -13,5 +13,11 @@ Dữ liệu bản điện thoại nằm trong IndexedDB của trình duyệt đi
 - **Điện thoại:** mở file `chunkup-sync-pc.json` (từ app OneDrive) bằng nút "Chọn file máy tính" → gộp. Sau khi học, bấm "Gửi dữ liệu điện thoại" → chọn OneDrive, lưu vào thư mục ChunkUp với tên `chunkup-sync-phone.json`.
 - Gộp theo nguyên tắc docs/02 §7: lấy lịch sử ôn của cả hai máy, xếp theo thời gian, tính lại FSRS. Học trên hai máy xen kẽ không mất lượt ôn nào.
 
+## Tra từ ở bản web
+- Trang **🔎 Tra nhanh** (`#/lookup`): dán chữ vào ô → bong bóng giống extension (nghĩa, phát âm, gợi ý cụm, lưu sổ tay). Tra chạy ngay trong trang (`pwa/backend.ts`, cùng code với background của extension).
+- **Android:** sau khi Thêm vào màn hình chính, bôi đen chữ ở app bất kỳ → **Chia sẻ → ChunkUp** (share_target trong `manifest.webmanifest`; `pwa/share.ts` lọc ngoặc kép/link rồi mở `#/lookup`).
+- iPhone không cho web app nhận chia sẻ: sao chép rồi dán.
+- Nghĩa tiếng Việt cho chữ ngoài thư viện cần key Azure (Cài đặt › Dữ liệu), lưu riêng trên máy đó.
+
 ## Hạn chế
-- Bản điện thoại không có: tra từ trên web, trình xem PDF, nhắc học (chỉ extension mới có).
+- Bản điện thoại không có: bong bóng ngay trên trang web khác, trình xem PDF, nhắc học (chỉ extension mới có).

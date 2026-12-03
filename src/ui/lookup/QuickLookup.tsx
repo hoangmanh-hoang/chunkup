@@ -1,6 +1,6 @@
 // Ô "Tra nhanh" trong side panel (docs/05 mục 1): dán chữ từ nơi content script không chạy được
 // (PDF của trình duyệt, Google Docs, trang edge://). Dùng lại bong bóng.
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { isLookupable, type LookupRequest, type LookupResult, sentenceAround } from '../../core/lookup';
 import { ask, type LookupReply, type SaveReply } from '../../services/messages';
 import { browserTts } from '../../services/tts';
@@ -9,8 +9,9 @@ import { vi } from '../strings.vi';
 import { Bubble } from './Bubble';
 import './bubble.css';
 
-export function QuickLookup() {
-  const [text, setText] = useState('');
+/** `initial`: chữ được chia sẻ sang (bản web, Android) — điền sẵn và tra luôn */
+export function QuickLookup({ initial = '' }: { initial?: string }) {
+  const [text, setText] = useState(initial);
   const [req, setReq] = useState<LookupRequest | null>(null);
   const [result, setResult] = useState<LookupResult | undefined>();
   const [error, setError] = useState<string | undefined>();
@@ -23,12 +24,12 @@ export function QuickLookup() {
     }
   }, []);
 
-  async function run() {
+  async function run(value = text) {
     const el = box.current;
-    if (!el || !isLookupable(text)) return;
+    if (!el || !isLookupable(value)) return;
     // Có bôi đen trong ô thì tra phần đó trong câu; không thì tra cả ô
-    const [a, b] = el.selectionStart !== el.selectionEnd ? [el.selectionStart, el.selectionEnd] : [0, text.length];
-    const r = sentenceAround(text, a, b);
+    const [a, b] = el.selectionStart !== el.selectionEnd ? [el.selectionStart, el.selectionEnd] : [0, value.length];
+    const r = sentenceAround(value, a, b);
     setReq(r);
     setResult(undefined);
     setError(undefined);
@@ -36,6 +37,11 @@ export function QuickLookup() {
     if (reply.ok) setResult(reply.value);
     else setError(reply.error);
   }
+
+  // biome-ignore lint/correctness/useExhaustiveDependencies: chỉ tra tự động một lần khi mở bằng chữ được chia sẻ
+  useEffect(() => {
+    if (initial) void run(initial);
+  }, []);
 
   return (
     <section className="card">
@@ -58,7 +64,7 @@ export function QuickLookup() {
       <button
         type="button"
         className="btn btn-primary mt-2"
-        onClick={run}
+        onClick={() => run()}
         disabled={!isLookupable(text)}
         data-testid="quick-run"
       >
@@ -71,7 +77,7 @@ export function QuickLookup() {
             req={req}
             {...(result ? { result } : {})}
             {...(error ? { error } : {})}
-            page={{ url: '', title: 'Tra nhanh' }}
+            page={{ url: '', title: vi.lookup.quickTitle }}
             save={(input): Promise<SaveReply> => ask({ type: 'SAVE_NOTE', input })}
             speak={(t, mode) => tts?.speak(t, { ...(result?.voice ?? { name: '' }), mode }).catch(() => {})}
             openNotebook={() => ask({ type: 'OPEN_APP', hash: '#/notebook' })}

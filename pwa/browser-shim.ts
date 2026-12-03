@@ -1,5 +1,5 @@
-// Thay cho `wxt/browser` khi build bản PWA: chỉ những API app dùng. Không có background nên
-// tin nhắn (tra từ, giờ nhắc) không làm gì; storage.local lưu bằng localStorage.
+// Thay cho `wxt/browser` khi build bản PWA: chỉ những API app dùng. Không có background: tin nhắn
+// tra từ/lưu cụm chạy ngay trong trang (backend.ts); giờ nhắc thì không. storage.local = localStorage.
 type Listener = (changes: Record<string, unknown>) => void;
 const listeners = new Set<Listener>();
 const KEY = (k: string) => `chunkup:${k}`;
@@ -15,7 +15,11 @@ export const browser = {
       return m ? `./${m[1] ?? ''}` : `.${path}`;
     },
     getManifest: () => ({ version: __APP_VERSION__ }),
-    sendMessage: async (_msg: unknown): Promise<undefined> => undefined,
+    // Tra từ / lưu cụm xử lý ngay trong trang (pwa/backend.ts, nạp khi dùng lần đầu)
+    sendMessage: async (msg: unknown): Promise<unknown> => {
+      const { handle } = await import('./backend');
+      return handle(msg as Parameters<typeof handle>[0]);
+    },
   },
   tabs: {
     create: async ({ url }: { url: string }) => {

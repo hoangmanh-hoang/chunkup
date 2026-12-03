@@ -202,7 +202,7 @@ export function SettingsData() {
 
       {!isPwa() && <ReminderPrefs />}
 
-      {!isPwa() && <LookupPrefsSection />}
+      <LookupPrefsSection />
 
       {msg && (
         <p className="text-sm" role="status" data-testid="data-status">

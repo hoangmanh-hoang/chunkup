@@ -90,7 +90,7 @@ Bấm **VI | EN** ở góc trên trang chủ (hoặc Cài đặt › Dữ liệu
 1. Mở **https://hoangmanh-hoang.github.io/chunkup/** bằng Chrome (Android) hoặc Edge/Chrome trên máy tính.
 2. Android: menu ⋮ → **Thêm vào màn hình chính**. Máy tính: biểu tượng "Cài đặt app" trên thanh địa chỉ.
 
-Bản web không có: tra từ trên trang web khác, trình xem PDF, nhắc học bằng thông báo.
+Bản web tra từ bằng trang **🔎 Tra nhanh** (dán chữ vào), và trên Android: bôi đen ở app bất kỳ → **Chia sẻ → ChunkUp**. Bản web không có: bong bóng ngay trên trang web khác, trình xem PDF, nhắc học bằng thông báo.
 
 ### Cách B — Cài extension đầy đủ (Edge hoặc Chrome trên máy tính)
 Cần: **Node.js ≥ 22** (https://nodejs.org) và **Git**.
