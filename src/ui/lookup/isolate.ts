@@ -52,11 +52,16 @@ function cloneEvent(e: Event): Event {
   return new MouseEvent(e.type, init);
 }
 
-/** Bắt đầu cô lập; trả hàm gỡ. `host` là phần tử chủ của Shadow DOM (shadowRoot phải ở chế độ open). */
-export function isolateFromPage(host: HTMLElement, win: Window = window): () => void {
+/**
+ * Bắt đầu cô lập; trả hàm gỡ. `getHost` trả phần tử chủ của Shadow DOM (shadowRoot chế độ open),
+ * hoặc null khi chưa tạo — nhờ vậy có thể đăng ký thật sớm (document_start), trước script của trang.
+ */
+export function isolateFromPage(getHost: () => HTMLElement | null, win: Window = window): () => void {
   const clones = new WeakSet<Event>();
   const onEvent = (e: Event) => {
     if (clones.has(e)) return;
+    const host = getHost();
+    if (!host) return;
     const path = e.composedPath();
     const i = path.indexOf(host);
     // Đích phải nằm TRONG shadow (đứng trước host trong path); chính host thì bỏ qua

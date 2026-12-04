@@ -98,8 +98,6 @@ function Overlay({ onLaunch }: { onLaunch: () => void }) {
   );
 }
 
-let unisolate: () => void = () => {};
-
 async function mountUi(ctx: ContentScriptContext, onLaunch: () => void) {
   // Ngôn ngữ giao diện nằm ở storage.local (localStorage ở đây là của trang web); đổi ở app thì bong bóng đổi theo
   await initLangAsync();
@@ -114,15 +112,11 @@ async function mountUi(ctx: ContentScriptContext, onLaunch: () => void) {
     mode: 'open', // isolateFromPage cần thấy phần tử đích trong composedPath()
     onMount(container, _shadow, host) {
       host.style.cssText = 'position:absolute;top:0;left:0;width:0;height:0;z-index:2147483647;';
-      // Chuột/phím trong bong bóng: trang không thấy (khỏi kích hoạt phím tắt của GitHub, YouTube…)
-      // và trang chặn sự kiện ở document (Mochi) cũng không làm nút của ta "chết"
-      unisolate = isolateFromPage(host);
       const root = createRoot(container);
       root.render(<Overlay onLaunch={onLaunch} />);
       return root;
     },
     onRemove(root) {
-      unisolate();
       root?.unmount();
     },
   });
@@ -139,6 +133,9 @@ function launcherPos(a: Anchor): { x: number; y: number } {
 export default defineContentScript({
   matches: ['<all_urls>'],
   allFrames: true,
+  // Chạy từ document_start để listener ở window của ta đăng ký TRƯỚC script của trang: trang gọi
+  // stopImmediatePropagation ở window (pha capture) thì listener đăng ký sau không bao giờ chạy
+  runAt: 'document_start',
   cssInjectionMode: 'ui',
   async main(ctx) {
     let prefs: LookupPrefs = { ...DEFAULT_PREFS };
@@ -146,7 +143,8 @@ export default defineContentScript({
       const v = (await browser.storage.local.get(PREFS_KEY))[PREFS_KEY] as Partial<LookupPrefs> | undefined;
       prefs = { ...DEFAULT_PREFS, ...v };
     };
-    await loadPrefs().catch(() => {});
+    // Không await ở đây: mọi listener bên dưới phải đăng ký ngay, trước script của trang
+    loadPrefs().catch(() => {});
     browser.storage.onChanged.addListener((changes) => {
       if (changes[PREFS_KEY]) loadPrefs().catch(() => {});
     });
@@ -161,6 +159,9 @@ export default defineContentScript({
       return ui;
     };
     let seq = 0;
+    // Chuột/phím trong bong bóng: trang không thấy (khỏi kích hoạt phím tắt của GitHub, YouTube…)
+    // và trang chặn sự kiện (Mochi) cũng không làm nút của ta "chết"
+    isolateFromPage(() => ui?.shadowHost ?? null);
 
     async function openBubble(ctxSel = selectionContext()) {
       if (!ctxSel) return;
@@ -223,9 +224,13 @@ export default defineContentScript({
       },
       true,
     );
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') close();
-    });
+    window.addEventListener(
+      'keydown',
+      (e) => {
+        if (e.key === 'Escape') close();
+      },
+      true,
+    );
 
     browser.runtime.onMessage.addListener((message: unknown, _sender, sendResponse) => {
       const msg = message as ToContent | undefined;

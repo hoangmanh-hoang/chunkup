@@ -14,6 +14,11 @@ mkdirSync(OUT, { recursive: true });
 
 // Trang giả lập web app chặn chuột: stopPropagation ở document + preventDefault ở pointerdown
 const HOSTILE = `<!doctype html><meta charset="utf-8"><title>Trang khó tính</title>
+<script>
+// Chặn mạnh nhất: ngay ở window, pha capture, chặn cả listener khác trên window (đăng ký từ <head>)
+for (const t of ['pointerdown','pointerup','mousedown','mouseup','click','dblclick','keydown'])
+  window.addEventListener(t, e => e.stopImmediatePropagation(), true);
+</script>
 <body style="font:20px system-ui;padding:40px;max-width:700px">
 <div id="q" style="border:2px solid #22c55e;border-radius:16px;padding:20px;user-select:text">
 She suffered from a severe headache, unable to concentrate on her work.</div>
@@ -91,7 +96,8 @@ try {
   await page.waitForTimeout(800);
   const box = await page.locator('#q').boundingBox();
   await page.mouse.click(box.x + 60, box.y + 30, { clickCount: 3 });
-  await page.waitForTimeout(500);
+  // Lần đầu dựng giao diện (nạp ngôn ngữ, Shadow DOM) có thể mất chút thời gian
+  for (let k = 0; k < 15 && !(await hasLauncher()) && !(await bubbleText()); k++) await page.waitForTimeout(200);
   log(
     'Trang chặn chuột: nhấp 3 lần → nút C hoặc bong bóng hiện',
     (await hasLauncher()) || !!(await bubbleText()),
