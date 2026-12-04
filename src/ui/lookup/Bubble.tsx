@@ -1,6 +1,6 @@
 // Bong bóng tra từ (docs/05 mục 2). Dùng chung cho content script (trong Shadow DOM) và ô Tra nhanh
 // của side panel. Style riêng ở bubble.css, đơn vị px — không dùng Tailwind vì rem đổi theo trang web.
-import { useEffect, useMemo, useState } from 'react';
+import { type PointerEvent as ReactPointerEvent, useEffect, useMemo, useState } from 'react';
 import type { LookupRequest, LookupResult } from '../../core/lookup';
 import type { SaveFromWeb } from '../../data/lookup';
 import { ask, type LookupReply, type SaveReply } from '../../services/messages';
@@ -22,9 +22,22 @@ export interface BubbleProps {
   openNotebook: () => void;
   /** Mở side panel nhại theo câu này (không có trong chính side panel) */
   shadow?: () => void;
+  /** Có thì kéo được bong bóng bằng dòng tiêu đề (content script); nhận cú nhấn chuột bắt đầu kéo */
+  onDragStart?: (e: ReactPointerEvent) => void;
 }
 
-export function Bubble({ req, result: given, error, page, onClose, save, speak, openNotebook, shadow }: BubbleProps) {
+export function Bubble({
+  req,
+  result: given,
+  error,
+  page,
+  onClose,
+  save,
+  speak,
+  openNotebook,
+  shadow,
+  onDragStart,
+}: BubbleProps) {
   // Kết quả tra lại ngay trong bong bóng (sau khi bật dịch miễn phí) thay cho kết quả được truyền vào
   const [fresh, setFresh] = useState<LookupResult | undefined>();
   const [enabling, setEnabling] = useState(false);
@@ -108,14 +121,50 @@ export function Bubble({ req, result: given, error, page, onClose, save, speak, 
 
   return (
     <div className="cu-bubble" role="dialog" aria-label="ChunkUp" data-testid="cu-bubble">
-      <div className="cu-head">
+      {/* biome-ignore lint/a11y/noStaticElementInteractions: tay nắm kéo chỉ dành cho chuột; dời bong bóng không cần bàn phím */}
+      <div
+        className={`cu-head${onDragStart ? ' cu-drag' : ''}`}
+        title={onDragStart ? t.drag : undefined}
+        // Nhấn vào nút trong dòng tiêu đề thì không kéo; mousedown bị chặn để khỏi bôi đen chữ khi kéo
+        onMouseDown={(e) => {
+          if (onDragStart && !(e.target as Element).closest('button')) e.preventDefault();
+        }}
+        onPointerDown={(e) => {
+          if (onDragStart && e.button === 0 && !(e.target as Element).closest('button')) onDragStart(e);
+        }}
+        data-testid="cu-head"
+      >
         <span className={`cu-word${req.text.length > 40 ? ' cu-long' : ''}`} title={req.text}>
           {req.text}
         </span>
         {result?.ipa && <span className="cu-ipa">{result.ipa}</span>}
-        <button type="button" className="cu-icon" title={t.listen} onClick={() => speak(req.text, 'slow')}>
-          🔊
-        </button>
+        {/* Bôi cả câu thì mục "Trong câu" bị ẩn → đặt đủ hai tốc độ ngay ở đây */}
+        {single ? (
+          <>
+            <button
+              type="button"
+              className="cu-icon"
+              title={t.listenSlowly}
+              onClick={() => speak(req.text, 'slow')}
+              data-testid="cu-listen-slow"
+            >
+              🐢
+            </button>
+            <button
+              type="button"
+              className="cu-icon"
+              title={t.listenNormal}
+              onClick={() => speak(req.text, 'linked')}
+              data-testid="cu-listen-normal"
+            >
+              🔊
+            </button>
+          </>
+        ) : (
+          <button type="button" className="cu-icon" title={t.listenSlowly} onClick={() => speak(req.text, 'slow')}>
+            🔊
+          </button>
+        )}
         <span className="cu-grow" />
         {onClose && (
           <button type="button" className="cu-icon" title={t.close} onClick={onClose} data-testid="cu-close">

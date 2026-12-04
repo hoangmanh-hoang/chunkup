@@ -155,6 +155,43 @@ try {
   await clickIn('[data-testid=cu-save]');
   log('Trong bong bóng: bấm Lưu → đã lưu', !!(await inShadow('[data-testid=cu-saved]')));
   await page.screenshot({ path: join(OUT, '2b-da-luu.png') });
+  // Kéo bong bóng bằng dòng tiêu đề
+  const rect = () =>
+    page.evaluate(() => {
+      for (const el of document.querySelectorAll('*')) {
+        const b = el.shadowRoot?.querySelector('[data-testid=cu-bubble]');
+        if (b) return b.getBoundingClientRect().toJSON();
+      }
+      return null;
+    });
+  const r0 = await rect();
+  const head = await inShadow('[data-testid=cu-head]');
+  await page.mouse.move(r0.x + 120, r0.y + 14);
+  await page.mouse.down();
+  await page.mouse.move(r0.x + 220, r0.y + 74, { steps: 6 });
+  await page.mouse.up();
+  await page.waitForTimeout(300);
+  const r1 = await rect();
+  log(
+    'Kéo dòng tiêu đề → bong bóng dời theo chuột',
+    !!head && Math.round(r1.x - r0.x) === 100 && Math.round(r1.y - r0.y) === 60,
+    `dời ${Math.round(r1.x - r0.x)}, ${Math.round(r1.y - r0.y)}`,
+  );
+  await page.screenshot({ path: join(OUT, '2d-keo-bong-bong.png') });
+  await clickIn('[data-testid=cu-close]');
+
+  // Bôi cả câu → có đủ nút đọc chậm 🐢 và đọc thường 🔊
+  await page.mouse.click(10, 10);
+  const pp = await page.locator('#p2').boundingBox();
+  await page.mouse.click(pp.x + 40, pp.y + pp.height / 2, { clickCount: 3 });
+  for (let k = 0; k < 15 && !(await hasLauncher()) && !(await bubbleText()); k++) await page.waitForTimeout(200);
+  if (await hasLauncher()) await clickLauncher();
+  await waitBubble();
+  log(
+    'Bôi cả câu → có nút 🐢 đọc chậm và 🔊 đọc thường',
+    !!(await inShadow('[data-testid=cu-listen-slow]')) && !!(await inShadow('[data-testid=cu-listen-normal]')),
+  );
+  await page.screenshot({ path: join(OUT, '2e-ca-cau-hai-nut.png') });
   await clickIn('[data-testid=cu-close]');
   log('Trong bong bóng: bấm ✕ → bong bóng đóng', !(await bubbleText()));
 

@@ -32,6 +32,13 @@
   align-items: flex-start;
   gap: 8px;
 }
+.cu-head.cu-drag {
+  cursor: move;
+  user-select: none;
+}
+.cu-head.cu-drag .cu-icon {
+  cursor: pointer;
+}
 .cu-head > .cu-icon {
   flex-shrink: 0;
 }

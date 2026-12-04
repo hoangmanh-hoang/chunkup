@@ -377,6 +377,9 @@ export const enStrings: Strings = {
   lookup: {
     close: 'Close (Esc)',
     listen: 'Listen',
+    listenSlowly: 'Listen slowly',
+    listenNormal: 'Listen at normal speed',
+    drag: 'Drag to move the bubble',
     listenSentence: 'Listen to the sentence',
     inSentence: 'In the sentence:',
     loading: 'Looking up…',

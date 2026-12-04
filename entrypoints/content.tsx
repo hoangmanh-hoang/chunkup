@@ -39,12 +39,34 @@ const tts = (() => {
 
 function Overlay({ onLaunch }: { onLaunch: () => void }) {
   const [view, set] = useState<View>({ kind: 'none' });
+  // Độ dời do người dùng kéo bong bóng; tra chữ khác thì về chỗ mặc định
+  const [off, setOff] = useState({ x: 0, y: 0 });
+  const req = view.kind === 'bubble' ? view.req : null;
+  // biome-ignore lint/correctness/useExhaustiveDependencies: chỉ đặt lại khi đổi chữ tra
+  useEffect(() => setOff({ x: 0, y: 0 }), [req]);
   useEffect(() => {
     setView = set;
     return () => {
       setView = () => {};
     };
   }, []);
+
+  // Kéo bằng dòng tiêu đề. Nghe pointermove/up ở window pha capture: chạy trước listener của trang,
+  // trang chặn sự kiện (Mochi) cũng không làm đứt cú kéo
+  const startDrag = (e: { clientX: number; clientY: number }) => {
+    const sx = e.clientX;
+    const sy = e.clientY;
+    const base = off;
+    const move = (m: PointerEvent) => setOff({ x: base.x + m.clientX - sx, y: base.y + m.clientY - sy });
+    const up = () => {
+      window.removeEventListener('pointermove', move, true);
+      window.removeEventListener('pointerup', up, true);
+      window.removeEventListener('pointercancel', up, true);
+    };
+    window.addEventListener('pointermove', move, true);
+    window.addEventListener('pointerup', up, true);
+    window.addEventListener('pointercancel', up, true);
+  };
 
   if (view.kind === 'none') return null;
   if (view.kind === 'launcher')
@@ -67,18 +89,18 @@ function Overlay({ onLaunch }: { onLaunch: () => void }) {
   // (trong iframe nhỏ bong bóng không thể tràn ra ngoài khung); không tràn mép phải
   const W = 380;
   const vw = document.documentElement.clientWidth;
-  const left = Math.max(window.scrollX + 8, Math.min(view.anchor.x, window.scrollX + vw - W - 8));
+  const left = Math.max(window.scrollX + 8, Math.min(view.anchor.x, window.scrollX + vw - W - 8)) + off.x;
   const spaceBelow = window.innerHeight - (view.anchor.bottom - window.scrollY) - 16;
   const spaceAbove = view.anchor.top - window.scrollY - 16;
   const below = spaceBelow >= 360 || spaceBelow >= spaceAbove;
   const maxH = `${Math.max(120, Math.min(below ? spaceBelow : spaceAbove, window.innerHeight * 0.7))}px`;
   const style = below
-    ? { position: 'absolute' as const, zIndex: TOP, left, top: view.anchor.bottom + 8, '--cu-max': maxH }
+    ? { position: 'absolute' as const, zIndex: TOP, left, top: view.anchor.bottom + 8 + off.y, '--cu-max': maxH }
     : {
         position: 'absolute' as const,
         zIndex: TOP,
         left,
-        top: view.anchor.top - 8,
+        top: view.anchor.top - 8 + off.y,
         transform: 'translateY(-100%)',
         '--cu-max': maxH,
       };
@@ -98,6 +120,7 @@ function Overlay({ onLaunch }: { onLaunch: () => void }) {
         }}
         openNotebook={() => ask({ type: 'OPEN_APP', hash: '#/notebook' })}
         shadow={() => ask({ type: 'SHADOW', sentence: view.req.sentence })}
+        onDragStart={startDrag}
       />
     </div>
   );

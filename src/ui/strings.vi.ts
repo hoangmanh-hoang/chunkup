@@ -377,6 +377,9 @@ const viStrings = {
   lookup: {
     close: 'Đóng (Esc)',
     listen: 'Nghe',
+    listenSlowly: 'Nghe chậm',
+    listenNormal: 'Nghe tốc độ thường',
+    drag: 'Kéo để dời bong bóng',
     listenSentence: 'Nghe cả câu',
     inSentence: 'Trong câu:',
     loading: 'Đang tra…',
