@@ -27,9 +27,13 @@ She suffered from a severe headache, unable to concentrate on her work.</div>
 for (const t of ['mouseup','mousedown','click']) document.addEventListener(t, e => e.stopPropagation(), true);
 document.body.addEventListener('mouseup', e => e.stopImmediatePropagation(), true);
 </script></body>`;
-const server = createServer((_, res) => {
+// Màn học kiểu Mochi: lớp phủ position:fixed z-index cao che cả trang, body không cuộn
+const OVERLAY = `<!doctype html><meta charset="utf-8"><title>Lớp phủ</title>
+<body style="overflow:hidden;margin:0"><div style="position:fixed;inset:0;z-index:9999;background:#fff;padding:60px;font:22px system-ui">
+<p id="o">The company made a commercial decision to close the store.</p></div></body>`;
+const server = createServer((req, res) => {
   res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' });
-  res.end(HOSTILE);
+  res.end(req.url === '/overlay' ? OVERLAY : HOSTILE);
 }).listen(0);
 const port = server.address().port;
 
@@ -153,6 +157,27 @@ try {
   await page.screenshot({ path: join(OUT, '2b-da-luu.png') });
   await clickIn('[data-testid=cu-close]');
   log('Trong bong bóng: bấm ✕ → bong bóng đóng', !(await bubbleText()));
+
+  // 2c) Lớp phủ z-index cao (màn học Mochi): bong bóng phải nằm TRÊN, nhìn thấy được
+  await page.goto(`http://localhost:${port}/overlay`);
+  await page.waitForTimeout(600);
+  const o = await page.locator('#o').boundingBox();
+  // nhấp đúp vào chữ "commercial" (bong bóng hiện ngay)
+  await page.mouse.dblclick(o.x + 230, o.y + o.height / 2);
+  await waitBubble();
+  const onTop = await page.evaluate(() => {
+    for (const el of document.querySelectorAll('*')) {
+      const b = el.shadowRoot?.querySelector('[data-testid=cu-bubble]');
+      if (b) {
+        const r = b.getBoundingClientRect();
+        // elementFromPoint ở document trả host nếu bong bóng nằm trên cùng
+        return document.elementFromPoint(r.x + r.width / 2, r.y + 20) === el;
+      }
+    }
+    return false;
+  });
+  log('Lớp phủ z-index cao: bong bóng nằm trên, nhìn thấy được', onTop);
+  await page.screenshot({ path: join(OUT, '2c-lop-phu.png') });
 
   // 3) Trang web thật (truyền thêm url khi chạy)
   for (const [i, url] of process.argv.slice(2).entries()) {

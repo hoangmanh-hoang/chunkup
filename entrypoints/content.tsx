@@ -25,6 +25,10 @@ type View =
   | { kind: 'bubble'; req: LookupRequest; anchor: Anchor; result?: LookupResult; error?: string };
 
 let setView: (v: View) => void = () => {};
+// z-index đặt thẳng lên nút/bong bóng, KHÔNG dựa vào host: CSS reset của WXT `:host{all:initial !important}`
+// thắng cả style inline của host (quy tắc !important trong shadow thắng bên ngoài), nên host không có
+// position/z-index. Trang có lớp phủ z-index cao (màn học của Mochi) sẽ che mất bong bóng.
+const TOP = 2147483647;
 const tts = (() => {
   try {
     return browserTts();
@@ -48,7 +52,7 @@ function Overlay({ onLaunch }: { onLaunch: () => void }) {
       <button
         type="button"
         className="cu-launcher"
-        style={{ position: 'absolute', left: view.x, top: view.y }}
+        style={{ position: 'absolute', left: view.x, top: view.y, zIndex: TOP }}
         title={vi.lookup.launcher}
         // mousedown giữ nguyên vùng bôi đen của trang
         onMouseDown={(e) => e.preventDefault()}
@@ -69,9 +73,10 @@ function Overlay({ onLaunch }: { onLaunch: () => void }) {
   const below = spaceBelow >= 360 || spaceBelow >= spaceAbove;
   const maxH = `${Math.max(120, Math.min(below ? spaceBelow : spaceAbove, window.innerHeight * 0.7))}px`;
   const style = below
-    ? { position: 'absolute' as const, left, top: view.anchor.bottom + 8, '--cu-max': maxH }
+    ? { position: 'absolute' as const, zIndex: TOP, left, top: view.anchor.bottom + 8, '--cu-max': maxH }
     : {
         position: 'absolute' as const,
+        zIndex: TOP,
         left,
         top: view.anchor.top - 8,
         transform: 'translateY(-100%)',
